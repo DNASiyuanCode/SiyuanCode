@@ -46,6 +46,20 @@ class Node:
             ans += ",\t"
 
         return ans
+def ListtoStr(l):
+    if l is None:
+        return None
+    ans = ""
+    for i in l:
+        if i == 0:
+            ans += "A"
+        if i == 1:
+            ans += "T"
+        if i == 2:
+            ans += "C"
+        if i == 3:
+            ans += "G"
+    return ans
 
 class Trie:
     """[summary]
@@ -66,6 +80,22 @@ class Trie:
         self.size = size
         self.root=Node(size)
         self.allNodes.append(self.root)
+        self.allstr = []
+
+
+    def tryAddString(self, tStr: list):
+        self.allstr.append(tStr)
+    
+    def addOK(self):
+        _rm = []
+        for i in self.allstr:
+            for j in self.allstr:
+                if ListtoStr(i).find(ListtoStr(j))!=-1 and i != j:
+                    _rm.append(i)
+        for i in _rm:
+            self.allstr.remove(_rm)
+        for i in self.allstr:
+            self.addString(i)
 
     def addString(self, tStr: list):
         """Add a string
@@ -123,6 +153,26 @@ class Trie:
                     else:
                         now.son[s].fail = f.son[s]
             i+=1
+
+    def calculateInvalid(self):
+        """[summary]
+        """
+        cQueue = [self.root]
+        i:int = 0
+        self.root.fail = None
+        while i<len(cQueue):
+            now = cQueue[i]
+            for s in range(self.size):
+                if now.son[s] is not None:
+                    cQueue.append(now.son[s])
+                    f = now.fail
+                    if (f is None):
+                        pass
+                    elif not f.valid :
+                        now.valid = False
+            i+=1
+
+
 
     def calculatePress(self):
         """[summary]
@@ -207,6 +257,7 @@ class Trie:
             return None
         if Index > self.dp[(Strlen,self.root)]: 
             print("Trie.getStr: too big index")
+            exit(0)
             return None
         ans = []
         now = self.root

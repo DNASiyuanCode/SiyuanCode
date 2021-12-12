@@ -45,7 +45,9 @@ def test():
         aa = [i1,i1,i1]
         print(ListtoStr(aa))
         a.addString(aa)
+    # a.addOK()
     a.calculateFail()
+    a.calculateInvalid()
     a.calculatePress()
     a.calculateDp(9)
     for i in range(0,4**8+2):
