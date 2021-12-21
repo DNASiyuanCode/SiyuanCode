@@ -79,7 +79,7 @@ class ReadWithErasureCode:
     def __init__(self) -> None:
         raise NotImplementedError
         pass
-    
+
 if __name__ =="__main__":
     # https://www.geeksforgeeks.org/sha-in-python/
     r = Read01toBigNum("k.txt",10)
@@ -87,4 +87,3 @@ if __name__ =="__main__":
     print(r.readBoth())
     print(r.readBoth())
     print(r.readBoth())
-    

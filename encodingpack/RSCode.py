@@ -17,7 +17,6 @@ def inv_element_mod(a:np.ndarray, p:int=1046527):
 
 
 
-
 def getVMatrix(k:int, n:int, p:int)-> np.ndarray:
     assert k<=n
     assert n<=p
@@ -35,7 +34,7 @@ def getInverse(M:np.ndarray, p:int)-> np.ndarray:
 
     pass
 
-class RSCode:    
+class RSCode:
 
 
 
@@ -55,7 +54,7 @@ if __name__=="__main__":
     print(a)
     print(c)
     print(a*c % primeNum)
-    
+
     v = getVMatrix(3,4,5)
     print(v)
     pass
