@@ -1,4 +1,7 @@
-from . import Unit
+import unit
+
+Unit = unit.Unit
+
 class Write01fromBytes:
 
     def __init__(self, filename:str, blocksize:int) -> None:

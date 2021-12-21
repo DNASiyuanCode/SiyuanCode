@@ -47,19 +47,8 @@ class Node:
 
         return ans
 def ListtoStr(l):
-    if l is None:
-        return None
-    ans = ""
-    for i in l:
-        if i == 0:
-            ans += "A"
-        if i == 1:
-            ans += "T"
-        if i == 2:
-            ans += "C"
-        if i == 3:
-            ans += "G"
-    return ans
+    if l is None: return None
+    return "".join(["ATCG"[i] for i in l])
 
 class Trie:
     """[summary]

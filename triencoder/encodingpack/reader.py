@@ -1,8 +1,10 @@
-from . import Unit
+from .unit import Unit
+
 import numpy as np
+
 class Read01toBigNum:
 
-    def __init__(self, filename:str, blocksize:int) -> None:
+    def __init__(self, filename: str, blocksize: int) -> None:
         """[summary]
 
         Args:
@@ -12,7 +14,7 @@ class Read01toBigNum:
         self.filename = filename
         self.file = open(filename,"rb")
         self.blocksize = blocksize
-        self.u = Unit.Unit(256)
+        self.u = Unit(256)
 
     def readStr(self, blocksize:int = None) -> list:
         """[summary]
