@@ -3,13 +3,13 @@
 Returns:
     [type]: [description]
 """
-class rotationCode:
+class RotationCode:
     """[summary]
 
     Returns:
         [type]: [description]
     """
-    size:int
+    size: int
     def __init__(self, size) -> None:
         """[summary]
 

@@ -1,11 +1,9 @@
-"""[summary]
-"""
-import encodingpack as ep
-def test():
-    """[summary]
-    """
+import triencoder.encodingpack as ep
+from triencoder.encodingpack.rotation_code import RotationCode
+
+def test_trie():
     a = ep.trie.Trie(4)
-    b = ep.rotationCode.rotationCode(4)
+    b = RotationCode(4)
     a.addString([0,0])
     a.addString([1,1])
     a.addString([2,2])
@@ -20,7 +18,4 @@ def test():
             a.getIndex(a.getStr(i,3)),
             b.decode(b.encode(i,3)),
         )
-if __name__=="__main__":
-    """[summary]
-    """
-    test()
+    assert 0
