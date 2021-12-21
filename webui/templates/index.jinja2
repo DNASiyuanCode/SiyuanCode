@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <title> TriEncodier </title>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/umbrellajs"></script>
+  </head>
+  <script>
+    tailwind.config = {
+          theme: {
+                extend: {
+                      colors: {
+                            clifford: '#da373d',
+                          }
+                    }
+              }
+        }
+  </script>
+
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+    }
+    .btn {
+      @apply py-2 px-4 font-semibold rounded-lg shadow-lg;
+    }
+    .btn-sky {
+      @apply text-white bg-sky-500 hover:bg-sky-700;
+    }
+  </style>
+  <body>
+
+    <h1> TriEncoder </h1>
+    <button class="btn"> a </button>
+
+    <h1 class="text-3xl font-bold underline">
+      Hello world!
+    </h1>
+      <div class="lg:content-auto">
+        Hi lo
+      </div>
+    <label>Upload a file</label>
+    <form class='upload' action="/api/do" method="post" enctype="multipart/form-data">
+      <input type="file" name="file">
+      <button>Encode</button>
+    </form>
+    <script>
+      console.log("ssdf");
+      u("form").handle("submit", async e => {
+        e.preventDefault();
+        const body = new FormData(e.target);
+        const data = await fetch("/api/do", { method: "POST", body }).then(res => res);
+      console.log(data.body);
+        return false;
+      });
+    </script>
+  </body>
+</html>
