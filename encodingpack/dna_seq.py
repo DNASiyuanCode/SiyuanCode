@@ -7,47 +7,46 @@ import numpy as np
 class BioSys1:
     def __init__(
             self,
-            invalidPath = "data/invalid.json",
-            dnaDigits = 4,
+            invalid_strand_path = "data/invalid.json",
+            dna_digits = 4,
             block_len = 50,
-            HashLength = 3,
-            DNA_length = 280,
-            Index_length = 2,
-            FileLength = 100000000,
+            hash_length = 3,
+            dna_length = 280,
+            index_length = 2,
+            file_length = 100000000,
             k = 10,
             n = 14,
     ) -> None:
         with Timer("init"):
             # Read invalid strands
-            with open(invalidPath) as f:
+            with open(invalid_strand_path) as f:
                 self.invalid = json.load(f)
                 print(self.invalid)
 
             # Build a trie
-            t = trie.Trie(dnaDigits)
+            t = trie.Trie(dna_digits)
             for inv in self.invalid:
                 t.addString(inv)
             t.calculateFail()
             t.calculatePress()
-            t.calculateDp(DNA_length+2)
+            t.calculateDp(dna_length + 2)
 
-            self.t = t
+            self.trie = t
             # Record other parameters
-            self.ec = ErasureCode.ErasureCode(ErasureCode.ECparam(k=k,n=n))
+            self.ec = ErasureCode.ErasureCode(ErasureCode.ECparam(k = k, n = n))
             self.block_len = block_len
-            self.HashLength = HashLength
-            self.DNA_length = DNA_length
-            self.Index_length = Index_length
-            self.FileLength = FileLength
+            self.hash_length = hash_length
+            self.dna_length = dna_length
+            self.index_length = index_length
+            self.file_length = file_length
 
 
-    def encodeFile(self,
-                   filename = "data/hamlet.txt",
-                   dnafilename = "data/dna.json"):
+    def encode_file(self,
+                    filename = "data/hamlet.txt",
+                    dnafilename = "data/dna.json"):
 
         with Timer("Read Data"):
-            reader = Reader.Read01toBigNum(filename,blocksize=block_len)
-            data = reader.readAll()
+            data = reader.Read01toBigNum(filename, blocksize = self.block_len).readAll()
 
         list_file = encode(self, data)
         print(len(list_file))
