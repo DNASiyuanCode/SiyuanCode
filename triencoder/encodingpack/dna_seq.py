@@ -1,5 +1,8 @@
 from numpy.lib.utils import deprecate
-from . import Reader, trie, Unit, Writer, ErasureCode, SafeHashAlgo, timer
+from . import trie, unit, erasure_code, safe_hash_algo, timer
+from .erasure_code import ErasureCode, ECparam
+from .reader import Read01toBigNum
+from .writer import Write01fromBytes
 from .timer import Timer
 import json
 import numpy as np
@@ -33,7 +36,7 @@ class BioSys1:
 
             self.trie = t
             # Record other parameters
-            self.ec = ErasureCode.ErasureCode(ErasureCode.ECparam(k = k, n = n))
+            self.ec = ErasureCode(ECparam(k = k, n = n))
             self.block_len = block_len
             self.hash_length = hash_length
             self.dna_length = dna_length
@@ -46,9 +49,17 @@ class BioSys1:
                     dnafilename = "data/dna.json"):
 
         with Timer("Read Data"):
-            data = reader.Read01toBigNum(filename, blocksize = self.block_len).readAll()
+            data = Read01toBigNum(filename, blocksize = self.block_len).readAll()
+            # with open(filename, "rb") as f:
+            #     data = f.read()
+            # # Chunk the data into blocks.
+            # k = self.block_len
+            # data = [list(data[i:i+k]) for i in range(0, len(data), k)]
+            # # Transfer to np.array
+            # data = np.array(data, dtype = np.uint8)
+            # print(data)
 
-        list_file = encode(self, data)
+        list_file = self.encode(data)
         print(len(list_file))
 
         with Timer("Store DNA"):
@@ -70,14 +81,14 @@ class BioSys1:
                 Data = dataEC[i].tolist()
 
                 # Add index
-                DataWithIndex = SafeHashAlgo.indexPut(Data, i, self.Index_length)
+                DataWithIndex = safe_hash_algo.indexPut(Data, i, self.index_length)
 
                 # Add signature
-                DataWithSig = SafeHashAlgo.hashPut(DataWithIndex, self.HashLength)
-                NumWithSig = Unit.list_to_int(DataWithSig)
+                DataWithSig = safe_hash_algo.hashPut(DataWithIndex, self.hash_length)
+                NumWithSig = unit.list_to_int(DataWithSig)
 
                 # To DNA
-                DNA = self.t.getStr(NumWithSig+1, self.DNA_length)
+                DNA = self.trie.getStr(NumWithSig + 1, self.dna_length)
 
                 if DNA is None:
                     exit()
@@ -94,7 +105,7 @@ class BioSys1:
 
         return list_file
 
-    def decodeFile(self,
+    def decode_file(self,
                    filename = "data/hamlet2.txt",
                    dnafilename = "data/dna.json"):
         with Timer("Read DNA"):
@@ -103,22 +114,22 @@ class BioSys1:
         data = self.decode(list_file)
 
         with Timer("Output File"):
-            writer = Writer.Write01fromBytes(filename, self.block_len)
+            writer = Write01fromBytes(filename, self.block_len)
             for i in range(data.shape[0]):
                 # print(bytes(map_file[i]).decode(),end="")
                 # print(data[i])
                 datai = data[i]
                 # datai = datai[datai != 0]
-                datai = datai[: self.FileLength - i * self.block_len]
+                datai = datai[: self.file_length - i * self.block_len]
                 writer.writeBytes(bytes(datai))
 
     def decode(self, list_file):
         block_len = self.block_len
-        HashLength = self.HashLength
-        DNA_length = self.DNA_length
-        Index_length = self.Index_length
+        HashLength = self.hash_length
+        DNA_length = self.dna_length
+        Index_length = self.index_length
 
-        t = self.t
+        t = self.trie
 
         map_file = [None]*len(list_file)
 
@@ -134,18 +145,18 @@ class BioSys1:
                 if NumWithSig is None: continue
                 NumWithSig = NumWithSig -1
                 try:
-                    DataWithSig = Unit.int_to_list(NumWithSig,block_len+HashLength+Index_length)
+                    DataWithSig = unit.int_to_list(NumWithSig,block_len+HashLength+Index_length)
                 except OverflowError:
                     continue
                 # Remove signiture
-                DataWithIndex = SafeHashAlgo.hashRemove(DataWithSig, HashLength)
-                DataWithSig2 = SafeHashAlgo.hashPut(DataWithIndex, HashLength)
+                DataWithIndex = safe_hash_algo.hashRemove(DataWithSig, HashLength)
+                DataWithSig2 = safe_hash_algo.hashPut(DataWithIndex, HashLength)
                 if (DataWithSig != DataWithSig2):
                     list_file[i] = None
                     continue
 
                 # Remove index
-                index, Data = SafeHashAlgo.indexRemove(DataWithIndex, Index_length)
+                index, Data = safe_hash_algo.indexRemove(DataWithIndex, Index_length)
 
                 # # print(DataWithSig)
                 # # print(DataWithSig2)
