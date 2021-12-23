@@ -1,11 +1,11 @@
-from numpy.lib.utils import deprecate
 from . import trie, unit, erasure_code, safe_hash_algo, timer
 from .erasure_code import ErasureCode, ECparam
 from .reader import Read01toBigNum
 from .writer import Write01fromBytes
 from .timer import Timer
 import json
-import numpy as np
+import numpy as np # type: ignore
+from numpy.lib.utils import deprecate # type: ignore
 
 class BioSys1:
     def __init__(
@@ -29,7 +29,7 @@ class BioSys1:
             # Build a trie
             t = trie.Trie(dna_digits)
             for inv in self.invalid:
-                t.addString(inv)
+                t.add_strand(trie.Trie.list_to_strand(inv))
             t.calculateFail()
             t.calculatePress()
             t.calculateDp(dna_length + 2)
@@ -88,7 +88,7 @@ class BioSys1:
                 NumWithSig = unit.list_to_int(DataWithSig)
 
                 # To DNA
-                DNA = self.trie.getStr(NumWithSig + 1, self.dna_length)
+                DNA = self.trie.get_strand(NumWithSig, self.dna_length)
 
                 if DNA is None:
                     exit()
@@ -141,9 +141,9 @@ class BioSys1:
                 if DNA == None: continue
 
                 # To binary from DNA
-                NumWithSig = t.getIndex(DNA)
+                NumWithSig = t.get_index(DNA)
                 if NumWithSig is None: continue
-                NumWithSig = NumWithSig -1
+                NumWithSig = NumWithSig
                 try:
                     DataWithSig = unit.int_to_list(NumWithSig,block_len+HashLength+Index_length)
                 except OverflowError:
