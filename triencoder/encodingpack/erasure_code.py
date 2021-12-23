@@ -1,7 +1,8 @@
 # import unireedsolomon as rs
-import reedsolo as rss
+import reedsolo as rss # type: ignore
 
-import numpy as np
+import numpy as np # type: ignore
+
 class ECparam:
     def __init__(self, k=13, n=20) -> None:
         self.type = "RS Simple"
@@ -9,52 +10,45 @@ class ECparam:
         self.n = n
 
 class ErasureCode:
+
     def __init__(self, param = ECparam()) -> None:
-        self.param:ECparam = param
+        self.param = param
         if self.param.type == "RS Simple":
             # self.coder = rs.RSCoder(self.param.n,self.param.k)
-            self.coder = rss.RSCodec(self.param.n-self.param.k)
-    def encode(self, filelist:np.ndarray):
-        # for i in list:
-        flist = np.array(filelist,dtype=np.uint8)
-        flist = flist.T
+            self.coder = rss.RSCodec(self.param.n - self.param.k)
+
+    def encode(self, filelist: np.ndarray) -> np.ndarray:
+        """Encode the given matrix
+
+        Each row in the input matrix presents an chunked DNA strand.
+        The function will generate `N-K` strands for each K strands.
+
+        Returns a matrix, in which each row is a DNA strand.
+        Some of the strands are original data, the others are generated
+        for error correction.
+        """
+
+        # Duplicate and transpose
+        flist = np.array(filelist, dtype = np.uint8).T
+
         ans = []
         for i in range(flist.shape[0]):
             partlist = []
-            for j in range(0,flist.shape[1],self.param.k):
-                tmp = self.coder.encode( flist[i,j:j+self.param.k].tobytes() )
-                # print(len(list(tmp)),list(tmp))
-                partlist += tmp
-            # print(len(partlist))
+            for j in range(0, flist.shape[1], self.param.k):
+                partlist += self.coder.encode(flist[i, j:j+self.param.k].tobytes())
             ans.append(partlist)
-        # print(ans)
-        return np.array(ans,dtype=np.uint8).T
+        return np.array(ans, dtype = np.uint8).T
 
-    def decode(self, filelist:np.ndarray):
-        flist = np.array(filelist,dtype=np.uint8)
-        flist = flist.T
+    def decode(self, filelist: np.ndarray) -> np.ndarray:
+        """Decode the given matrix
+
+        Reverse operation of the encode.
+        """
+        flist = np.array(filelist, dtype = np.uint8).T
         ans = []
         for i in range(flist.shape[0]):
             partlist = []
             for j in range(0,flist.shape[1],self.param.n):
-                tmp = self.coder.decode( flist[i,j:j+self.param.n].tobytes() )[0]
-                # print(len(list(tmp)),list(tmp))
-                partlist += tmp
-            # print(partlist)
+                partlist += self.coder.decode(flist[i , j:j+self.param.n].tobytes())[0]
             ans.append(partlist)
-        # print(ans)
-        return np.array(ans,dtype=np.uint8).T
-
-
-
-if __name__=="__main__":
-    e = ErasureCode()
-
-    for i in range(250):
-        _times = 3
-        coder = rss.RSCodec(7*_times)
-        c = coder.encode(("0135024513402"*_times).encode())
-        # print(len(c))
-        c[0:3*_times] = [0]*(3*_times)
-        s = coder.decode(c)
-        # print(s)
+        return np.array(ans, dtype = np.uint8).T

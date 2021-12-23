@@ -1,3 +1,20 @@
+
+class InvalidIndexException(Exception):
+    def __init__(self, msg):
+        self.msg = msg
+    def __str__(self):
+        return self.msg
+class IndexOutOfRangeException(Exception):
+    def __init__(self, msg):
+        self.msg = msg
+    def __str__(self):
+        return self.msg
+class InvalidStrandException(Exception):
+    def __init__(self, msg):
+        self.msg = msg
+    def __str__(self):
+        return self.msg
+
 class Node:
 
     son:list
@@ -51,14 +68,7 @@ def ListtoStr(l):
     return "".join(["ATCG"[i] for i in l])
 
 class Trie:
-    """[summary]
-
-    Returns:
-        [type]: [description]
-    """
-    root:Node
-    size:int = 2
-    allNodes = []
+    """A trie that stores the patterns of all invalid strands."""
 
     def __init__(self, size = 2) -> None:
         """[summary]
@@ -67,70 +77,92 @@ class Trie:
             size (int, optional): [description]. Defaults to 2.
         """
         self.size = size
-        self.root=Node(size)
-        self.allNodes.append(self.root)
-        self.allstr = []
+        self.root = Node(size)
+        self.all_nodes = [self.root]
+        self.all_strands : list[str] = []
 
+    @staticmethod
+    def list_to_strand(str_list: list) -> str:
+        """Convert a list of integers to a DNA strand string
 
-    def tryAddString(self, tStr: list):
-        self.allstr.append(tStr)
-
-    def addOK(self):
-        _rm = []
-        for i in self.allstr:
-            for j in self.allstr:
-                if ListtoStr(i).find(ListtoStr(j))!=-1 and i != j:
-                    _rm.append(i)
-        for i in _rm:
-            self.allstr.remove(_rm)
-        for i in self.allstr:
-            self.addString(i)
-
-    def addString(self, tStr: list):
-        """Add a string
-
-        Args:
-            tStr (list): list of int, 0 based
-
+        Returns the DNA strand string.
         """
-        now = self.root
+        return "".join(["ATCG"[i] for i in str_list])
+
+    @staticmethod
+    def strand_to_list(strand: str) -> list[int]:
+        """Convert a DNA strand to a list of integers
+
+        Returns the DNA strand string. This might raise an exception if the strand contains invalid nt.
+        """
+        return ["ATCG".index(nt) for nt in strand]
+
+    def try_add_strand(self, strand: str) -> None:
+        """Try to add a strand to the trie
+
+        The strand might be removed later during `add_ok` if it contains other added strand.
+        """
+        self.all_strands.append(strand)
+
+    def try_add_strand_via_list(self, str_list: list) -> None:
+        """Try to add a strand in list form."""
+        self.try_add_strand(self.list_to_strand(str_list))
+
+
+    def add_ok(self):
+        """Complete the strand, remove duplicated strands
+
+        Obsolete and should never be called.
+        """
+        raise NotImplementedError()
+        _rm = []
+        for i in self.all_strands:
+            for j in self.all_strands:
+                if i != j and i.find(j) != -1:
+                    _rm.append(i)
+                    break
+        for i in _rm:
+            self.all_strands.remove(i)
+        for i in self.all_strands:
+            self.add_strand(i)
+
+    def add_strand(self, strand: str):
+        """Add a DNA strand to the trie."""
+        now = self.root # now is the pointer used to traverse the tree
         info = []
-        for item in tStr:
+        _list = self.strand_to_list(strand)
+        for item in _list:
             info.append(str(item))
             if now.son[item] == None:
                 now.son[item] = Node(self.size)
-                self.allNodes.append(now.son[item])
+                self.all_nodes.append(now.son[item])
                 # now.son[item].parent = now
                 now.son[item].info = ",".join(info)
             now = now.son[item]
+        # We have reached the leaf node. Mark it as the end of an invalid strand.
         now.valid = False
 
-    def walkPrint(self, now: Node):
-        """[summary]
+    def walk_print(self, now: Node):
+        """DFS from the `now` node
 
-        Args:
-            now (Node): [description]
+        For debugging only.
         """
         print(now)
         for i in range(self.size):
-            if now.son[i]!=None:
-                self.walkPrint(now.son[i])
+            if now.son[i] != None:
+                self.walk_print(now.son[i])
 
-    def str(self):
-        """[summary]
-
-        Returns:
-            [type]: [description]
-        """
+    def _str(self):
+        """Debug only"""
         return "Trie"
 
     def calculateFail(self):
-        """[summary]
+        """Build the AC automaton
         """
         cQueue = [self.root]
-        i:int = 0
+        i = 0
         self.root.fail = None
-        while i<len(cQueue):
+        while i < len(cQueue):
             now = cQueue[i]
             for s in range(self.size):
                 if now.son[s] is not None:
@@ -141,15 +173,15 @@ class Trie:
                         now.son[s].fail = self.root
                     else:
                         now.son[s].fail = f.son[s]
-            i+=1
+            i += 1
 
     def calculateInvalid(self):
-        """[summary]
+        """Set any strand that contains an invalid substring invalid
         """
         cQueue = [self.root]
-        i:int = 0
+        i = 0
         self.root.fail = None
-        while i<len(cQueue):
+        while i < len(cQueue):
             now = cQueue[i]
             for s in range(self.size):
                 if now.son[s] is not None:
@@ -159,17 +191,16 @@ class Trie:
                         pass
                     elif not f.valid :
                         now.valid = False
-            i+=1
-
+            i += 1
 
 
     def calculatePress(self):
-        """[summary]
+        """Build a trie automaton for invalid DNA strands
         """
         cQueue = [self.root]
-        i:int = 0
+        i = 0
         self.root.fail = None
-        while i<len(cQueue):
+        while i < len(cQueue):
             now = cQueue[i]
             for s in range(self.size):
                 if now.son[s] is not None:
@@ -182,135 +213,74 @@ class Trie:
                         now.press[s] = self.root
                     else:
                         now.press[s] = f.son[s]
-            i+=1
+            i += 1
 
-    def calculateDp(self,depth):
-        """[summary]
+    def calculateDp(self, depth):
+        """Count the valid strands for all nodes and a given depth.
 
         Args:
-            depth ([type]): [description]
+            depth (int): the depth
         """
+
         dp = {}
-        for node in self.allNodes:
-            if (node.valid):
-                dp[(0,node)] = 1
-            else:
-                dp[(0,node)] = 0
-        # print(self.allNodes)
-        for i in range(1,depth):
-            for node in self.allNodes:
+
+        # Set the values for simple cases (i.e., depth == 0)
+        for node in self.all_nodes:
+            dp[(0, node)] = 1 if node.valid else 0
+
+        # print(self.all_nodes)
+        for i in range(1, depth):
+            for node in self.all_nodes:
                 ans = 0
                 for s in range(self.size):
-                    ans += dp[(i-1,node.press[s])]
-                if node.valid:
-                    dp[(i,node)] = ans
-                else:
-                    dp[(i,node)] = 0
+                    ans += dp[(i-1, node.press[s])]
+                dp[(i, node)] = ans if node.valid else 0
                 # print(i, node.info, dp[(i,node)])
         self.dp = dp
-    def getIndex(self, Str):
-        """[summary]
 
-        Args:
-            Str ([type]): [description]
+    def get_index(self, strand: str) -> int:
+        """Return the index of the given strand
 
-        Returns:
-            [type]: [description]
+        The returned number is 0-based.
         """
-        if Str is None: return None
+        # if Str is None: return None
         chain = [self.root]
         ans = 1
-        for s in Str:
+        _list = self.strand_to_list(strand)
+        for s in _list:
             chain.append(chain[-1].press[s])
-            if (not chain[-1].valid): return None
-        for i in range(len(Str)):
-            for j in range(Str[i]):
-                ans += self.dp[(len(Str)-i-1,chain[i].press[j])]
-        return ans
+            if not chain[-1].valid:
+                raise InvalidStrandException(strand)
+        for i in range(len(_list)):
+            for j in range(_list[i]):
+                ans += self.dp[(len(_list) - i - 1, chain[i].press[j])]
+        return ans - 1 # minus 1 because `ans` is 1-based
 
-    def getStr(self, Index, Strlen):
-        """[summary]
+    def get_strand(self, index: int, strlen: int) -> str:
+        """Return the `index`-th valid strand of length `strlen`
 
-        Args:
-            Index ([type]): [description]
-            Strlen ([type]): [description]
-
-        Returns:
-            [type]: [description]
+        `index` is 0-based.
         """
-        if Index is None:
-            print("Trie.getStr: none index")
-            return None
-        if Index <=0:
-            print("Trie.getStr: too small index")
-            return None
-        if Index > self.dp[(Strlen,self.root)]:
-            print("Trie.getStr: too big index")
-            exit(0)
-            return None
+        if index is None:
+            raise InvalidIndexException("Trie.getStr: none index")
+
+        index += 1
+        if index <= 0:
+            raise IndexOutOfRangeException("Trie.getStr: too small index")
+
+        if index > self.dp[(strlen, self.root)]:
+            raise IndexOutOfRangeException("Trie.getStr: too big index")
+
         ans = []
         now = self.root
-        rest = Index
-        for i in range(Strlen):
+        rest = index
+        for i in range(strlen):
+            depth = strlen - i - 1
             for j in range(self.size):
-                if (rest>self.dp[(Strlen-i-1,now.press[j])]):
-                    rest -= self.dp[(Strlen-i-1,now.press[j])]
+                if rest > self.dp[(depth, now.press[j])]:
+                    rest -= self.dp[(depth, now.press[j])]
                 else:
                     ans.append(j)
                     now = now.press[j]
                     break
-        return ans
-
-def test():
-    a = Trie(3)
-    a.addString([2,1,2])
-    a.addString([1,1,2])
-    a.addString([2,1,1,2])
-    # a.walkPrint(a.root)
-    a.calculateFail()
-    a.calculatePress()
-    a.walkPrint(a.root)
-    # a.calculateDp(300)
-
-def test1():
-    a = Trie(2)
-    a.addString([0,1])
-    a.calculateFail()
-    a.calculatePress()
-    a.calculateDp(4)
-
-def test2():
-    a = Trie(4)
-    a.addString([0,0])
-    a.addString([1,1])
-    a.addString([2,2])
-    a.addString([3,3])
-    a.calculateFail()
-    a.calculatePress()
-    a.calculateDp(4)
-    print(a.getIndex([0,1]))
-    print(a.getIndex([0,2]))
-    print(a.getIndex([0,3]))
-    print(a.getIndex([1,0]))
-    print(a.getIndex([1,2]))
-    print(a.getIndex([1,3]))
-
-    print(a.getIndex([1,1])) #output None
-
-    print(a.getIndex([0,1,0]))
-    print(a.getIndex([0,1,2]))
-    print(a.getIndex([0,1,3]))
-    print(a.getIndex([0,2,0]))
-    print(a.getIndex([0,2,1]))
-    print(a.getIndex([0,2,3]))
-    print(a.getIndex([0,3,0]))
-    print(a.getIndex([0,3,1]))
-    print(a.getIndex([0,3,2]))
-    print(a.getIndex([1,0,1]))
-
-    for i in range(38):
-        print(a.getStr(i,3),a.getIndex(a.getStr(i,3)))
-if __name__ == "__main__":
-    # test()
-    # test1()
-    test2()
+        return self.list_to_strand(ans)
