@@ -47,19 +47,8 @@ class Node:
 
         return ans
 def ListtoStr(l):
-    if l is None:
-        return None
-    ans = ""
-    for i in l:
-        if i == 0:
-            ans += "A"
-        if i == 1:
-            ans += "T"
-        if i == 2:
-            ans += "C"
-        if i == 3:
-            ans += "G"
-    return ans
+    if l is None: return None
+    return "".join(["ATCG"[i] for i in l])
 
 class Trie:
     """[summary]
@@ -85,7 +74,7 @@ class Trie:
 
     def tryAddString(self, tStr: list):
         self.allstr.append(tStr)
-    
+
     def addOK(self):
         _rm = []
         for i in self.allstr:
@@ -189,7 +178,7 @@ class Trie:
                 else:
                     f = now.fail
                     while (f is not None and f.son[s] is None): f = f.fail
-                    if (f is None): 
+                    if (f is None):
                         now.press[s] = self.root
                     else:
                         now.press[s] = f.son[s]
@@ -249,13 +238,13 @@ class Trie:
         Returns:
             [type]: [description]
         """
-        if Index is None: 
+        if Index is None:
             print("Trie.getStr: none index")
             return None
-        if Index <=0: 
+        if Index <=0:
             print("Trie.getStr: too small index")
             return None
-        if Index > self.dp[(Strlen,self.root)]: 
+        if Index > self.dp[(Strlen,self.root)]:
             print("Trie.getStr: too big index")
             exit(0)
             return None
@@ -305,7 +294,7 @@ def test2():
     print(a.getIndex([1,0]))
     print(a.getIndex([1,2]))
     print(a.getIndex([1,3]))
-    
+
     print(a.getIndex([1,1])) #output None
 
     print(a.getIndex([0,1,0]))

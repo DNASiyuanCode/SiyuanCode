@@ -1,0 +1,28 @@
+from triencoder.encodingpack.dna_seq import BioSys1
+import os
+
+filename1 = "tests/samples/hamlet.txt"
+filename2 = "tests/scratch/hamlet.txt.decode"
+dna_filename = "tests/scratch/dna.json"
+
+
+def test_biosys1():
+    stats = os.stat(filename1)
+    print('Size of file is', stats.st_size, 'bytes')
+
+    bs = BioSys1(file_length = stats.st_size,
+            dna_length = 500,
+            block_len = 121,
+            hash_length = 1,
+            k = 100,
+            n = 101)
+
+    bs.encode_file(filename = filename1, dnafilename = dna_filename)
+    bs.decode_file(filename = filename2, dnafilename = dna_filename)
+
+    with open(filename1, "rb") as f:
+        f1 = f.read()
+    with open(filename2, "rb") as f:
+        f2 = f.read()
+
+    assert f1 == f2

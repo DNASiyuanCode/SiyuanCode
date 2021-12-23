@@ -1,8 +1,10 @@
-from . import Unit
 import numpy as np
+
+from . import unit
+
 class Read01toBigNum:
 
-    def __init__(self, filename:str, blocksize:int) -> None:
+    def __init__(self, filename: str, blocksize: int) -> None:
         """[summary]
 
         Args:
@@ -12,9 +14,9 @@ class Read01toBigNum:
         self.filename = filename
         self.file = open(filename,"rb")
         self.blocksize = blocksize
-        self.u = Unit.Unit(256)
+        self.u = unit.Unit(256)
 
-    def readStr(self, blocksize:int = None) -> list:
+    def readStr(self, blocksize: int = None) -> list:
         """[summary]
 
         Args:
@@ -59,7 +61,7 @@ class Read01toBigNum:
         if blocksize is None:
             blocksize = self.blocksize
         DataStr = self.file.read(blocksize)
-        Num = Unit.byte_to_int(DataStr)
+        Num = unit.byte_to_int(DataStr)
         Data = list(DataStr)
         while len(Data) < blocksize: Data.append(0)
         return Data, Num
@@ -72,14 +74,14 @@ class Read01toBigNum:
             c = self.readBoth()
             if c[1] == 0: break
             ans.append(c[0])
-        return np.array(ans,dtype=np.uint8)
+        return np.array(ans, dtype = np.uint8)
 
 class ReadWithErasureCode:
 
     def __init__(self) -> None:
         raise NotImplementedError
         pass
-    
+
 if __name__ =="__main__":
     # https://www.geeksforgeeks.org/sha-in-python/
     r = Read01toBigNum("k.txt",10)
@@ -87,4 +89,3 @@ if __name__ =="__main__":
     print(r.readBoth())
     print(r.readBoth())
     print(r.readBoth())
-    

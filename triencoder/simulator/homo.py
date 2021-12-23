@@ -74,6 +74,6 @@ def homopolymer(sequence, apply_for=None, error_function=default_error_function)
 if __name__ == "__main__":
     """尚在测试【2021年12月16日】
     """
-    
+
     print(homopolymer("AAAAAAAAAACACACTTTTTTTTAAAAAAAAAAA"))
     print(homopolymer("AAAAGGGGGGCGGGGAGCCCTTTTTCGCGCCCCCCGGGGTTTTTT"))

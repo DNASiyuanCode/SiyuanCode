@@ -3,13 +3,13 @@
 Returns:
     [type]: [description]
 """
-class rotationCode:
+class RotationCode:
     """[summary]
 
     Returns:
         [type]: [description]
     """
-    size:int
+    size: int
     def __init__(self, size) -> None:
         """[summary]
 
@@ -17,7 +17,7 @@ class rotationCode:
             size ([type]): [description]
         """
         self.size = size
-    
+
     def encode(self, Index: int, Strlen: int) -> list:
         """[summary]
 
@@ -42,7 +42,7 @@ class rotationCode:
         for i in range(Strlen-1):
             if ans[i+1]>=ans[i]: ans[i+1]+=1
         return ans
-    
+
     def decode(self, Str: list) -> int:
         """[summary]
 
@@ -83,7 +83,7 @@ class BinaryUnit:
             size ([type]): [description]
         """
         self.size = size
-    
+
     def encode(self, Index: int, Strlen: int) -> list:
         """[summary]
 
@@ -104,7 +104,7 @@ class BinaryUnit:
             r //= (self.size)
         ans.reverse()
         return ans
-    
+
     def decode(self, Str: list) -> int:
         """[summary]
 
@@ -120,5 +120,3 @@ class BinaryUnit:
             ans *= (self.size)
             ans += Str[i]
         return ans
-
-        

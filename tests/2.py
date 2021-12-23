@@ -1,6 +1,5 @@
 import encodingpack
 import random
-# import 
 
 block_len = 50
 reader = encodingpack.Reader.Read01toBigNum("hamlet.txt",block_len)
@@ -29,17 +28,17 @@ for i in range(400000):
 
     # Add index
     DataWithIndex = encodingpack.SafeHashAlgo.indexPut(Data,i,Index_length)
-    
+
     # Add signiture
     DataWithSig = encodingpack.SafeHashAlgo.hashPut(DataWithIndex,HashLength)
     NumWithSig = encodingpack.Unit.list_to_int(DataWithSig)
-    
+
     # To DNA
     DNA = t.getStr(NumWithSig+1,DNA_length)
 
     if Num == 0 :
         break
-    
+
     if DNA is None:
         exit()
 
@@ -51,7 +50,7 @@ for i in range(400000):
     # print(DNA)
     # print()
 
-    list_file.append(DNA)    
+    list_file.append(DNA)
 
 random.shuffle(list_file)
 
@@ -66,7 +65,7 @@ for i in range(len(list_file)):
     # Remove signiture
     DataWithIndex = encodingpack.SafeHashAlgo.hashRemove(DataWithSig, HashLength)
     DataWithSig2 = encodingpack.SafeHashAlgo.hashPut(DataWithIndex, HashLength)
-    if (DataWithSig != DataWithSig2): 
+    if (DataWithSig != DataWithSig2):
         list_file[i] = None
         continue
 
@@ -78,7 +77,7 @@ for i in range(len(list_file)):
     # # print(DataWithSig2)
     # print(index, Data)
     # print()
-    
+
     map_file[index] = Data
 
 for i in range(len(list_file)):

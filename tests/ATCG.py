@@ -14,7 +14,6 @@ def test():
     a.calculatePress()
     a.calculateDp(10000)
 
-    
     ss = (open("./compressionpack/encoded.txt","r").read())
     s = str(int(ss))
     c = ep.rotationCode.BinaryUnit(2)
