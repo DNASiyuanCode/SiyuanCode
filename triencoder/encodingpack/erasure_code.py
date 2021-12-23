@@ -18,7 +18,7 @@ class ErasureCode:
             self.coder = rss.RSCodec(self.param.n - self.param.k)
 
     def encode(self, filelist: np.ndarray) -> np.ndarray:
-        """encode the given matrix
+        """Encode the given matrix
 
         Each row in the input matrix presents an chunked DNA strand.
         The function will generate `N-K` strands for each K strands.
@@ -40,7 +40,7 @@ class ErasureCode:
         return np.array(ans, dtype = np.uint8).T
 
     def decode(self, filelist: np.ndarray) -> np.ndarray:
-        """decode the given matrix
+        """Decode the given matrix
 
         Reverse operation of the encode.
         """
@@ -51,4 +51,4 @@ class ErasureCode:
             for j in range(0,flist.shape[1],self.param.n):
                 partlist += self.coder.decode(flist[i , j:j+self.param.n].tobytes())[0]
             ans.append(partlist)
-        return np.array(ans , dtype = np.uint8).T
+        return np.array(ans, dtype = np.uint8).T
