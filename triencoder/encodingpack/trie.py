@@ -90,7 +90,7 @@ class Trie:
         return "".join(["ATCG"[i] for i in str_list])
 
     @staticmethod
-    def strand_to_list(strand: str) -> list[int]:
+    def strand_to_list(strand: str): #-> list[int]:
         """Convert a DNA strand to a list of integers
 
         Returns the DNA strand string. This might raise an exception if the strand contains invalid nt.
