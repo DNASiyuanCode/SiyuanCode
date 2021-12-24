@@ -1,4 +1,4 @@
-import homo,kmer,unds,gcct
+from . import homo,kmer,unds,gcct
 import json
 def calculate_error_rate(data):
     acc = 1.
