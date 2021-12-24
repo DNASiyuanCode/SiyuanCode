@@ -36,7 +36,7 @@ def test_biosys1_encode():
             block_len = 121,
             hash_length = 1,
             k = 100,
-            n = 101)
+            n = 104)
 
     bs.encode_file(filename = filename1, dnafilename = dna_filename)
     # bs.decode_file(filename = filename2, dnafilename = dna_filename)
@@ -57,7 +57,7 @@ def test_biosys1_decode():
             block_len = 121,
             hash_length = 1,
             k = 100,
-            n = 101)
+            n = 104)
 
     # bs.encode_file(filename = filename1, dnafilename = dna_filename)
     bs.decode_file(filename = filename2, dnafilename = dna_filename)
