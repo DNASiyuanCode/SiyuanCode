@@ -1,6 +1,8 @@
 default:
   image: python:3.9.9-bullseye
 
+
+
 before_script:
   - python --version
   - pip install -r requirements.txt
@@ -13,11 +15,15 @@ stages:
 # Disable for now
 # flake8:
 #   stage: Static Analysis
+#   only:
+#     - merge request
 #   script:
-#   - flake8 --max-line-length=120 .
+#     - flake8 --max-line-length=120 .
 
 pytest-test:
   stage: Test
+  only:
+    - merge request
   script:
     - echo "Run pytest"
     - pytest
