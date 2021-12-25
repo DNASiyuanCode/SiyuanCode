@@ -24,7 +24,7 @@ pytest-test:
   stage: Test
   only:
     - web
-    - merge request
+    - merge_requests
   script:
     - echo "Run pytest"
     - pytest
