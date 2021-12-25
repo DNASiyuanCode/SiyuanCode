@@ -23,6 +23,7 @@ stages:
 pytest-test:
   stage: Test
   only:
+    - web
     - merge request
   script:
     - echo "Run pytest"
