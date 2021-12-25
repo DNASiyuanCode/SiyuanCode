@@ -47,13 +47,22 @@
       <input type="file" name="file">
       <button>Encode</button>
     </form>
+    <div id="result">
+      <div id="file-content">
+      </div>
+      <div id="result-strands">
+      </div>
+    </div>
     <script>
       console.log("ssdf");
       u("form").handle("submit", async e => {
         e.preventDefault();
         const body = new FormData(e.target);
-        const data = await fetch("/api/do", { method: "POST", body }).then(res => res);
-      console.log(data.body);
+        const data = await fetch("/api/do", { method: "POST", body }).then(res => res.json());
+        u("#file-content").text(data.file_content)
+        data.dna.map((strand) => {
+          u("#result-strands").append(u("<div>").text(strand));
+        })
         return false;
       });
     </script>
