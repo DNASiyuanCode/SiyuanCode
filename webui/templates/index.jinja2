@@ -1,0 +1,169 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> TriEncodier </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/umbrellajs"></script>
+  </head>
+
+  <style type="text/css">
+    .banner {
+      background-image: url("/static/images/brano-Mm1VIPqd0OA-unsplash.jpg");
+      background-repeat: norepeat;
+      background-size: cover;
+      -webkit-mask-image: linear-gradient(to right, transparent 5%, black 100%);
+      mask-image: linear-gradient(to right, transparent 5%, black 100%);
+    }
+    .dna-strand {
+      overflow-wrap: break-word;
+    }
+    .dna-strand-template {
+      display: none;
+    }
+    #result-strands .index {
+      top: -1.5rem;
+      margin-bottom: -10rem;
+      position: relative;
+      float: left;
+    }
+    #result-strands .box {
+      margin-top: 1rem;
+    }
+    #file-content textarea {
+      margin-bottom: 2rem;
+    }
+    .hidden {
+      display: none;
+    }
+    #placeholder {
+      height: 100%;
+    }
+    .container-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      flex: 1;
+    }
+  </style>
+  <body>
+    <div class="container-wrapper">
+      <header class="hero is-info is-small">
+        <div class="hero-body">
+          <p class="title">
+            TriEncoder
+          </p>
+          <p class="subtitle">
+            An efficient and flexible encoder/decoder for DNA storage
+          </p>
+        </div>
+      </header>
+      <main>
+        <section id="input" class="box">
+          <div class="tag is-primary is-light title is-5">
+            Input Section
+          </div>
+          <div></div>
+
+          <form>
+            <div class="field" action="/api/do" method="post" enctype="multipart/form-data">
+              <label class="label">Choose a file to encode</label>
+
+              <div class="file has-name is-fullwidth">
+                <label class="file-label">
+                  <input class="file-input" type="file" name="file">
+                  <span class="file-cta">
+                    <span class="file-icon">
+                      <i class="fas fa-upload"></i>
+                    </span>
+                    <span class="file-label">
+                      Click to choose a file...
+                    </span>
+                  </span>
+                  <span class="file-name">
+                    No file is selected.
+                  </span>
+                </label>
+              </div>
+
+            </div>
+            <button class="button is-primary">Encode</button>
+          </form>
+
+          <script>
+            const fileInput = u('#input input[type=file]');
+            fileInput.handle('change', () => {
+              const fileInputFiles = fileInput.first().files
+              if (fileInputFiles.length > 0) {
+                u("#input .file-name").text(fileInputFiles[0].name);
+              }
+            });
+          </script>
+        </section>
+        <section id="result" class="box">
+          <div class="tag is-primary is-light title is-5">
+            Result Section
+          </div>
+          <div id="placeholder" class="box">
+            Data will be available after you click "Encode".
+          </div>
+          <div id="file-content" class="control hidden">
+            <textarea class="textarea is-focused" placeholder="File Content"></textarea>
+          </div>
+          <div id="result-strands">
+            <div class="box dna-strand-template">
+              <div class="tag is-primary is-light is-medium index">
+              </div>
+              <div class="dna-strand" style="margin-top: 1rem;">
+              </div>
+              <div class="tag is-primary is-light homo">
+                Homopolymer Error Rate:
+              </div>
+              <div class="tag is-primary is-light kmer">
+                Kmer Error Rate:
+              </div>
+              <div class="tag is-primary is-light unds">
+                Undesired subsequences Error Rate:
+              </div>
+              <div class="tag is-primary is-light gcct">
+                Windowed GC Content Error Rate:
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="box">
+        © 2021 TriEncoder
+
+        <!-- Banner image by <a href="https://unsplash.com/@3dparadise?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Braňo</a> on <a href="https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a> -->
+      </footer>
+    </div>
+    <script>
+      u("form").handle("submit", async e => {
+        e.preventDefault();
+        const body = new FormData(e.target);
+        const data = await fetch("/api/do", { method: "POST", body }).then(res => res.json());
+          u("#file-content textarea").text(data.file_content)
+          u("#file-content").removeClass("hidden");
+          u("#placeholder").addClass("hidden");
+          let index = 0;
+          data.dna.map((strand) => {
+            const box = u("#result-strands .dna-strand-template").clone()
+            box.find(".index").text("#" + index);
+            index += 1;
+            box.find(".dna-strand").text(strand);
+            box.find(".homo").text(box.find(".homo").text() + " " + 0.112);
+            box.find(".kmer").text(box.find(".kmer").text() + " " + 0.213);
+            box.find(".unds").text(box.find(".unds").text() + " " + 0.114);
+            box.find(".gcct").text(box.find(".gcct").text() + " " + 0.312);
+            box.removeClass("dna-strand-template");
+            u("#result-strands").append(box);
+        });
+        return false;
+      });
+    </script>
+  </body>
+</html>
