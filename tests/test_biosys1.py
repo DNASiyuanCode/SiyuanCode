@@ -33,7 +33,7 @@ def test_biosys1_encode():
 
     bs = BioSys1(file_length = stats.st_size,
             dna_length = 500,
-            block_len = 121,
+            block_len = 99,
             hash_length = 1,
             k = 100,
             n = 104)
@@ -54,7 +54,7 @@ def test_biosys1_decode():
 
     bs = BioSys1(file_length = stats.st_size,
             dna_length = 500,
-            block_len = 121,
+            block_len = 99,
             hash_length = 1,
             k = 100,
             n = 104)

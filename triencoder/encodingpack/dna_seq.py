@@ -32,6 +32,7 @@ class BioSys1:
                 t.add_strand(trie.Trie.list_to_strand(inv))
             t.calculateFail()
             t.calculatePress()
+            t.calculateInvalid()
             t.calculateDp(dna_length + 2)
 
             self.trie = t

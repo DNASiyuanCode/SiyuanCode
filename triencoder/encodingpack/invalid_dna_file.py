@@ -24,7 +24,7 @@ def txt2json(txtfile = "data/invalid.txt", jsonfile = "data/invalid.json"):
     ftxt.close()
     fjson.close()
 
-def txt2json_with_gc_content_and_aaa(txtfile = "data/invalid.txt", jsonfile = "data/invalid_tmp.json"):
+def txt2json_with_gc_content_and_aaa(txtfile = "data/invalid.txt", jsonfile = "data/invalid.json"):
     ftxt = open(txtfile,"r")
     fjson = open(jsonfile,"w")
     all = ftxt.read().split("\n")
