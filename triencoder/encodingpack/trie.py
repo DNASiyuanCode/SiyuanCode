@@ -1,3 +1,4 @@
+from . import utils
 
 class InvalidIndexException(Exception):
     def __init__(self, msg):
@@ -80,22 +81,8 @@ class Trie:
         self.root = Node(size)
         self.all_nodes = [self.root]
         self.all_strands : list[str] = []
-
-    @staticmethod
-    def list_to_strand(str_list: list) -> str:
-        """Convert a list of integers to a DNA strand string
-
-        Returns the DNA strand string.
-        """
-        return "".join(["ATCG"[i] for i in str_list])
-
-    @staticmethod
-    def strand_to_list(strand: str) -> list:
-        """Convert a DNA strand to a list of integers
-
-        Returns list[int] the DNA strand string. This might raise an exception if the strand contains invalid nt.
-        """
-        return ["ATCG".index(nt) for nt in strand]
+        self.list_to_strand = utils.list_to_strand
+        self.strand_to_list = utils.strand_to_list
 
     def try_add_strand(self, strand: str) -> None:
         """Try to add a strand to the trie

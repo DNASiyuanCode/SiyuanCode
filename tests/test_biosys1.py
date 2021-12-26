@@ -27,7 +27,7 @@ def test_biosys1():
 
     assert f1 == f2
 
-def test_biosys1_encode():
+def sub_test_biosys1_encode():
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
 
@@ -48,7 +48,7 @@ def test_biosys1_encode():
 
     assert f1 == f2
 
-def test_biosys1_decode():
+def sub_test_biosys1_decode():
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
 
@@ -69,3 +69,6 @@ def test_biosys1_decode():
 
     assert f1 == f2
 
+def test_seperated_file():
+    sub_test_biosys1_encode()
+    sub_test_biosys1_decode()
