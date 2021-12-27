@@ -24,7 +24,8 @@ def txt2json(txtfile = "data/invalid.txt", jsonfile = "data/invalid.json"):
     ftxt.close()
     fjson.close()
 
-def txt2json_with_gc_content_and_aaa(txtfile = "data/invalid.txt", jsonfile = "data/invalid.json"):
+def txt2json_with_gc_content_and_aaa(txtfile = "data/invalid.txt", jsonfile = "data/invalid.json",\
+     window_size = 5, bound_1 = .4, bound_2 = .6, ): 
     ftxt = open(txtfile,"r")
     fjson = open(jsonfile,"w")
     all = ftxt.read().split("\n")
@@ -45,7 +46,8 @@ def txt2json_with_gc_content_and_aaa(txtfile = "data/invalid.txt", jsonfile = "d
                 l.append(3)
         ans.append(l)
     ans = ans \
-        + invalid_substring_loader.gc_var(window_size=5,bound_1=.4,bound_2=.6) \
+        + invalid_substring_loader.gc_var \
+            (window_size = window_size, bound_1 = bound_1, bound_2 = bound_2) \
         + invalid_substring_loader.aaattt(length=3)
     
     json.dump(ans,fjson)

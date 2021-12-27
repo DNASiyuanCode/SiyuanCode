@@ -24,7 +24,7 @@ class BioSys1:
             # Read invalid strands
             with open(invalid_strand_path) as f:
                 self.invalid = json.load(f)
-                print(self.invalid)
+                # print(self.invalid)
 
             # Build a trie
             t = trie.Trie(dna_digits)
@@ -44,6 +44,14 @@ class BioSys1:
             self.index_length = index_length
             self.file_length = file_length
 
+    def shrink_dna_length(self):
+        all_block_length = self.block_len + self.hash_length + self.index_length
+        a = 256**(all_block_length) - 1
+        new_dna_len = 0
+        while self.trie.dp[ (new_dna_len, self.trie.root) ] < a:
+            new_dna_len += 1
+        print(new_dna_len)
+        self.dna_length = new_dna_len
 
     def encode_file(self,
                     filename = "data/hamlet.txt",
