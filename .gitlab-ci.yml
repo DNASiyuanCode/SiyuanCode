@@ -1,12 +1,12 @@
 default:
-  image: python:3.9.9-bullseye
+  image: mkvoya/python3.9-encoder:v0.1.0
 
 
 
 before_script:
   - python --version
-  - pip install -r requirements.txt
-  - pip install -r test-requirements.txt
+  - pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+  - pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r test-requirements.txt
 
 stages:
   - Static Analysis
