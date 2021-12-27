@@ -12,10 +12,10 @@ def test_biosys1():
 
     bs = BioSys1(file_length = stats.st_size,
             dna_length = 550,
-            block_len = 121,
+            block_len = 120,
             hash_length = 1,
             k = 100,
-            n = 101)
+            n = 104)
     bs.shrink_dna_length()
 
     bs.encode_file(filename = filename1, dnafilename = dna_filename)

@@ -2,12 +2,12 @@
 This is a simple local tester
 """
 import tests
-tests.test_erasure_code.test_erasure_coding()
-tests.test_trie.test_trie()
-tests.test_unit.test_unit()
-tests.test_trie.test_trie_internal1()
-tests.test_trie.test_trie_internal2()
+# tests.test_erasure_code.test_erasure_coding()
+# tests.test_trie.test_trie()
+# tests.test_unit.test_unit()
+# tests.test_trie.test_trie_internal1()
+# tests.test_trie.test_trie_internal2()
 tests.test_biosys1.test_biosys1()
-tests.test_biosys1.test_seperated_file()
-tests.test_with_simulator.test_with_simulator_outputall()
-tests.test_with_simulator.test_with_simulator()
+# tests.test_biosys1.test_seperated_file()
+# tests.test_with_simulator.test_with_simulator_outputall()
+# tests.test_with_simulator.test_with_simulator()
