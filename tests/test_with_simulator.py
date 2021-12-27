@@ -4,8 +4,8 @@ import numpy as np
 
 def test_with_simulator():
     triencoder.encodingpack.invalid_dna_file.txt2json_with_gc_content_and_aaa()
-    tests.test_biosys1.test_biosys1_encode()
-    tests.test_biosys1.test_biosys1_decode()
+    tests.test_biosys1.sub_test_biosys1_encode()
+    tests.test_biosys1.sub_test_biosys1_decode()
     errors = triencoder.simulator.error_rate_of_strands.error_rate_of_all_strands()
     for i in range(0,len(errors),104):
         sub_error_list = np.array(errors[i:i+104])
