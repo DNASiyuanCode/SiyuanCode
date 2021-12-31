@@ -1,10 +1,11 @@
 """Unit
 """
 
+
 class Unit:
 
     def __init__(self, base: int) -> None:
-        self.base = base # base of the number
+        self.base = base  # base of the number
 
     def data_to_num(self, Data: list) -> int:
         """[summary]
@@ -40,10 +41,14 @@ class Unit:
 
         return Data
 
+
 def byte_to_int(DataStr: bytes) -> int: return int.from_bytes(DataStr, "little")
 
-def int_to_byte(Num: int, length: int) -> list: return list(int.to_bytes(Num, length,'little'))
+
+def int_to_byte(Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))
+
 
 def list_to_int(DataStr: list) -> int: return int.from_bytes(bytes(DataStr), "little")
 
-def int_to_list(Num: int, length: int)-> list: return list(int.to_bytes(Num,length,'little'))
+
+def int_to_list(Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))

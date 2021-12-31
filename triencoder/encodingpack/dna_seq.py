@@ -1,24 +1,25 @@
-from . import trie, unit, erasure_code, safe_hash_algo, timer
-from .erasure_code import ErasureCode, ECparam
-from .reader import Read01toBigNum
-from .writer import Write01fromBytes
-from .timer import Timer
 import json
-import numpy as np # type: ignore
-from numpy.lib.utils import deprecate # type: ignore
+import numpy as np  # type: ignore
+
+from triencoder.encodingpack import trie, unit, safe_hash_algo
+from triencoder.encodingpack.erasure_code import ErasureCode, ECparam
+from triencoder.encodingpack.reader import Read01toBigNum
+from triencoder.encodingpack.writer import Write01fromBytes
+from triencoder.encodingpack.timer import Timer
+
 
 class BioSys1:
     def __init__(
             self,
-            invalid_strand_path = "data/invalid.json",
-            dna_digits = 4,
-            block_len = 50,
-            hash_length = 3,
-            dna_length = 280,
-            index_length = 2,
-            file_length = 100000000,
-            k = 10,
-            n = 14,
+            invalid_strand_path="data/invalid.json",
+            dna_digits=4,
+            block_len=50,
+            hash_length=3,
+            dna_length=280,
+            index_length=2,
+            file_length=100000000,
+            k=10,
+            n=14,
     ) -> None:
         with Timer("init"):
             # Read invalid strands
@@ -37,7 +38,7 @@ class BioSys1:
 
             self.trie = t
             # Record other parameters
-            self.ec = ErasureCode(ECparam(k = k, n = n))
+            self.ec = ErasureCode(ECparam(k=k, n=n))
             self.block_len = block_len
             self.hash_length = hash_length
             self.dna_length = dna_length
@@ -48,17 +49,17 @@ class BioSys1:
         all_block_length = self.block_len + self.hash_length + self.index_length
         a = 256**(all_block_length) - 1
         new_dna_len = 0
-        while self.trie.dp[ (new_dna_len, self.trie.root) ] < a:
+        while self.trie.dp[(new_dna_len, self.trie.root)] < a:
             new_dna_len += 1
         print(new_dna_len)
         self.dna_length = new_dna_len
 
     def encode_file(self,
-                    filename = "data/hamlet.txt",
-                    dnafilename = "data/dna.json"):
+                    filename="data/hamlet.txt",
+                    dnafilename="data/dna.json"):
 
         with Timer("Read Data"):
-            data = Read01toBigNum(filename, blocksize = self.block_len).readAll()
+            data = Read01toBigNum(filename, blocksize=self.block_len).readAll()
             # with open(filename, "rb") as f:
             #     data = f.read()
             # # Chunk the data into blocks.
@@ -74,7 +75,6 @@ class BioSys1:
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
                 json.dump(list_file, f)
-
 
     def encode(self, binaryData):
 
@@ -114,9 +114,8 @@ class BioSys1:
 
         return list_file
 
-    def decode_file(self,
-                   filename = "data/hamlet2.txt",
-                   dnafilename = "data/dna.json"):
+    def decode_file(self, filename="data/hamlet2.txt",
+                    dnafilename="data/dna.json"):
         with Timer("Read DNA"):
             with open(dnafilename) as f:
                 list_file = json.load(f)
@@ -135,7 +134,6 @@ class BioSys1:
     def decode(self, list_file):
         block_len = self.block_len
         HashLength = self.hash_length
-        DNA_length = self.dna_length
         Index_length = self.index_length
 
         t = self.trie
@@ -147,14 +145,16 @@ class BioSys1:
             for i in range(len(list_file)):
                 # Reproduce data
                 DNA = list_file[i]
-                if DNA == None: continue
+                if DNA is None:
+                    continue
 
                 # To binary from DNA
                 NumWithSig = t.get_index(DNA)
-                if NumWithSig is None: continue
+                if NumWithSig is None:
+                    continue
                 NumWithSig = NumWithSig
                 try:
-                    DataWithSig = unit.int_to_list(NumWithSig,block_len+HashLength+Index_length)
+                    DataWithSig = unit.int_to_list(NumWithSig, block_len + HashLength + Index_length)
                 except OverflowError:
                     continue
                 # Remove signiture
@@ -178,7 +178,7 @@ class BioSys1:
                     map_file[i] = [0] * block_len
 
         with Timer("Erasure Coding Checks"):
-            dataEC = np.array(map_file,dtype=np.uint8)
+            dataEC = np.array(map_file, dtype=np.uint8)
             data = self.ec.decode(dataEC)
 
         print(data)

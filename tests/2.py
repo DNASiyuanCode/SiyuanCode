@@ -2,18 +2,17 @@ import encodingpack
 import random
 
 block_len = 50
-reader = encodingpack.Reader.Read01toBigNum("hamlet.txt",block_len)
-writer = encodingpack.Writer.Write01fromBytes("hamlet2.txt",block_len)
+reader = encodingpack.Reader.Read01toBigNum("hamlet.txt", block_len)
+writer = encodingpack.Writer.Write01fromBytes("hamlet2.txt", block_len)
 HashLength = 3
 DNA_length = 280
 Index_length = 2
 
-
 t = encodingpack.trie.Trie(4)
-t.addString([0,0])
-t.addString([1,1])
-t.addString([2,2])
-t.addString([3,3])
+t.addString([0, 0])
+t.addString([1, 1])
+t.addString([2, 2])
+t.addString([3, 3])
 t.calculateFail()
 t.calculatePress()
 t.calculateDp(DNA_length+2)
@@ -21,22 +20,21 @@ t.calculateDp(DNA_length+2)
 list_file = []
 map_file = {}
 
-
 for i in range(400000):
     # Read data
     Data, Num = reader.readBoth()
 
     # Add index
-    DataWithIndex = encodingpack.SafeHashAlgo.indexPut(Data,i,Index_length)
+    DataWithIndex = encodingpack.SafeHashAlgo.indexPut(Data, i, Index_length)
 
     # Add signiture
-    DataWithSig = encodingpack.SafeHashAlgo.hashPut(DataWithIndex,HashLength)
+    DataWithSig = encodingpack.SafeHashAlgo.hashPut(DataWithIndex, HashLength)
     NumWithSig = encodingpack.Unit.list_to_int(DataWithSig)
 
     # To DNA
-    DNA = t.getStr(NumWithSig+1,DNA_length)
+    DNA = t.getStr(NumWithSig+1, DNA_length)
 
-    if Num == 0 :
+    if Num == 0:
         break
 
     if DNA is None:
@@ -60,7 +58,7 @@ for i in range(len(list_file)):
 
     # To binary from DNA
     NumWithSig = t.getIndex(DNA)-1
-    DataWithSig = encodingpack.Unit.int_to_list(NumWithSig,block_len+HashLength+Index_length)
+    DataWithSig = encodingpack.Unit.int_to_list(NumWithSig, block_len+HashLength+Index_length)
 
     # Remove signiture
     DataWithIndex = encodingpack.SafeHashAlgo.hashRemove(DataWithSig, HashLength)
@@ -71,7 +69,6 @@ for i in range(len(list_file)):
 
     # Remove index
     index, Data = encodingpack.SafeHashAlgo.indexRemove(DataWithIndex, Index_length)
-
 
     # # print(DataWithSig)
     # # print(DataWithSig2)

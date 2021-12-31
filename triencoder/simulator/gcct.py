@@ -1,6 +1,8 @@
 from math import ceil
 
 default_window_size = 15
+
+
 def default_error_function(gc_percentage, base=None):
     """
     Default function to calculate error probabilities based on the gc_content.
