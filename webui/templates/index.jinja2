@@ -119,17 +119,23 @@
               </div>
               <div class="dna-strand" style="margin-top: 1rem;">
               </div>
-              <div class="tag is-primary is-light homo">
+              <div class="tag has-text-black is-light overall">
+                Overall Error Rate:
+              </div>
+              <div class="tag has-text-black is-light homo">
                 Homopolymer Error Rate:
               </div>
-              <div class="tag is-primary is-light kmer">
+              <div class="tag has-text-black is-light kmer">
                 Kmer Error Rate:
               </div>
-              <div class="tag is-primary is-light unds">
+              <div class="tag has-text-black is-light unds">
                 Undesired subsequences Error Rate:
               </div>
-              <div class="tag is-primary is-light gcct">
+              <div class="tag has-text-black is-light gcct">
                 Windowed GC Content Error Rate:
+              </div>
+              <div class="tag has-text-black is-light ovgc">
+                Overall GC Content Error Rate:
               </div>
             </div>
           </div>
@@ -142,9 +148,23 @@
       </footer>
     </div>
     <script>
+      function getColorBetween(colorFrom, colorTo, fraction) {
+        // colorFrom if fraction == 0
+        // colorTo if fraction == 1
+        function between(hex1, hex2, fraction) {
+          const l = parseInt(hex1, 16);
+          const r = parseInt(hex2, 16);
+          const m = (l + (r - l) * fraction).toString(16).split(".")[0];
+          return m.length == 1 ? "0" + m : m;
+        }
+        return "#" + between(colorFrom.substr(1, 2), colorTo.substr(1, 2), fraction)
+                   + between(colorFrom.substr(3, 2), colorTo.substr(3, 2), fraction)
+                   + between(colorFrom.substr(5, 2), colorTo.substr(5, 2), fraction);
+      }
       u("form").handle("submit", async e => {
         e.preventDefault();
         const body = new FormData(e.target);
+
         const data = await fetch("/api/do", { method: "POST", body }).then(res => res.json());
           u("#file-content textarea").text(data.file_content)
           u("#file-content").removeClass("hidden");
@@ -154,11 +174,14 @@
             const box = u("#result-strands .dna-strand-template").clone()
             box.find(".index").text("#" + index);
             index += 1;
-            box.find(".dna-strand").text(strand);
-            box.find(".homo").text(box.find(".homo").text() + " " + 0.112);
-            box.find(".kmer").text(box.find(".kmer").text() + " " + 0.213);
-            box.find(".unds").text(box.find(".unds").text() + " " + 0.114);
-            box.find(".gcct").text(box.find(".gcct").text() + " " + 0.312);
+            box.find(".dna-strand").text(strand.strand);
+            const err_names = [".overall", ".homo", ".kmer", ".unds", ".gcct", ".ovgc"];
+            for (let i = 0; i < err_names.length; ++i) {
+              const el = box.find(err_names[i]);
+              const fixed = strand.error_rates[i].toFixed(2);
+              el.text(el.text() + " " + fixed);
+              el.first().style.backgroundColor = getColorBetween("#49C774", "#FF3860", fixed);
+            }
             box.removeClass("dna-strand-template");
             u("#result-strands").append(box);
         });
