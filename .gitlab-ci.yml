@@ -12,13 +12,12 @@ stages:
   - Static Analysis
   - Test
 
-# Disable for now
-# flake8:
-#   stage: Static Analysis
-#   only:
-#     - merge request
-#   script:
-#     - flake8 --max-line-length=120 .
+flake8:
+  stage: Static Analysis
+  only:
+    - merge request
+  script:
+    - flake8 --max-line-length=120 .
 
 pytest-test:
   stage: Test
