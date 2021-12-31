@@ -1,4 +1,4 @@
-import regex as re
+import regex as re  # type: ignore
 
 undesired_ssequences = [
     {
