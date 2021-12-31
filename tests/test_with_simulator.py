@@ -4,6 +4,7 @@ from triencoder.encodingpack.invalid_dna_file import txt2json_with_gc_content_an
 from triencoder.simulator.error_rate_of_strands import error_rate_of_all_strands
 from . import test_biosys1
 
+
 def test_with_simulator():
     txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=.8)
     test_biosys1.sub_test_biosys1_encode()
