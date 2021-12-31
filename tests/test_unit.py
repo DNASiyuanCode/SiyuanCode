@@ -1,5 +1,6 @@
 from triencoder.encodingpack.unit import Unit
 
+
 def test_unit():
     u = Unit(3)
     for i in range(3 ** 10):

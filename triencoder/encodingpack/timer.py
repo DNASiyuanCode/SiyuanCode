@@ -1,11 +1,12 @@
 import time
 
+
 class Timer:
     """
     Timer class to report the elapsed time.
     """
 
-    def __init__(self, msg = ""):
+    def __init__(self, msg=""):
         self.start_time = None
         self.msg = msg
 

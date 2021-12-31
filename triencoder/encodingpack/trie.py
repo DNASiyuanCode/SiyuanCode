@@ -1,31 +1,44 @@
 from . import utils
 from typing import List
+
+
 class InvalidIndexException(Exception):
+
     def __init__(self, msg):
         self.msg = msg
+
     def __str__(self):
         return self.msg
+
+
 class IndexOutOfRangeException(Exception):
+
     def __init__(self, msg):
         self.msg = msg
+
     def __str__(self):
         return self.msg
+
+
 class InvalidStrandException(Exception):
+
     def __init__(self, msg):
         self.msg = msg
+
     def __str__(self):
         return self.msg
+
 
 class Node:
 
-    son:list
-    fail:None
-    press:list
-    valid:bool
-    info:str
+    son: list
+    fail: None
+    press: list
+    valid: bool
+    info: str
     # parent:None
 
-    def __init__(self, size = 2) -> None:
+    def __init__(self, size=2) -> None:
         """[summary]
 
         Args:
@@ -45,33 +58,37 @@ class Node:
             str: [description]
         """
         # return "son:"+str(self.son)+" \tfail:"+str(self.fail)+" \tpress:"+str(self.press)
-        ans = "%10s"%self.info+",\t"
+        ans = "%10s" % self.info + ",\t"
         for s in self.son:
             if s is not None:
-                ans += "%10s"%s.info
+                ans += "%10s" % s.info
             else:
-                ans += "%10s"%"None"
+                ans += "%10s" % "None"
             ans += ",\t"
         if (self.fail is not None):
-            ans += "fail=%10s"%self.fail.info+",\t"
+            ans += "fail=%10s" % self.fail.info + ",\t"
         else:
-            ans += "fail=%10s"%"None"+",\t"
+            ans += "fail=%10s" % "None" + ",\t"
         for s in self.press:
             if s is not None:
-                ans += "%10s"%s.info
+                ans += "%10s" % s.info
             else:
-                ans += "%10s"%"None"
+                ans += "%10s" % "None"
             ans += ",\t"
 
         return ans
-def ListtoStr(l):
-    if l is None: return None
-    return "".join(["ATCG"[i] for i in l])
+
+
+def ListtoStr(_list):
+    if _list is None:
+        return None
+    return "".join(["ATCG"[i] for i in _list])
+
 
 class Trie:
     """A trie that stores the patterns of all invalid strands."""
 
-    def __init__(self, size = 2) -> None:
+    def __init__(self, size=2) -> None:
         """[summary]
 
         Args:
@@ -80,9 +97,10 @@ class Trie:
         self.size = size
         self.root = Node(size)
         self.all_nodes = [self.root]
-        self.all_strands : list[str] = []
+        self.all_strands: list[str] = []
         # self.list_to_strand = utils.list_to_strand
         # self.strand_to_list = utils.strand_to_list
+
     @staticmethod
     def list_to_strand(str_list: list) -> str:
         """Convert a list of integers to a DNA strand string
@@ -110,7 +128,6 @@ class Trie:
         """Try to add a strand in list form."""
         self.try_add_strand(self.list_to_strand(str_list))
 
-
     def add_ok(self):
         """Complete the strand, remove duplicated strands
 
@@ -130,12 +147,12 @@ class Trie:
 
     def add_strand(self, strand: str):
         """Add a DNA strand to the trie."""
-        now = self.root # now is the pointer used to traverse the tree
+        now = self.root  # now is the pointer used to traverse the tree
         info = []
         _list = self.strand_to_list(strand)
         for item in _list:
             info.append(str(item))
-            if now.son[item] == None:
+            if now.son[item] is None:
                 now.son[item] = Node(self.size)
                 self.all_nodes.append(now.son[item])
                 # now.son[item].parent = now
@@ -151,7 +168,7 @@ class Trie:
         """
         print(now)
         for i in range(self.size):
-            if now.son[i] != None:
+            if now.son[i] is not None:
                 self.walk_print(now.son[i])
 
     def _str(self):
@@ -170,7 +187,8 @@ class Trie:
                 if now.son[s] is not None:
                     cQueue.append(now.son[s])
                     f = now.fail
-                    while (f is not None and f.son[s] is None): f = f.fail
+                    while (f is not None and f.son[s] is None):
+                        f = f.fail
                     if (f is None):
                         now.son[s].fail = self.root
                     else:
@@ -191,10 +209,9 @@ class Trie:
                     f = now.fail
                     if (f is None):
                         pass
-                    elif not f.valid :
+                    elif not f.valid:
                         now.valid = False
             i += 1
-
 
     def calculatePress(self):
         """Build a trie automaton for invalid DNA strands
@@ -210,7 +227,8 @@ class Trie:
                     now.press[s] = now.son[s]
                 else:
                     f = now.fail
-                    while (f is not None and f.son[s] is None): f = f.fail
+                    while (f is not None and f.son[s] is None):
+                        f = f.fail
                     if (f is None):
                         now.press[s] = self.root
                     else:
@@ -256,7 +274,7 @@ class Trie:
         for i in range(len(_list)):
             for j in range(_list[i]):
                 ans += self.dp[(len(_list) - i - 1, chain[i].press[j])]
-        return ans - 1 # minus 1 because `ans` is 1-based
+        return ans - 1  # minus 1 because `ans` is 1-based
 
     def get_strand(self, index: int, strlen: int) -> str:
         """Return the `index`-th valid strand of length `strlen`

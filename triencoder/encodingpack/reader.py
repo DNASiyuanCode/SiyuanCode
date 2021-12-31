@@ -1,5 +1,5 @@
-import numpy as np # type: ignore
-from typing import Optional
+import numpy as np  # type: ignore
+
 
 class Read01toBigNum:
 
@@ -16,6 +16,7 @@ class Read01toBigNum:
 
         return bytes_to_nparray(all_bytes, self.blocksize)
 
+
 def bytes_to_nparray(all_bytes: bytes, blocksize: int) -> np.array:
     """Chunk the bytes to a row of blocks."""
 
@@ -28,12 +29,14 @@ def bytes_to_nparray(all_bytes: bytes, blocksize: int) -> np.array:
 
         # Get the data and apply padding if needed
         data: list[int] = list(block)
-        while len(data) < blocksize : data.append(0)
+        while len(data) < blocksize:
+            data.append(0)
 
         # Add to result
         res.append(data)
 
-    return np.array(res, dtype = np.uint8)
+    return np.array(res, dtype=np.uint8)
+
 
 class ReadWithErasureCode:
 

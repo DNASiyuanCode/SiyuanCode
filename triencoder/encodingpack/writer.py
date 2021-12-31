@@ -1,5 +1,6 @@
 from . import unit
 
+
 class Write01fromBytes:
 
     def __init__(self, filename: str, blocksize: int) -> None:
@@ -10,7 +11,7 @@ class Write01fromBytes:
             blocksize (int): [description]
         """
         self.filename = filename
-        self.file = open(filename,"wb")
+        self.file = open(filename, "wb")
         self.blocksize = blocksize
         self.u = unit.Unit(256)
 
