@@ -1,7 +1,7 @@
 import numpy as np  # type: ignore
 
-from triencoder.encodingpack.invalid_dna_file import txt2json_with_gc_content_and_aaa
-from triencoder.simulator.error_rate_of_strands import error_rate_of_all_strands
+from teacoder.encodingpack.invalid_dna_file import txt2json_with_gc_content_and_aaa
+from teacoder.simulator.error_rate_of_strands import error_rate_of_all_strands
 from . import test_biosys1
 
 

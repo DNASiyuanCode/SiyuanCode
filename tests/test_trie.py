@@ -1,5 +1,5 @@
-from triencoder.encodingpack.trie import Trie, IndexOutOfRangeException, InvalidStrandException
-from triencoder.encodingpack.rotation_code import RotationCode
+from teacoder.encodingpack.trie import Trie, IndexOutOfRangeException, InvalidStrandException
+from teacoder.encodingpack.rotation_code import RotationCode
 
 
 def test_trie():

@@ -1,4 +1,4 @@
-from triencoder.encodingpack.unit import Unit
+from teacoder.encodingpack.unit import Unit
 
 
 def test_unit():

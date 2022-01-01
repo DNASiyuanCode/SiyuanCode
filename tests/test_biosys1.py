@@ -1,4 +1,4 @@
-from triencoder.encodingpack.dna_seq import BioSys1
+from teacoder.encodingpack.dna_seq import BioSys1
 import os
 
 filename1 = "tests/samples/hamlet.txt"

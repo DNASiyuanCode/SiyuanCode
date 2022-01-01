@@ -3,9 +3,9 @@ from fastapi import FastAPI, Request, File, UploadFile
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from triencoder.encodingpack.dna_seq import BioSys1
-from triencoder.encodingpack.reader import bytes_to_nparray
-from triencoder.simulator.Overall import calculate_acc_list
+from teacoder.encodingpack.dna_seq import BioSys1
+from teacoder.encodingpack.reader import bytes_to_nparray
+from teacoder.simulator.Overall import calculate_acc_list
 
 app = FastAPI()
 
