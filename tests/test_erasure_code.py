@@ -1,6 +1,6 @@
 #!/bin/python3
 
-import triencoder.encodingpack.erasure_code as ec
+import teacoder.encodingpack.erasure_code as ec
 import reedsolo as rss  # type: ignore
 import numpy as np  # type: ignore
 

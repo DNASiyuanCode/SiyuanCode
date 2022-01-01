@@ -1,11 +1,11 @@
 import json
 import numpy as np  # type: ignore
 
-from triencoder.encodingpack import trie, unit, safe_hash_algo
-from triencoder.encodingpack.erasure_code import ErasureCode, ECparam
-from triencoder.encodingpack.reader import Read01toBigNum
-from triencoder.encodingpack.writer import Write01fromBytes
-from triencoder.encodingpack.timer import Timer
+from teacoder.encodingpack import trie, unit, safe_hash_algo
+from teacoder.encodingpack.erasure_code import ErasureCode, ECparam
+from teacoder.encodingpack.reader import Read01toBigNum
+from teacoder.encodingpack.writer import Write01fromBytes
+from teacoder.encodingpack.timer import Timer
 
 
 class BioSys1:

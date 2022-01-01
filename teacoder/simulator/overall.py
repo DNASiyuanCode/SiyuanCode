@@ -1,4 +1,4 @@
-from triencoder.simulator import homo, kmer, unds, gcct
+from teacoder.simulator import homo, kmer, unds, gcct
 
 
 def calculate_error_rate(data):

@@ -1,6 +1,6 @@
-# TriEncoder for DNA storage
+# TeaCoder for DNA storage
 
-TriEncoder is an efficient and flexible encoder that transforms binary data to DNA sequences so that the data can be stored in form of DNA.
+TeaCoder is an efficient and flexible encoder that transforms binary data to DNA sequences so that the data can be stored in form of DNA.
 
 
 ## Test and development
@@ -15,9 +15,9 @@ pytest # run test
 
 ## Project structure
 
-- `triencoder`: the main package
+- `teacoder`: the main package
   - `compressionpack`: a Huffman coding is implemented
-  - `encodingpack`: the main implementation of triencoder
+  - `encodingpack`: the main implementation of teacoder
   - `simulator`: a simulation from [MESA - MOSLA Error Simulator](https://github.com/umr-ds/mesa_dna_sim)
 - `tests`: where all test files stay
 - `webui`: a web interface to use the encoder/decoder

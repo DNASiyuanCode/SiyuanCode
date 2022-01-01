@@ -1,5 +1,5 @@
 import json
-from triencoder.encodingpack.invalid_substring_loader import gc_var, aaattt
+from teacoder.encodingpack.invalid_substring_loader import gc_var, aaattt
 
 
 def txt2json(txtfile="data/invalid.txt", jsonfile="data/invalid.json"):
