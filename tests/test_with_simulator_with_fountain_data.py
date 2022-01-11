@@ -15,6 +15,7 @@ def test_with_simulator_with_fountain_data():
     fact = [1]
     for i in range(200):
         fact.append(fact[-1]*(i+1))
+    err_list_for_groups = []
     for i in range(0, len(errors), n):
         sub_error_list = np.array(errors[i:i+n])
         expected_strands = float(np.sum(1-sub_error_list))
@@ -25,9 +26,9 @@ def test_with_simulator_with_fountain_data():
         acc = 0
         for j in range(nn-kk+1):
             acc = acc + fact[nn]//fact[nn-j]//fact[j] * (mean_acc**(nn-j)) *((1-mean_acc)**j)
-
+        err_list_for_groups.append(1-acc)
         print("%8.2f /%6.1f =%8.4f Group Err = %8.12f" % (expected_strands, sub_error_list.shape[0], mean_acc, 1-acc))
-        
+    print(np.array(err_list_for_groups).mean())        
 
 def test_with_simulator_outputall_with_fountain_data():
     txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=.8)
