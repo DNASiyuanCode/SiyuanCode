@@ -6,9 +6,9 @@ from . import test_biosys1_with_fountain_data as test_biosys1
 
 
 def test_with_simulator_with_fountain_data():
-    txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=.8)
+    txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=1.)
     n = 104
-    k = 94
+    k = 100
     test_biosys1.sub_test_biosys1_encode()
     test_biosys1.sub_test_biosys1_decode()
     errors = error_rate_of_all_strands()
@@ -31,7 +31,7 @@ def test_with_simulator_with_fountain_data():
     print(np.array(err_list_for_groups).mean())        
 
 def test_with_simulator_outputall_with_fountain_data():
-    txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=.8)
+    txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=1.)
     test_biosys1.sub_test_biosys1_encode()
     test_biosys1.sub_test_biosys1_decode()
     errors = error_rate_of_all_strands()

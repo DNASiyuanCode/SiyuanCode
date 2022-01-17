@@ -37,7 +37,7 @@ def sub_test_biosys1_encode():
                  dna_length=550,
                  block_len=120,
                  hash_length=1,
-                 k=94,
+                 k=100,
                  n=104)
     bs.shrink_dna_length()
 
@@ -56,7 +56,7 @@ def sub_test_biosys1_decode():
                  dna_length=550,
                  block_len=120,
                  hash_length=1,
-                 k=94,
+                 k=100,
                  n=104)
     bs.shrink_dna_length()
 
