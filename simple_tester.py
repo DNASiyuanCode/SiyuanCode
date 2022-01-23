@@ -11,4 +11,7 @@ import tests
 # tests.test_biosys1.test_seperated_file()
 # tests.test_with_simulator.test_with_simulator_outputall()
 # tests.test_with_simulator.test_with_simulator()
-tests.test_with_simulator_with_fountain_data.test_with_simulator_with_fountain_data()
+# tests.test_with_simulator_with_fountain_data.test_with_simulator_with_fountain_data()
+# tests.test_biosys1_with_sjtu_data.sub_test_biosys1_encode()
+# tests.test_biosys1_with_sjtu_data.sub_test_biosys1_decode()
+tests.test_with_simulator_with_sjtu_data.test_with_simulator()

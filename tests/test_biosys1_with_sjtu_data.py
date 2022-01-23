@@ -1,0 +1,71 @@
+from teacoder.encodingpack.dna_seq import BioSys1
+import os
+
+filename1 = "tests/samples/sjtu.txt"
+filename2 = "tests/scratch/sjtu.decode.txt"
+dna_filename = "tests/scratch/dna_sjtu.json"
+
+
+def test_biosys1():
+    stats = os.stat(filename1)
+    print('Size of file is', stats.st_size, 'bytes')
+
+    bs = BioSys1(file_length=stats.st_size,
+                 dna_length=550,
+                 block_len=120,
+                 hash_length=1,
+                 k=100,
+                 n=104)
+    bs.shrink_dna_length()
+
+    bs.encode_file(filename=filename1, dnafilename=dna_filename)
+    bs.decode_file(filename=filename2, dnafilename=dna_filename)
+
+    with open(filename1, "rb") as f:
+        f1 = f.read()
+    with open(filename2, "rb") as f:
+        f2 = f.read()
+
+    assert f1 == f2
+
+
+def sub_test_biosys1_encode(k=200-10, n=200):
+    stats = os.stat(filename1)
+    print('Size of file is', stats.st_size, 'bytes')
+
+    bs = BioSys1(file_length=stats.st_size,
+                 dna_length=550,
+                 block_len=46,
+                 hash_length=1,
+                 index_length=1,
+                 k=k,
+                 n=n)
+    bs.shrink_dna_length()
+
+    bs.encode_file(filename=filename1, dnafilename=dna_filename)
+
+def sub_test_biosys1_decode(k=200-10, n=200):
+    stats = os.stat(filename1)
+    print('Size of file is', stats.st_size, 'bytes')
+
+    bs = BioSys1(file_length=stats.st_size,
+                 dna_length=550,
+                 block_len=46,
+                 hash_length=1,
+                 index_length=1,
+                 k=k,
+                 n=n)
+    bs.shrink_dna_length()
+
+    bs.decode_file(filename=filename2, dnafilename=dna_filename)
+
+    with open(filename1, "rb") as f:
+        f1 = f.read()
+    with open(filename2, "rb") as f:
+        f2 = f.read()
+    assert f1 == f2
+
+
+def test_seperated_file():
+    sub_test_biosys1_encode()
+    sub_test_biosys1_decode()

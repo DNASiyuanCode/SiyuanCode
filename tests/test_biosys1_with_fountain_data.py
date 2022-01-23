@@ -34,11 +34,11 @@ def sub_test_biosys1_encode():
     print('Size of file is', stats.st_size, 'bytes')
 
     bs = BioSys1(file_length=stats.st_size,
-                 dna_length=550,
+                 dna_length=600,
                  block_len=120,
                  hash_length=1,
-                 k=100,
-                 n=104)
+                 k=200-10,
+                 n=200)
     bs.shrink_dna_length()
 
     bs.encode_file(filename=filename1, dnafilename=dna_filename)
@@ -53,11 +53,11 @@ def sub_test_biosys1_decode():
     print('Size of file is', stats.st_size, 'bytes')
 
     bs = BioSys1(file_length=stats.st_size,
-                 dna_length=550,
+                 dna_length=600,
                  block_len=120,
                  hash_length=1,
-                 k=100,
-                 n=104)
+                 k=200-10,
+                 n=200)
     bs.shrink_dna_length()
 
     # bs.encode_file(filename = filename1, dnafilename = dna_filename)
