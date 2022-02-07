@@ -56,7 +56,8 @@ class BioSys1:
 
     def encode_file(self,
                     filename="data/hamlet.txt",
-                    dnafilename="data/dna.json"):
+                    dnafilename="data/dna.json",
+                    indent=0):
 
         with Timer("Read Data"):
             data = Read01toBigNum(filename, blocksize=self.block_len).readAll()
@@ -74,7 +75,7 @@ class BioSys1:
 
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
-                json.dump(list_file, f)
+                json.dump(list_file, f, indent=indent)
 
     def encode(self, binaryData):
 

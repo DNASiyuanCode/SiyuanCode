@@ -42,7 +42,7 @@ def sub_test_biosys1_encode(k=200-10, n=200):
                  n=n)
     bs.shrink_dna_length()
 
-    bs.encode_file(filename=filename1, dnafilename=dna_filename)
+    bs.encode_file(filename=filename1, dnafilename=dna_filename,indent=2)
 
 def sub_test_biosys1_decode(k=200-10, n=200):
     stats = os.stat(filename1)
