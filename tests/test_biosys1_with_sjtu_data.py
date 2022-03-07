@@ -1,9 +1,9 @@
 from teacoder.encodingpack.dna_seq import BioSys1
 import os
 
-filename1 = "tests/samples/sjtu.txt"
-filename2 = "tests/scratch/sjtu.decode.txt"
-dna_filename = "tests/scratch/dna_sjtu.json"
+filename1 = "tests/samples/sjtu_en.zip"
+filename2 = "tests/scratch/sjtu_en.decode.zip"
+dna_filename = "tests/scratch/dna_sjtu_en.json"
 
 
 def test_biosys1():
@@ -35,7 +35,7 @@ def sub_test_biosys1_encode(k=200-10, n=200):
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=550,
-                 block_len=46,
+                 block_len=23,
                  hash_length=1,
                  index_length=1,
                  k=k,
@@ -50,7 +50,7 @@ def sub_test_biosys1_decode(k=200-10, n=200):
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=550,
-                 block_len=46,
+                 block_len=23,
                  hash_length=1,
                  index_length=1,
                  k=k,

@@ -36,7 +36,7 @@ def txt2json_with_gc_content_and_aaa(txtfile="data/invalid.txt", jsonfile="data/
     for i in range(all.count("")):
         all.remove("")
 
-    print(all)
+    # print(all)
     ans = []
 
     for ss in all:

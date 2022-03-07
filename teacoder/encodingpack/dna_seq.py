@@ -51,7 +51,7 @@ class BioSys1:
         new_dna_len = 0
         while self.trie.dp[(new_dna_len, self.trie.root)] < a:
             new_dna_len += 1
-        print(new_dna_len)
+        print("- dna length: ",new_dna_len)
         self.dna_length = new_dna_len
 
     def encode_file(self,
@@ -71,7 +71,7 @@ class BioSys1:
             # print(data)
 
         list_file = self.encode(data)
-        print(len(list_file))
+        print("# strands: ",len(list_file))
 
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
@@ -182,5 +182,5 @@ class BioSys1:
             dataEC = np.array(map_file, dtype=np.uint8)
             data = self.ec.decode(dataEC)
 
-        print(data)
+        # print(data)
         return data
