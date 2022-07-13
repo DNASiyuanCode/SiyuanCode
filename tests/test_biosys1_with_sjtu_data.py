@@ -35,14 +35,14 @@ def sub_test_biosys1_encode(k=200-10, n=200):
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=550,
-                 block_len=23,
+                 block_len=21,
                  hash_length=1,
                  index_length=1,
                  k=k,
                  n=n)
     bs.shrink_dna_length()
 
-    bs.encode_file(filename=filename1, dnafilename=dna_filename,indent=2)
+    bs.encode_file(filename=filename1, dnafilename=dna_filename, indent=2)
 
 def sub_test_biosys1_decode(k=200-10, n=200):
     stats = os.stat(filename1)
@@ -50,7 +50,7 @@ def sub_test_biosys1_decode(k=200-10, n=200):
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=550,
-                 block_len=23,
+                 block_len=21,
                  hash_length=1,
                  index_length=1,
                  k=k,

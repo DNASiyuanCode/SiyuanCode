@@ -14,4 +14,13 @@ import tests
 # tests.test_with_simulator_with_fountain_data.test_with_simulator_with_fountain_data()
 # tests.test_biosys1_with_sjtu_data.sub_test_biosys1_encode()
 # tests.test_biosys1_with_sjtu_data.sub_test_biosys1_decode()
-tests.test_with_simulator_with_sjtu_data.test_with_simulator()
+
+
+# tests.test_with_simulator_with_sjtu_data.test_with_simulator()
+# tests.test_with_simulator_with_sjtu_data.test_with_simulator_non_tight()
+
+
+tests.test_with_simulator_with_fountain_data.test_with_simulator_with_fountain_data()
+
+# import tests.testof_fountain
+# tests.testof_fountain.alltest_fountain()

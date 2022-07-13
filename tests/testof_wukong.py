@@ -27,4 +27,4 @@ def analysis_fountain():
 def alltest_fountain():
     testof_fountain()
     analysis_fountain()
-alltest_fountain()
+# alltest_fountain()

@@ -35,9 +35,10 @@ def sub_test_biosys1_encode():
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=600,
-                 block_len=120,
+                 block_len=32,
                  hash_length=1,
-                 k=200-10,
+                 k=200-3,
+                 index_length=3,
                  n=200)
     bs.shrink_dna_length()
 
@@ -54,9 +55,10 @@ def sub_test_biosys1_decode():
 
     bs = BioSys1(file_length=stats.st_size,
                  dna_length=600,
-                 block_len=120,
+                 block_len=32,
                  hash_length=1,
-                 k=200-10,
+                 k=200-3,
+                 index_length=3,
                  n=200)
     bs.shrink_dna_length()
 

@@ -53,7 +53,12 @@ class BioSys1:
             new_dna_len += 1
         print("- dna length: ",new_dna_len)
         self.dna_length = new_dna_len
-
+        tmp = (self.file_length - 1) // self.block_len + 1
+        self.strand_number = (
+            ((tmp - 1) // (self.ec.param.k) + 1 ) 
+            * (self.ec.param.n - self.ec.param.k)
+            + tmp
+        )
     def encode_file(self,
                     filename="data/hamlet.txt",
                     dnafilename="data/dna.json",
@@ -72,7 +77,7 @@ class BioSys1:
 
         list_file = self.encode(data)
         print("# strands: ",len(list_file))
-
+        print(self.strand_number)
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
                 json.dump(list_file, f, indent=indent)
@@ -139,7 +144,7 @@ class BioSys1:
 
         t = self.trie
 
-        map_file = [None]*len(list_file)
+        map_file = [None]*self.strand_number
 
         with Timer("DNA Degeneration"):
 
