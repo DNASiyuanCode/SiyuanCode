@@ -1,5 +1,7 @@
 from math import ceil
-
+import numpy as np
+import scipy
+from . import utils
 default_window_size = 15
 
 
@@ -78,6 +80,7 @@ def overall_gc_content(sequence, error_function=default_error_function):
     """
     if error_function is None:
         error_function = default_error_function
+        # error_function = u
     # returns a list of dicts, each dict has the following entries: base, startpos, endpos, errorprob
     result = []
     length = len(sequence)
