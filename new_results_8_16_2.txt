@@ -1,0 +1,720 @@
+2
+Size of file is 2145290 bytes
+init Time: 0.546985 s
+- dna length:  102
+Read Data Time: 0.201165 s
+Erasure Coding Time: 0.990231 s
+DNA Generation Time: 11.170230 s
+# strands:  108349
+108349
+Store DNA Time: 0.191367 s
+Size of file is 2145290 bytes
+init Time: 0.525589 s
+- dna length:  102
+Read DNA Time: 0.040464 s
+DNA Degeneration Time: 8.592946 s
+Erasure Coding Checks Time: 0.912668 s
+Output File Time: 0.136818 s
+system_error 1.0
+single_error 0.030767586732705996
+
+5
+Size of file is 2145290 bytes
+init Time: 0.522978 s
+- dna length:  102
+Read Data Time: 0.191163 s
+Erasure Coding Time: 1.678148 s
+DNA Generation Time: 10.712380 s
+# strands:  110020
+110020
+Store DNA Time: 0.194807 s
+Size of file is 2145290 bytes
+init Time: 0.524649 s
+- dna length:  102
+Read DNA Time: 0.044703 s
+DNA Degeneration Time: 8.670890 s
+Erasure Coding Checks Time: 2.055610 s
+Output File Time: 0.140993 s
+system_error 1.0
+single_error 0.03077831659840815
+
+10
+Size of file is 2145290 bytes
+init Time: 0.537168 s
+- dna length:  102
+Read Data Time: 0.195729 s
+Erasure Coding Time: 2.805293 s
+DNA Generation Time: 11.149070 s
+# strands:  112915
+112915
+Store DNA Time: 0.207661 s
+Size of file is 2145290 bytes
+init Time: 0.543526 s
+- dna length:  102
+Read DNA Time: 0.043712 s
+DNA Degeneration Time: 8.902721 s
+Erasure Coding Checks Time: 4.006009 s
+Output File Time: 0.151502 s
+system_error 0.9999999999954096
+single_error 0.03062063863760092
+
+15
+Size of file is 2145290 bytes
+init Time: 0.509989 s
+- dna length:  102
+Read Data Time: 0.190475 s
+Erasure Coding Time: 3.951405 s
+DNA Generation Time: 11.110979 s
+# strands:  115965
+115965
+Store DNA Time: 0.200949 s
+Size of file is 2145290 bytes
+init Time: 0.547936 s
+- dna length:  102
+Read DNA Time: 0.053694 s
+DNA Degeneration Time: 9.081166 s
+Erasure Coding Checks Time: 6.048253 s
+Output File Time: 0.135506 s
+system_error 0.23673304503353398
+single_error 0.03058711088453837
+
+20
+Size of file is 2145290 bytes
+init Time: 0.532700 s
+- dna length:  102
+Read Data Time: 0.195613 s
+Erasure Coding Time: 5.151918 s
+DNA Generation Time: 11.420387 s
+# strands:  119185
+119185
+Store DNA Time: 0.215419 s
+Size of file is 2145290 bytes
+init Time: 0.501474 s
+- dna length:  102
+Read DNA Time: 0.044993 s
+DNA Degeneration Time: 9.314124 s
+Erasure Coding Checks Time: 8.072631 s
+Output File Time: 0.141168 s
+system_error 0.0007026282489385194
+single_error 0.030653572835771064
+
+25
+Size of file is 2145290 bytes
+init Time: 0.533492 s
+- dna length:  102
+Read Data Time: 0.195612 s
+Erasure Coding Time: 6.200845 s
+DNA Generation Time: 11.897647 s
+# strands:  122590
+122590
+Store DNA Time: 0.220192 s
+Size of file is 2145290 bytes
+init Time: 0.533909 s
+- dna length:  102
+Read DNA Time: 0.046353 s
+DNA Degeneration Time: 9.631864 s
+Erasure Coding Checks Time: 10.356881 s
+Output File Time: 0.143072 s
+system_error 3.9712480326414834e-07
+single_error 0.030664865668920325
+
+30
+Size of file is 2145290 bytes
+init Time: 0.532760 s
+- dna length:  102
+Read Data Time: 0.200490 s
+Erasure Coding Time: 7.194454 s
+DNA Generation Time: 12.146646 s
+# strands:  126195
+126195
+Store DNA Time: 0.234856 s
+Size of file is 2145290 bytes
+init Time: 0.562724 s
+- dna length:  102
+Read DNA Time: 0.049816 s
+DNA Degeneration Time: 9.899214 s
+Erasure Coding Checks Time: 12.670538 s
+Output File Time: 0.139148 s
+system_error 7.918299349540803e-11
+single_error 0.030662163831418707
+
+40
+Size of file is 2145290 bytes
+init Time: 0.530898 s
+- dna length:  102
+Read Data Time: 0.145549 s
+Erasure Coding Time: 9.239705 s
+DNA Generation Time: 12.861264 s
+# strands:  134105
+134105
+Store DNA Time: 0.239686 s
+Size of file is 2145290 bytes
+init Time: 0.556752 s
+- dna length:  102
+Read DNA Time: 0.055637 s
+DNA Degeneration Time: 10.671226 s
+Erasure Coding Checks Time: 17.976661 s
+Output File Time: 0.134917 s
+system_error 2.886579864025407e-15
+single_error 0.030637501635753676
+
+50
+Size of file is 2145290 bytes
+init Time: 0.510412 s
+- dna length:  102
+Read Data Time: 0.187149 s
+Erasure Coding Time: 11.470238 s
+DNA Generation Time: 13.713054 s
+# strands:  143065
+143065
+Store DNA Time: 0.251006 s
+Size of file is 2145290 bytes
+init Time: 0.546520 s
+- dna length:  102
+Read DNA Time: 0.054854 s
+DNA Degeneration Time: 11.232784 s
+Erasure Coding Checks Time: 24.347483 s
+Output File Time: 0.137288 s
+system_error 7.771561172376096e-16
+single_error 0.03062754966034226
+
+2
+Size of file is 2145290 bytes
+init Time: 0.530043 s
+- dna length:  200
+Read Data Time: 0.118116 s
+Erasure Coding Time: 0.962615 s
+DNA Generation Time: 9.782251 s
+# strands:  49251
+49251
+Store DNA Time: 0.154828 s
+Size of file is 2145290 bytes
+init Time: 0.555759 s
+- dna length:  200
+Read DNA Time: 0.038858 s
+DNA Degeneration Time: 7.896772 s
+Erasure Coding Checks Time: 0.900590 s
+Output File Time: 0.097819 s
+system_error 1.0
+single_error 0.021839099713711403
+
+5
+Size of file is 2145290 bytes
+init Time: 0.510263 s
+- dna length:  200
+Read Data Time: 0.156677 s
+Erasure Coding Time: 1.685484 s
+DNA Generation Time: 10.047342 s
+# strands:  50012
+50012
+Store DNA Time: 0.159761 s
+Size of file is 2145290 bytes
+init Time: 0.534943 s
+- dna length:  200
+Read DNA Time: 0.036870 s
+DNA Degeneration Time: 8.033685 s
+Erasure Coding Checks Time: 1.991067 s
+Output File Time: 0.098224 s
+system_error 1.0
+single_error 0.021866352075501888
+
+10
+Size of file is 2145290 bytes
+init Time: 0.544961 s
+- dna length:  200
+Read Data Time: 0.118432 s
+Erasure Coding Time: 2.786912 s
+DNA Generation Time: 10.420232 s
+# strands:  51327
+51327
+Store DNA Time: 0.162610 s
+Size of file is 2145290 bytes
+init Time: 0.557120 s
+- dna length:  200
+Read DNA Time: 0.038374 s
+DNA Degeneration Time: 8.352718 s
+Erasure Coding Checks Time: 3.923946 s
+Output File Time: 0.096958 s
+system_error 0.701023868609044
+single_error 0.021738850897188626
+
+15
+Size of file is 2145290 bytes
+init Time: 0.556019 s
+- dna length:  200
+Read Data Time: 0.115836 s
+Erasure Coding Time: 3.956128 s
+DNA Generation Time: 10.631243 s
+# strands:  52717
+52717
+Store DNA Time: 0.170179 s
+Size of file is 2145290 bytes
+init Time: 0.515183 s
+- dna length:  200
+Read DNA Time: 0.040716 s
+DNA Degeneration Time: 8.525924 s
+Erasure Coding Checks Time: 5.927160 s
+Output File Time: 0.101910 s
+system_error 0.002703655475282951
+single_error 0.02184361780829714
+
+20
+Size of file is 2145290 bytes
+init Time: 0.514384 s
+- dna length:  200
+Read Data Time: 0.114940 s
+Erasure Coding Time: 5.041602 s
+DNA Generation Time: 11.032924 s
+# strands:  54177
+54177
+Store DNA Time: 0.169899 s
+Size of file is 2145290 bytes
+init Time: 0.544426 s
+- dna length:  200
+Read DNA Time: 0.040661 s
+DNA Degeneration Time: 8.641434 s
+Erasure Coding Checks Time: 8.058864 s
+Output File Time: 0.097225 s
+system_error 8.595533941280209e-07
+single_error 0.02168595529468225
+
+25
+Size of file is 2145290 bytes
+init Time: 0.537038 s
+- dna length:  200
+Read Data Time: 0.113582 s
+Erasure Coding Time: 6.136816 s
+DNA Generation Time: 11.350992 s
+# strands:  55732
+55732
+Store DNA Time: 0.177952 s
+Size of file is 2145290 bytes
+init Time: 0.553408 s
+- dna length:  200
+Read DNA Time: 0.041420 s
+DNA Degeneration Time: 9.049988 s
+Erasure Coding Checks Time: 10.351759 s
+Output File Time: 0.097283 s
+system_error 1.1358092244506679e-10
+single_error 0.021803272805569516
+
+30
+Size of file is 2145290 bytes
+init Time: 0.511734 s
+- dna length:  200
+Read Data Time: 0.159337 s
+Erasure Coding Time: 7.274945 s
+DNA Generation Time: 11.598305 s
+# strands:  57367
+57367
+Store DNA Time: 0.184369 s
+Size of file is 2145290 bytes
+init Time: 0.536732 s
+- dna length:  200
+Read DNA Time: 0.043717 s
+DNA Degeneration Time: 9.133065 s
+Erasure Coding Checks Time: 12.690985 s
+Output File Time: 0.097936 s
+system_error 1.1213252548714081e-14
+single_error 0.021680452176338322
+
+40
+Size of file is 2145290 bytes
+init Time: 0.541345 s
+- dna length:  200
+Read Data Time: 0.114226 s
+Erasure Coding Time: 9.226870 s
+DNA Generation Time: 12.206031 s
+# strands:  60957
+60957
+Store DNA Time: 0.197217 s
+Size of file is 2145290 bytes
+init Time: 0.561413 s
+- dna length:  200
+Read DNA Time: 0.043757 s
+DNA Degeneration Time: 9.721990 s
+Erasure Coding Checks Time: 17.886103 s
+Output File Time: 0.098137 s
+system_error 2.55351295663786e-15
+single_error 0.021801925947799276
+
+50
+Size of file is 2145290 bytes
+init Time: 0.504283 s
+- dna length:  200
+Read Data Time: 0.152782 s
+Erasure Coding Time: 11.368609 s
+DNA Generation Time: 13.078831 s
+# strands:  65057
+65057
+Store DNA Time: 0.206302 s
+Size of file is 2145290 bytes
+init Time: 0.523244 s
+- dna length:  200
+Read DNA Time: 0.047771 s
+DNA Degeneration Time: 10.389619 s
+Erasure Coding Checks Time: 23.848351 s
+Output File Time: 0.102043 s
+system_error 2.9976021664879227e-15
+single_error 0.02171418909571607
+
+2
+Size of file is 2145290 bytes
+init Time: 0.535129 s
+- dna length:  153
+Read Data Time: 0.123799 s
+Erasure Coding Time: 0.993559 s
+DNA Generation Time: 10.000854 s
+# strands:  67719
+67719
+Store DNA Time: 0.165872 s
+Size of file is 2145290 bytes
+init Time: 0.554873 s
+- dna length:  153
+Read DNA Time: 0.040134 s
+DNA Degeneration Time: 8.191524 s
+Erasure Coding Checks Time: 0.901297 s
+Output File Time: 0.114195 s
+system_error 1.0
+single_error 0.025245953409740975
+
+5
+Size of file is 2145290 bytes
+init Time: 0.537049 s
+- dna length:  153
+Read Data Time: 0.139270 s
+Erasure Coding Time: 1.714503 s
+DNA Generation Time: 10.378076 s
+# strands:  68761
+68761
+Store DNA Time: 0.174458 s
+Size of file is 2145290 bytes
+init Time: 0.562211 s
+- dna length:  153
+Read DNA Time: 0.038783 s
+DNA Degeneration Time: 8.455528 s
+Erasure Coding Checks Time: 2.021967 s
+Output File Time: 0.107725 s
+system_error 1.0
+single_error 0.025243542732509217
+
+10
+Size of file is 2145290 bytes
+init Time: 0.546546 s
+- dna length:  153
+Read Data Time: 0.125569 s
+Erasure Coding Time: 2.824089 s
+DNA Generation Time: 10.662880 s
+# strands:  70571
+70571
+Store DNA Time: 0.174596 s
+Size of file is 2145290 bytes
+init Time: 0.554627 s
+- dna length:  153
+Read DNA Time: 0.040817 s
+DNA Degeneration Time: 8.553465 s
+Erasure Coding Checks Time: 3.913089 s
+Output File Time: 0.107165 s
+system_error 0.9897612706965676
+single_error 0.025134933409203718
+
+15
+Size of file is 2145290 bytes
+init Time: 0.544227 s
+- dna length:  153
+Read Data Time: 0.127067 s
+Erasure Coding Time: 3.950822 s
+DNA Generation Time: 10.786007 s
+# strands:  72486
+72486
+Store DNA Time: 0.179604 s
+Size of file is 2145290 bytes
+init Time: 0.550784 s
+- dna length:  153
+Read DNA Time: 0.041465 s
+DNA Degeneration Time: 8.777479 s
+Erasure Coding Checks Time: 5.943437 s
+Output File Time: 0.108692 s
+system_error 0.022230297351270467
+single_error 0.025400532606792325
+
+20
+Size of file is 2145290 bytes
+init Time: 0.556882 s
+- dna length:  153
+Read Data Time: 0.124651 s
+Erasure Coding Time: 5.042534 s
+DNA Generation Time: 11.143090 s
+# strands:  74501
+74501
+Store DNA Time: 0.185381 s
+Size of file is 2145290 bytes
+init Time: 0.551067 s
+- dna length:  153
+Read DNA Time: 0.042671 s
+DNA Degeneration Time: 8.961782 s
+Erasure Coding Checks Time: 8.053084 s
+Output File Time: 0.108822 s
+system_error 2.539296409909131e-05
+single_error 0.025361110650530382
+
+25
+Size of file is 2145290 bytes
+init Time: 0.536214 s
+- dna length:  153
+Read Data Time: 0.127966 s
+Erasure Coding Time: 6.253782 s
+DNA Generation Time: 11.814844 s
+# strands:  76641
+76641
+Store DNA Time: 0.188945 s
+Size of file is 2145290 bytes
+init Time: 0.550978 s
+- dna length:  153
+Read DNA Time: 0.043861 s
+DNA Degeneration Time: 9.261208 s
+Erasure Coding Checks Time: 10.290793 s
+Output File Time: 0.107951 s
+system_error 5.1484221330611035e-09
+single_error 0.025201105263458628
+
+30
+Size of file is 2145290 bytes
+init Time: 0.535381 s
+- dna length:  153
+Read Data Time: 0.124286 s
+Erasure Coding Time: 7.204640 s
+DNA Generation Time: 11.747908 s
+# strands:  78891
+78891
+Store DNA Time: 0.193290 s
+Size of file is 2145290 bytes
+init Time: 0.556271 s
+- dna length:  153
+Read DNA Time: 0.046903 s
+DNA Degeneration Time: 9.555557 s
+Erasure Coding Checks Time: 12.714938 s
+Output File Time: 0.109058 s
+system_error 2.6989521728637555e-13
+single_error 0.025031061720552146
+
+40
+Size of file is 2145290 bytes
+init Time: 0.550425 s
+- dna length:  153
+Read Data Time: 0.124148 s
+Erasure Coding Time: 9.231931 s
+DNA Generation Time: 12.619688 s
+# strands:  83841
+83841
+Store DNA Time: 0.209084 s
+Size of file is 2145290 bytes
+init Time: 0.541821 s
+- dna length:  153
+Read DNA Time: 0.048789 s
+DNA Degeneration Time: 10.147351 s
+Erasure Coding Checks Time: 17.883317 s
+Output File Time: 0.107801 s
+system_error -2.6645352591003757e-15
+single_error 0.025361068995132643
+
+50
+Size of file is 2145290 bytes
+init Time: 0.532811 s
+- dna length:  153
+Read Data Time: 0.127843 s
+Erasure Coding Time: 11.353224 s
+DNA Generation Time: 13.340957 s
+# strands:  89391
+89391
+Store DNA Time: 0.219479 s
+Size of file is 2145290 bytes
+init Time: 0.570817 s
+- dna length:  153
+Read DNA Time: 0.048158 s
+DNA Degeneration Time: 10.831021 s
+Erasure Coding Checks Time: 23.829558 s
+Output File Time: 0.108753 s
+system_error 7.216449660063518e-15
+single_error 0.02553881829706495
+
+2
+Size of file is 2145290 bytes
+init Time: 0.532753 s
+- dna length:  51
+Read Data Time: 0.352349 s
+Erasure Coding Time: 0.960076 s
+DNA Generation Time: 12.942791 s
+# strands:  270872
+270872
+Store DNA Time: 0.274582 s
+Size of file is 2145290 bytes
+init Time: 0.583779 s
+- dna length:  51
+Read DNA Time: 0.062354 s
+DNA Degeneration Time: 10.970678 s
+Erasure Coding Checks Time: 0.947716 s
+Output File Time: 0.251627 s
+system_error 1.0
+single_error 0.04443847003345479
+
+5
+Size of file is 2145290 bytes
+init Time: 0.498817 s
+- dna length:  51
+Read Data Time: 0.330329 s
+Erasure Coding Time: 1.663405 s
+DNA Generation Time: 12.905699 s
+# strands:  275042
+275042
+Store DNA Time: 0.305038 s
+Size of file is 2145290 bytes
+init Time: 0.511575 s
+- dna length:  51
+Read DNA Time: 0.058779 s
+DNA Degeneration Time: 10.732108 s
+Erasure Coding Checks Time: 2.068108 s
+Output File Time: 0.261078 s
+system_error 1.0
+single_error 0.04448532708943847
+
+10
+Size of file is 2145290 bytes
+init Time: 0.535062 s
+- dna length:  51
+Read Data Time: 0.338783 s
+Erasure Coding Time: 2.737851 s
+DNA Generation Time: 13.148185 s
+# strands:  282282
+282282
+Store DNA Time: 0.294215 s
+Size of file is 2145290 bytes
+init Time: 0.541696 s
+- dna length:  51
+Read DNA Time: 0.060405 s
+DNA Degeneration Time: 13.004424 s
+Erasure Coding Checks Time: 4.128419 s
+Output File Time: 0.246726 s
+system_error 1.0
+single_error 0.04448642026864807
+
+15
+Size of file is 2145290 bytes
+init Time: 0.495275 s
+- dna length:  51
+Read Data Time: 0.332481 s
+Erasure Coding Time: 3.961584 s
+DNA Generation Time: 13.619468 s
+# strands:  289912
+289912
+Store DNA Time: 0.298084 s
+Size of file is 2145290 bytes
+init Time: 0.587855 s
+- dna length:  51
+Read DNA Time: 0.062532 s
+DNA Degeneration Time: 11.428681 s
+Erasure Coding Checks Time: 5.991270 s
+Output File Time: 0.256818 s
+system_error 0.999999999989433
+single_error 0.0442965722120411
+
+20
+Size of file is 2145290 bytes
+init Time: 0.506481 s
+- dna length:  51
+Read Data Time: 0.336239 s
+Erasure Coding Time: 5.055169 s
+DNA Generation Time: 13.929615 s
+# strands:  297962
+297962
+Store DNA Time: 0.306365 s
+Size of file is 2145290 bytes
+init Time: 0.552570 s
+- dna length:  51
+Read DNA Time: 0.064334 s
+DNA Degeneration Time: 11.687900 s
+Erasure Coding Checks Time: 8.222123 s
+Output File Time: 0.254130 s
+system_error 0.3171372732513208
+single_error 0.04442963578327069
+
+25
+Size of file is 2145290 bytes
+init Time: 0.492756 s
+- dna length:  51
+Read Data Time: 0.328895 s
+Erasure Coding Time: 6.226040 s
+DNA Generation Time: 14.387375 s
+# strands:  306487
+306487
+Store DNA Time: 0.310120 s
+Size of file is 2145290 bytes
+init Time: 0.557776 s
+- dna length:  51
+Read DNA Time: 0.065337 s
+DNA Degeneration Time: 11.925076 s
+Erasure Coding Checks Time: 10.469502 s
+Output File Time: 0.240127 s
+system_error 0.0017706485658670612
+single_error 0.04450567810284249
+
+30
+Size of file is 2145290 bytes
+init Time: 0.497956 s
+- dna length:  51
+Read Data Time: 0.332236 s
+Erasure Coding Time: 7.275019 s
+DNA Generation Time: 14.912625 s
+# strands:  315502
+315502
+Store DNA Time: 0.325591 s
+Size of file is 2145290 bytes
+init Time: 0.557374 s
+- dna length:  51
+Read DNA Time: 0.068379 s
+DNA Degeneration Time: 12.329683 s
+Erasure Coding Checks Time: 12.764729 s
+Output File Time: 0.255275 s
+system_error 2.3286530408395123e-06
+single_error 0.044272426848914685
+
+40
+Size of file is 2145290 bytes
+init Time: 0.526120 s
+- dna length:  51
+Read Data Time: 0.345731 s
+Erasure Coding Time: 9.230072 s
+DNA Generation Time: 15.890085 s
+# strands:  335242
+335242
+Store DNA Time: 0.345328 s
+Size of file is 2145290 bytes
+init Time: 0.510657 s
+- dna length:  51
+Read DNA Time: 0.071223 s
+DNA Degeneration Time: 13.169927 s
+Erasure Coding Checks Time: 18.310205 s
+Output File Time: 0.243500 s
+system_error 3.2107649872159527e-13
+single_error 0.04441234198859684
+
+50
+Size of file is 2145290 bytes
+init Time: 0.504296 s
+- dna length:  51
+Read Data Time: 0.337920 s
+Erasure Coding Time: 11.563994 s
+DNA Generation Time: 16.900596 s
+# strands:  357562
+357562
+Store DNA Time: 0.363767 s
+Size of file is 2145290 bytes
+init Time: 0.538308 s
+- dna length:  51
+Read DNA Time: 0.076106 s
+DNA Degeneration Time: 13.977118 s
+Erasure Coding Checks Time: 23.818678 s
+Output File Time: 0.247077 s
+system_error 5.551115123125783e-16
+single_error 0.04444099698711241
+
