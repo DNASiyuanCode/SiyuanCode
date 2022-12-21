@@ -1,3 +1,5 @@
+import teacoder.encodingpack.primer_trie as ptrie
+import teacoder.encodingpack.utils as utils
 
 def gc_var(window_size=4, bound_1=.25, bound_2=.75):
     a = [0] * window_size
@@ -22,3 +24,19 @@ def aaattt(length=3):
     for i in range(4):
         ans.append([i]*length)
     return ans
+
+def primer_invalidor(primer:list):
+    ans = []
+    base = 4
+    for pl, pr in primer:
+        pl_list = ptrie.Trie.strand_to_list(pl)
+        pr_list = ptrie.Trie.strand_to_list(pr)
+        for i in range(base):
+            ans.append([i]+pl_list)
+            ans.append(pr_list+[i])
+            ans.append(utils.complement([i]+pl_list))
+            ans.append(utils.complement(pr_list+[i]))
+    return ans
+
+            
+            

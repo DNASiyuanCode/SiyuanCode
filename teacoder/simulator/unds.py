@@ -247,18 +247,18 @@ undesired_ssequences = [
         "enabled": 'true',
         "description": "SapI"
     },
-    {
-        "sequence": "CTCGTAGACTGCGTACCA",
-        "error_prob": "100.0",
-        "enabled": 'true',
-        "description": "Adapter F https://doi.org/10.1186/1746-4811-8-32"
-    },
-    {
-        "sequence": "GACGATGAGTCCTGAGTA",
-        "error_prob": "100.0",
-        "enabled": 'true',
-        "description": "Adapter R https://doi.org/10.1186/1746-4811-8-32"
-    },
+    # {
+    #     "sequence": "CTCGTAGACTGCGTACCA",
+    #     "error_prob": "100.0",
+    #     "enabled": 'true',
+    #     "description": "Adapter F https://doi.org/10.1186/1746-4811-8-32"
+    # },
+    # {
+    #     "sequence": "GACGATGAGTCCTGAGTA",
+    #     "error_prob": "100.0",
+    #     "enabled": 'true',
+    #     "description": "Adapter R https://doi.org/10.1186/1746-4811-8-32"
+    # },
     {
         "sequence": "GGTTCCACGTAAGCTTCC",
         "error_prob": "100.0",

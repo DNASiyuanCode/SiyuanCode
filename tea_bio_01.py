@@ -1,7 +1,7 @@
 """
 This is a simple local tester
 """
-import tests
+import tests.test_new_biosys2
 from teacoder.simulator import homo, gcct, utils
 
 
@@ -55,7 +55,7 @@ for dup in [5.]:
     for block_len, index_len in [(31,3),(19,3),(44,2)]:
         for redun in [10]:
             print(redun, dup)
-            tests.test_new_biosys1.test_with_simulator2(
+            tests.test_new_biosys2.test_with_simulator2(
                 filename1 = "tests/samples/SJTU/sjtu_en.zip",
                 filename2 = "tests/scratch/sjtu_en/sjtu_en.decode.zip",
                 dna_filename = "tests/scratch/dna_sjtu_en_zip.json",
@@ -65,7 +65,7 @@ for dup in [5.]:
                 block_len = block_len,
                 hash_length = 1,
                 index_length = index_len,
-                invalid_strand_path = "data/invalid.json",
+                invalid_strand_path = "data/invalid_with_primer.json",
                 window_size = 5, 
                 bound_1 = 0.1, 
                 bound_2 = 0.9,
@@ -73,6 +73,9 @@ for dup in [5.]:
                 gc_error = utils.get_error_function([0,30,40,60.17,70,100],[1.,1.,0.,0,1.,1]),
                 duplicate=dup, 
                 test_eval=False,
+                primer_file="data/primer.json",
+                primer_l="ACACGACGCTCTTCCGATCT",
+                primer_r="AGACGTGTGCTCTTCCGATCT",
             )
             print()
             # exit(0)

@@ -15,3 +15,8 @@ def strand_to_list(strand: str) -> List[int]:
     Returns the DNA strand string. This might raise an exception if the strand contains invalid nt.
     """
     return ["ATCG".index(nt) for nt in strand]
+
+def complement(str_list: list) -> list:
+    ans = [[1,0,3,2][i] for i in str_list]
+    ans.reverse()
+    return ans        

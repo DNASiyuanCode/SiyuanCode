@@ -255,6 +255,17 @@ class Trie:
         dp = {}
 
         # Set the values for simple cases (i.e., depth == 0)
+        if True:
+            p_node = self.root
+            p_ok = True
+            if not p_node.valid : p_ok = False
+            for item in self.primer_r_list:
+                p_node = p_node.press[item]
+                if not p_node.valid : 
+                    p_ok = False
+                    print("Error: primer error", p_node.info)
+            # if not p_ok: print("Error: primer error", self.primer_r_list)
+
         for node in self.all_nodes:
             p_node = node
             p_ok = True
@@ -262,7 +273,6 @@ class Trie:
             for item in self.primer_r_list:
                 p_node = p_node.press[item]
                 if not p_node.valid : p_ok = False
-
             dp[(0, node)] = 1 if p_ok else 0
 
         
