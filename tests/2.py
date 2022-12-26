@@ -58,17 +58,20 @@ for i in range(len(list_file)):
 
     # To binary from DNA
     NumWithSig = t.getIndex(DNA)-1
-    DataWithSig = encodingpack.Unit.int_to_list(NumWithSig, block_len+HashLength+Index_length)
+    DataWithSig = encodingpack.Unit.int_to_list(
+        NumWithSig, block_len+HashLength+Index_length)
 
     # Remove signiture
-    DataWithIndex = encodingpack.SafeHashAlgo.hashRemove(DataWithSig, HashLength)
+    DataWithIndex = encodingpack.SafeHashAlgo.hashRemove(
+        DataWithSig, HashLength)
     DataWithSig2 = encodingpack.SafeHashAlgo.hashPut(DataWithIndex, HashLength)
     if (DataWithSig != DataWithSig2):
         list_file[i] = None
         continue
 
     # Remove index
-    index, Data = encodingpack.SafeHashAlgo.indexRemove(DataWithIndex, Index_length)
+    index, Data = encodingpack.SafeHashAlgo.indexRemove(
+        DataWithIndex, Index_length)
 
     # # print(DataWithSig)
     # # print(DataWithSig2)

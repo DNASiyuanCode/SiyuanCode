@@ -14,7 +14,8 @@ def test_with_simulator():
         sub_error_list = np.array(errors[i:i+104])
         expected_strands = float(np.sum(1-sub_error_list))
         crt = float(expected_strands - sub_error_list.shape[0] + 2)
-        print("%8.2f /%6.1f%10.6f > 0" % (expected_strands, sub_error_list.shape[0], crt))
+        print("%8.2f /%6.1f%10.6f > 0" %
+              (expected_strands, sub_error_list.shape[0], crt))
         assert crt > 0
 
 

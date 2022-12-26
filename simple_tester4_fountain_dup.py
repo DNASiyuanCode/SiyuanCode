@@ -27,15 +27,16 @@ import tests.testof_fountain
 
 
 # dup = 5., 445
-for f_want in [1e-9, 1e-7, 1e-5, 1e-3, .1,.3,.5,.7,.9]:
+for f_want in [1e-9, 1e-7, 1e-5, 1e-3, .1, .3, .5, .7, .9]:
     l = 100000
     r = 110000
-    while l<r-1:
+    while l < r-1:
         m = (l+r)//2
-        __res = tests.testof_fountain.testof_fountain2_analysis(m, duplicate=5.)
-        if __res>f_want:
+        __res = tests.testof_fountain.testof_fountain2_analysis(
+            m, duplicate=5.)
+        if __res > f_want:
             l = m
         else:
             r = m
-    print("res",r)
+    print("res", r)
     print()

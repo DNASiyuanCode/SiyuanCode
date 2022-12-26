@@ -1,6 +1,7 @@
 from teacoder.simulator import homo, kmer, unds, gcct
 from . import utils
 
+
 def calculate_error_rate(data):
     raise NotImplementedError
     acc = 1.
@@ -25,16 +26,18 @@ def calculate_error_rate(data):
 
 
 def calculate_acc_list(
-    data, 
-    homo_error = utils.get_error_function([0,2,4,5,6,7,20,1000],[0,0,.2,.5,.8,1,1,1]),
-    gc_error = utils.get_error_function([0,30,40,60.17,70,100],[1.,1.,0.,0,1.,1]),
+    data,
+    homo_error=utils.get_error_function([0, 2, 4, 5, 6, 7, 20, 1000], [
+                                        0, 0, .2, .5, .8, 1, 1, 1]),
+    gc_error=utils.get_error_function(
+        [0, 30, 40, 60.17, 70, 100], [1., 1., 0., 0, 1., 1]),
 ):
     acc_homo = 1.
     acc_kmer = 1.
     acc_unds = 1.
     acc_gcct = 1.
     acc_ovgc = 1.
-    res = homo.homopolymer(data, error_function = homo_error)
+    res = homo.homopolymer(data, error_function=homo_error)
     # print(res)
     for i in res:
         acc_homo = acc_homo * (1-i["errorprob"])
@@ -47,7 +50,7 @@ def calculate_acc_list(
     for i in res:
         acc_unds = acc_unds * (1-i["errorprob"][0])
         pass
-    res = gcct.windowed_gc_content(data, error_function = gc_error)
+    res = gcct.windowed_gc_content(data, error_function=gc_error)
     # print(json.dumps(res,indent=4))
     for i in res:
         if i["endpos"] - i["startpos"] + 1 == gcct.default_window_size:
@@ -64,4 +67,5 @@ def calculate_acc_list(
 if __name__ == "__main__":
     """尚在测试【2021年12月17日】
     """
-    print("Error Rate =%6.1f" % (calculate_error_rate("ATAACTTCGTATAGTATACCTTATACGAAGTTAT")*100) + "%")
+    print("Error Rate =%6.1f" % (calculate_error_rate(
+        "ATAACTTCGTATAGTATACCTTATACGAAGTTAT")*100) + "%")

@@ -362,7 +362,8 @@ def undesired_subsequences(sequence, dict_of_subsequences=None):
     if dict_of_subsequences is None:
         dict_of_subsequences = {}
         for useq in undesired_ssequences:
-            dict_of_subsequences[useq['sequence']] = [float(useq['error_prob']) / 100.0, useq['description']]
+            dict_of_subsequences[useq['sequence']] = [
+                float(useq['error_prob']) / 100.0, useq['description']]
     res = []
     # for undesired_sequence, error_prob in list_of_subsequences:
     regextext = "|".join(dict_of_subsequences.keys())

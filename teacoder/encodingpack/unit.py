@@ -42,13 +42,17 @@ class Unit:
         return Data
 
 
-def byte_to_int(DataStr: bytes) -> int: return int.from_bytes(DataStr, "little")
+def byte_to_int(
+    DataStr: bytes) -> int: return int.from_bytes(DataStr, "little")
 
 
-def int_to_byte(Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))
+def int_to_byte(
+    Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))
 
 
-def list_to_int(DataStr: list) -> int: return int.from_bytes(bytes(DataStr), "little")
+def list_to_int(
+    DataStr: list) -> int: return int.from_bytes(bytes(DataStr), "little")
 
 
-def int_to_list(Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))
+def int_to_list(
+    Num: int, length: int) -> list: return list(int.to_bytes(Num, length, 'little'))

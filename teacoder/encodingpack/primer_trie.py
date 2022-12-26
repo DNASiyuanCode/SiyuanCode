@@ -30,6 +30,7 @@ class InvalidStrandException(Exception):
 
 # class Node
 
+
 class Node:
 
     son: list
@@ -91,7 +92,7 @@ def ListtoStr(_list):
 class Trie:
     """A trie that stores the patterns of all invalid strands."""
 
-    def __init__(self, size=2, primer_l = "", primer_r = "") -> None:
+    def __init__(self, size=2, primer_l="", primer_r="") -> None:
         """[summary]
 
         Args:
@@ -258,10 +259,11 @@ class Trie:
         if True:
             p_node = self.root
             p_ok = True
-            if not p_node.valid : p_ok = False
+            if not p_node.valid:
+                p_ok = False
             for item in self.primer_r_list:
                 p_node = p_node.press[item]
-                if not p_node.valid : 
+                if not p_node.valid:
                     p_ok = False
                     print("Error: primer error", p_node.info)
             # if not p_ok: print("Error: primer error", self.primer_r_list)
@@ -269,14 +271,14 @@ class Trie:
         for node in self.all_nodes:
             p_node = node
             p_ok = True
-            if not p_node.valid : p_ok = False
+            if not p_node.valid:
+                p_ok = False
             for item in self.primer_r_list:
                 p_node = p_node.press[item]
-                if not p_node.valid : p_ok = False
+                if not p_node.valid:
+                    p_ok = False
             dp[(0, node)] = 1 if p_ok else 0
 
-        
-        
         # primer_node = self.root
         # for item in self.primer_r_list:
         #     primer_node = primer_node.son[item]
@@ -293,13 +295,12 @@ class Trie:
         #         if now.son[s] is not None:
         #             cQueue.append(now.son[s])
         #     i += 1
-        
-        
+
         # for node in self.all_nodes:
         #     dp[(0, node)] = 0
         #     if node.parent is not None:
         #         if dp[(0, node.fail)]
-        
+
         # print(self.all_nodes)
         for i in range(1, depth):
             for node in self.all_nodes:

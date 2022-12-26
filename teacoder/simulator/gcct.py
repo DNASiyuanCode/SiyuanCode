@@ -55,14 +55,16 @@ def windowed_gc_content(sequence, window_size=15, error_function=default_error_f
     j = 0
     for i in range(no_windows):
         basecount = dict()
-        window_sequence = sequence[i * window_size:min((i + 1) * window_size, length)]
+        window_sequence = sequence[i *
+                                   window_size:min((i + 1) * window_size, length)]
         curr_length = len(window_sequence)
         for char_pos in range(curr_length):
             if window_sequence[char_pos] in basecount:
                 basecount[window_sequence[char_pos]] += 1
             else:
                 basecount[window_sequence[char_pos]] = 1
-        gc_sum = 1.0 * ((basecount["G"] if "G" in basecount else 0.0) + (basecount["C"] if "C" in basecount else 0.0))
+        gc_sum = 1.0 * ((basecount["G"] if "G" in basecount else 0.0) +
+                        (basecount["C"] if "C" in basecount else 0.0))
         error_prob = error_function(gc_sum / curr_length * 100.0)
         if error_prob > 0.0:
             result.append(create_result(i * window_size, min((i + 1) * window_size - 1, length-1), error_prob,
@@ -90,7 +92,8 @@ def overall_gc_content(sequence, error_function=default_error_function):
             basecount[sequence[char_pos]] += 1
         else:
             basecount[sequence[char_pos]] = 1
-    gc_sum = 1.0 * ((basecount["G"] if "G" in basecount else 0.0) + (basecount["C"] if "C" in basecount else 0.0))
+    gc_sum = 1.0 * ((basecount["G"] if "G" in basecount else 0.0) +
+                    (basecount["C"] if "C" in basecount else 0.0))
     error_prob = error_function(gc_sum / length * 100)
     result.append(create_result(0, length, error_prob, "overall_gc_content_0"))
     return result

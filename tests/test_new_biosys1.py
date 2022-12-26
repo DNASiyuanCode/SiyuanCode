@@ -1,38 +1,40 @@
 from teacoder.encodingpack.dna_seq import BioSys1
 import os
-from teacoder.encodingpack.invalid_dna_file import txt2json_with_gc_content_and_aaa
+from teacoder.encodingpack.invalid_dna_file import\
+    txt2json_with_gc_content_and_aaa
 from teacoder.simulator.error_rate_of_strands import error_rate_of_all_strands
-from teacoder.simulator import gcct, homo, utils, system_error
+from teacoder.simulator import gcct, homo, system_error
 import numpy as np
 
 filename1 = "tests/samples/dna-fountain-input-files.tar.gz"
 filename2 = "tests/scratch/dna-fountain-input-files.tar.gz.decode"
 dna_filename = "tests/scratch/dna.json"
 
+
 def sub_test_biosys1_encode(
-    filename1 = "tests/samples/dna-fountain-input-files.tar.gz",
-    filename2 = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
-    dna_filename = "tests/scratch/dna.json",
-    k = 100-3,
-    n = 100,
-    dna_length_bound = 600,
-    block_len = 32,
-    hash_length = 1,
-    index_length = 3,
-    invalid_strand_path = "data/invalid.json",
+    filename1="tests/samples/dna-fountain-input-files.tar.gz",
+    filename2="tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename="tests/scratch/dna.json",
+    k=100-3,
+    n=100,
+    dna_length_bound=600,
+    block_len=32,
+    hash_length=1,
+    index_length=3,
+    invalid_strand_path="data/invalid.json",
 ):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
 
     bs = BioSys1(
-        invalid_strand_path = invalid_strand_path,
-        file_length = stats.st_size,
-        dna_length = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        k = k,
-        index_length = index_length,
-        n = n,
+        invalid_strand_path=invalid_strand_path,
+        file_length=stats.st_size,
+        dna_length=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        k=k,
+        index_length=index_length,
+        n=n,
     )
     bs.shrink_dna_length()
 
@@ -44,32 +46,32 @@ def sub_test_biosys1_encode(
 
 
 def sub_test_biosys1_decode(
-    filename1 = "tests/samples/dna-fountain-input-files.tar.gz",
-    filename2 = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
-    dna_filename = "tests/scratch/dna.json",
-    k = 100-3,
-    n = 100,
-    dna_length_bound = 600,
-    block_len = 32,
-    hash_length = 1,
-    index_length = 3,
-    invalid_strand_path = "data/invalid.json",
-):    
+    filename1="tests/samples/dna-fountain-input-files.tar.gz",
+    filename2="tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename="tests/scratch/dna.json",
+    k=100-3,
+    n=100,
+    dna_length_bound=600,
+    block_len=32,
+    hash_length=1,
+    index_length=3,
+    invalid_strand_path="data/invalid.json",
+):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
 
     bs = BioSys1(
-        invalid_strand_path = invalid_strand_path,
-        file_length = stats.st_size,
-        dna_length = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        k = k,
-        index_length = index_length,
-        n = n,
+        invalid_strand_path=invalid_strand_path,
+        file_length=stats.st_size,
+        dna_length=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        k=k,
+        index_length=index_length,
+        n=n,
     )
     bs.shrink_dna_length()
-    
+
     # bs.encode_file(filename = filename1, dnafilename = dna_filename)
     bs.decode_file(filename=filename2, dnafilename=dna_filename)
 
@@ -82,70 +84,84 @@ def sub_test_biosys1_decode(
 
 
 def test_with_simulator(
-    filename1 : str = "tests/samples/dna-fountain-input-files.tar.gz",
-    filename2 : str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
-    dna_filename : str = "tests/scratch/dna.json",
-    k : int = 100-3,
-    n : int = 100,
-    dna_length_bound : int = 600,
-    block_len : int = 32,
-    hash_length : int = 1,
-    index_length : int = 3,
-    invalid_strand_path : str = "data/invalid.json",
-    window_size : int = 5, 
-    bound_1 : float = .2, 
-    bound_2 : float = 1.,
-    homo_error = homo.default_error_function,
-    gc_error = gcct.default_error_function,
+    filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
+    filename2: str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename: str = "tests/scratch/dna.json",
+    k: int = 100-3,
+    n: int = 100,
+    dna_length_bound: int = 600,
+    block_len: int = 32,
+    hash_length: int = 1,
+    index_length: int = 3,
+    invalid_strand_path: str = "data/invalid.json",
+    window_size: int = 5,
+    bound_1: float = .2,
+    bound_2: float = 1.,
+    homo_error=homo.default_error_function,
+    gc_error=gcct.default_error_function,
 ):
     """_summary_
 
     Args:
-        filename1 (str, optional): Input file. Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
-        filename2 (str, optional): Decoded file. Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
-        dna_filename (str, optional): Encoded dna file. Defaults to "tests/scratch/dna.json".
-        k (int, optional): RS code k. Defaults to 100-3.
-        n (int, optional): RS code n. Defaults to 100.
-        dna_length_bound (int, optional): the bound of the possible dna length. Defaults to 600.
-        block_len (int, optional): block length (bytes). Defaults to 32.
-        hash_length (int, optional): _description_. Defaults to 1.
-        index_length (int, optional): _description_. Defaults to 3.
-        invalid_strand_path (str, optional): _description_. Defaults to "data/invalid.json".
-        window_size (int, optional): _description_. Defaults to 5.
-        bound_1 (float, optional): _description_. Defaults to .2.
-        bound_2 (float, optional): _description_. Defaults to 1..
+        filename1 (str, optional): Input file. 
+         Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
+        filename2 (str, optional): Decoded file.
+         Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
+        dna_filename (str, optional): Encoded dna file.
+         Defaults to "tests/scratch/dna.json".
+        k (int, optional): RS code k.
+         Defaults to 100-3.
+        n (int, optional): RS code n.
+         Defaults to 100.
+        dna_length_bound (int, optional): the bound of the possible dna length.
+         Defaults to 600.
+        block_len (int, optional): block length (bytes).
+         Defaults to 32.
+        hash_length (int, optional): _description_.
+         Defaults to 1.
+        index_length (int, optional): _description_.
+         Defaults to 3.
+        invalid_strand_path (str, optional): _description_.
+         Defaults to "data/invalid.json".
+        window_size (int, optional): _description_.
+         Defaults to 5.
+        bound_1 (float, optional): _description_.
+         Defaults to .2.
+        bound_2 (float, optional): _description_.
+         Defaults to 1..
     """
-    txt2json_with_gc_content_and_aaa(window_size=window_size, bound_1=bound_1, bound_2=bound_2)
-    
+    txt2json_with_gc_content_and_aaa(
+        window_size=window_size, bound_1=bound_1, bound_2=bound_2)
+
     sub_test_biosys1_encode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
     sub_test_biosys1_decode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
-    
+
     errors = error_rate_of_all_strands(
-        strands_path=dna_filename, 
-        homo_error = homo_error,
-        gc_error = gc_error,
+        strands_path=dna_filename,
+        homo_error=homo_error,
+        gc_error=gc_error,
     )
     fact = [1]
     for i in range(200):
@@ -162,162 +178,195 @@ def test_with_simulator(
         # crt = float(expected_strands - sub_error_list.shape[0] + 2)
         acc = 0
         for j in range(nn-kk+1):
-            acc = acc + fact[nn]//fact[nn-j]//fact[j] * (mean_acc**(nn-j)) *((1-mean_acc)**j)
+            acc = acc + fact[nn]//fact[nn-j]//fact[j] * \
+                (mean_acc**(nn-j)) * ((1-mean_acc)**j)
         err_list_for_groups.append(1-acc)
-        # print("%8.2f /%6.1f =%8.4f Group Err = %8.12f" % (expected_strands, sub_error_list.shape[0], mean_acc, 1-acc))
+        # print("%8.2f /%6.1f =%8.4f Group Err = %8.12f" % (expected_strands,
+        # sub_error_list.shape[0], mean_acc, 1-acc))
     print(np.array(err_list_for_groups).mean())
     print(np.array(mean_acc_list).mean())
 
 
 def test_with_simulator2(
-    filename1 : str = "tests/samples/dna-fountain-input-files.tar.gz",
-    filename2 : str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
-    dna_filename : str = "tests/scratch/dna.json",
-    k : int = 100-3,
-    n : int = 100,
-    dna_length_bound : int = 600,
-    block_len : int = 32,
-    hash_length : int = 1,
-    index_length : int = 3,
-    invalid_strand_path : str = "data/invalid.json",
-    window_size : int = 5, 
-    bound_1 : float = .2, 
-    bound_2 : float = 1.,
-    homo_error = homo.default_error_function,
-    gc_error = gcct.default_error_function,
-    duplicate = 1.,
-    test_eval = True,
+    filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
+    filename2: str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename: str = "tests/scratch/dna.json",
+    k: int = 100-3,
+    n: int = 100,
+    dna_length_bound: int = 600,
+    block_len: int = 32,
+    hash_length: int = 1,
+    index_length: int = 3,
+    invalid_strand_path: str = "data/invalid.json",
+    window_size: int = 5,
+    bound_1: float = .2,
+    bound_2: float = 1.,
+    homo_error=homo.default_error_function,
+    gc_error=gcct.default_error_function,
+    duplicate=1.,
+    test_eval=True,
 ):
     """_summary_
 
     Args:
-        filename1 (str, optional): Input file. Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
-        filename2 (str, optional): Decoded file. Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
-        dna_filename (str, optional): Encoded dna file. Defaults to "tests/scratch/dna.json".
-        k (int, optional): RS code k. Defaults to 100-3.
-        n (int, optional): RS code n. Defaults to 100.
-        dna_length_bound (int, optional): the bound of the possible dna length. Defaults to 600.
-        block_len (int, optional): block length (bytes). Defaults to 32.
-        hash_length (int, optional): _description_. Defaults to 1.
-        index_length (int, optional): _description_. Defaults to 3.
-        invalid_strand_path (str, optional): _description_. Defaults to "data/invalid.json".
-        window_size (int, optional): _description_. Defaults to 5.
-        bound_1 (float, optional): _description_. Defaults to .2.
-        bound_2 (float, optional): _description_. Defaults to 1..
+        filename1 (str, optional): Input file.
+         Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
+        filename2 (str, optional): Decoded file.
+         Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
+        dna_filename (str, optional): Encoded dna file.
+         Defaults to "tests/scratch/dna.json".
+        k (int, optional): RS code k.
+         Defaults to 100-3.
+        n (int, optional): RS code n.
+         Defaults to 100.
+        dna_length_bound (int, optional): the bound of the possible dna length.
+         Defaults to 600.
+        block_len (int, optional): block length (bytes).
+         Defaults to 32.
+        hash_length (int, optional): _description_.
+         Defaults to 1.
+        index_length (int, optional): _description_.
+         Defaults to 3.
+        invalid_strand_path (str, optional): _description_.
+         Defaults to "data/invalid.json".
+        window_size (int, optional): _description_.
+         Defaults to 5.
+        bound_1 (float, optional): _description_.
+         Defaults to .2.
+        bound_2 (float, optional): _description_.
+         Defaults to 1..
     """
-    txt2json_with_gc_content_and_aaa(window_size=window_size, bound_1=bound_1, bound_2=bound_2, jsonfile=invalid_strand_path)
-    
+    txt2json_with_gc_content_and_aaa(
+        window_size=window_size,
+        bound_1=bound_1,
+        bound_2=bound_2,
+        jsonfile=invalid_strand_path
+    )
+
     sub_test_biosys1_encode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
-    
+
     sub_test_biosys1_decode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
-    
+
     if not test_eval:
-        return 
-    
+        return
+
     errors = error_rate_of_all_strands(
-        strands_path=dna_filename, 
-        homo_error = homo_error,
-        gc_error = gc_error,
+        strands_path=dna_filename,
+        homo_error=homo_error,
+        gc_error=gc_error,
     )
-    
+
     errors = np.array(errors, dtype=np.float64)**duplicate
-    
+
     sys_err = system_error.get_system_error(err_list=errors, n=n, k=k)
     print("system_error", sys_err)
     print("single_error", np.mean(errors))
-    
+
+
 def test_rotation_with_simulator2(
-    filename1 : str = "tests/samples/dna-fountain-input-files.tar.gz",
-    filename2 : str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
-    dna_filename : str = "tests/scratch/dna.json",
-    k : int = 100-3,
-    n : int = 100,
-    dna_length_bound : int = 600,
-    block_len : int = 32,
-    hash_length : int = 1,
-    index_length : int = 3,
-    invalid_strand_path : str = "data/invalid2.json",
-    window_size : int = 5, 
-    bound_1 : float = .2, 
-    bound_2 : float = 1.,
-    homo_error = homo.default_error_function,
-    gc_error = gcct.default_error_function,
+    filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
+    filename2: str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename: str = "tests/scratch/dna.json",
+    k: int = 100-3,
+    n: int = 100,
+    dna_length_bound: int = 600,
+    block_len: int = 32,
+    hash_length: int = 1,
+    index_length: int = 3,
+    invalid_strand_path: str = "data/invalid2.json",
+    window_size: int = 5,
+    bound_1: float = .2,
+    bound_2: float = 1.,
+    homo_error=homo.default_error_function,
+    gc_error=gcct.default_error_function,
 ):
     """_summary_
 
     Args:
-        filename1 (str, optional): Input file. Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
-        filename2 (str, optional): Decoded file. Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
-        dna_filename (str, optional): Encoded dna file. Defaults to "tests/scratch/dna.json".
-        k (int, optional): RS code k. Defaults to 100-3.
-        n (int, optional): RS code n. Defaults to 100.
-        dna_length_bound (int, optional): the bound of the possible dna length. Defaults to 600.
-        block_len (int, optional): block length (bytes). Defaults to 32.
-        hash_length (int, optional): _description_. Defaults to 1.
-        index_length (int, optional): _description_. Defaults to 3.
-        invalid_strand_path (str, optional): _description_. Defaults to "data/invalid.json".
-        window_size (int, optional): _description_. Defaults to 5.
-        bound_1 (float, optional): _description_. Defaults to .2.
-        bound_2 (float, optional): _description_. Defaults to 1..
+        filename1 (str, optional): Input file.
+         Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
+        filename2 (str, optional): Decoded file.
+         Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
+        dna_filename (str, optional): Encoded dna file.
+         Defaults to "tests/scratch/dna.json".
+        k (int, optional): RS code k.
+         Defaults to 100-3.
+        n (int, optional): RS code n.
+         Defaults to 100.
+        dna_length_bound (int, optional): the bound of the possible dna length.
+         Defaults to 600.
+        block_len (int, optional): block length (bytes).
+         Defaults to 32.
+        hash_length (int, optional): _description_.
+         Defaults to 1.
+        index_length (int, optional): _description_.
+         Defaults to 3.
+        invalid_strand_path (str, optional): _description_.
+         Defaults to "data/invalid.json".
+        window_size (int, optional): _description_.
+         Defaults to 5.
+        bound_1 (float, optional): _description_.
+         Defaults to .2.
+        bound_2 (float, optional): _description_.
+         Defaults to 1..
     """
-    # txt2json_with_gc_content_and_aaa(window_size=window_size, bound_1=bound_1, bound_2=bound_2, jsonfile=invalid_strand_path)
-    
+    # txt2json_with_gc_content_and_aaa(window_size=window_size,
+    # bound_1=bound_1, bound_2=bound_2, jsonfile=invalid_strand_path)
+
     sub_test_biosys1_encode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
-    
+
     sub_test_biosys1_decode(
-        filename1 = filename1,
-        filename2 = filename2,
-        dna_filename = dna_filename,
-        k = k,
-        n = n,
-        dna_length_bound = dna_length_bound,
-        block_len = block_len,
-        hash_length = hash_length,
-        index_length = index_length,
-        invalid_strand_path = invalid_strand_path,
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
     )
-    
+
     errors = error_rate_of_all_strands(
-        strands_path=dna_filename, 
-        homo_error = homo_error,
-        gc_error = gc_error,
+        strands_path=dna_filename,
+        homo_error=homo_error,
+        gc_error=gc_error,
     )
-    
+
     sys_err = system_error.get_system_error(err_list=errors, n=n, k=k)
     print("system_error", sys_err)
     print("single_error", np.mean(errors))
-    
-    

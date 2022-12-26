@@ -40,6 +40,7 @@ def kmer_counting(seq, k=20, upper_bound=1, error_function=default_error_functio
     # but the main speedup will be seen at the frontend
 
     if high_occ_kmers:
-        return high_occ_kmers  # sum(list(zip(*high_occ_kmers.values()))[1]), high_occ_kmers
+        # sum(list(zip(*high_occ_kmers.values()))[1]), high_occ_kmers
+        return high_occ_kmers
     else:
         return {}

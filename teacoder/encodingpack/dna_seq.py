@@ -8,6 +8,7 @@ from teacoder.encodingpack.writer import Write01fromBytes
 from teacoder.encodingpack.timer import Timer
 from teacoder.encodingpack import primer_trie as ptrie
 
+
 class BioSys1:
     def __init__(
             self,
@@ -46,19 +47,21 @@ class BioSys1:
             self.file_length = file_length
 
     def shrink_dna_length(self):
-        all_block_length = self.block_len + self.hash_length + self.index_length
+        all_block_length = self.block_len + self.hash_length +\
+            self.index_length
         a = 256**(all_block_length) - 1
         new_dna_len = 0
         while self.trie.dp[(new_dna_len, self.trie.root)] < a:
             new_dna_len += 1
-        print("- dna length: ",new_dna_len)
+        print("- dna length: ", new_dna_len)
         self.dna_length = new_dna_len
         tmp = (self.file_length - 1) // self.block_len + 1
         self.strand_number = (
-            ((tmp - 1) // (self.ec.param.k) + 1 ) 
+            ((tmp - 1) // (self.ec.param.k) + 1)
             * (self.ec.param.n - self.ec.param.k)
             + tmp
         )
+
     def encode_file(self,
                     filename="data/hamlet.txt",
                     dnafilename="data/dna.json",
@@ -76,7 +79,7 @@ class BioSys1:
             # print(data)
 
         list_file = self.encode(data)
-        print("# strands: ",len(list_file))
+        print("# strands: ", len(list_file))
         print(self.strand_number)
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
@@ -96,10 +99,12 @@ class BioSys1:
                 Data = dataEC[i].tolist()
 
                 # Add index
-                DataWithIndex = safe_hash_algo.indexPut(Data, i, self.index_length)
+                DataWithIndex = safe_hash_algo.indexPut(
+                    Data, i, self.index_length)
 
                 # Add signature
-                DataWithSig = safe_hash_algo.hashPut(DataWithIndex, self.hash_length)
+                DataWithSig = safe_hash_algo.hashPut(
+                    DataWithIndex, self.hash_length)
                 NumWithSig = unit.list_to_int(DataWithSig)
 
                 # To DNA
@@ -160,18 +165,22 @@ class BioSys1:
                     continue
                 NumWithSig = NumWithSig
                 try:
-                    DataWithSig = unit.int_to_list(NumWithSig, block_len + HashLength + Index_length)
+                    DataWithSig = unit.int_to_list(
+                        NumWithSig, block_len + HashLength + Index_length)
                 except OverflowError:
                     continue
                 # Remove signiture
-                DataWithIndex = safe_hash_algo.hashRemove(DataWithSig, HashLength)
-                DataWithSig2 = safe_hash_algo.hashPut(DataWithIndex, HashLength)
+                DataWithIndex = safe_hash_algo.hashRemove(
+                    DataWithSig, HashLength)
+                DataWithSig2 = safe_hash_algo.hashPut(
+                    DataWithIndex, HashLength)
                 if (DataWithSig != DataWithSig2):
                     list_file[i] = None
                     continue
 
                 # Remove index
-                index, Data = safe_hash_algo.indexRemove(DataWithIndex, Index_length)
+                index, Data = safe_hash_algo.indexRemove(
+                    DataWithIndex, Index_length)
 
                 # # print(DataWithSig)
                 # # print(DataWithSig2)
@@ -191,7 +200,6 @@ class BioSys1:
         return data
 
 
-
 class BioSys2:
     def __init__(
             self,
@@ -204,9 +212,9 @@ class BioSys2:
             file_length=100000000,
             k=10,
             n=14,
-            primer_l = "",
-            primer_r = "",
-            primer_lib = "data/primer.json"
+            primer_l="",
+            primer_r="",
+            primer_lib="data/primer.json"
     ) -> None:
         with Timer("init"):
             # Read invalid strands
@@ -236,22 +244,25 @@ class BioSys2:
         now = self.trie.root
         for item in self.trie.primer_l_list:
             now = now.press[item]
-            if not now.valid: print("invalid primer left")
-        
-        all_block_length = self.block_len + self.hash_length + self.index_length
+            if not now.valid:
+                print("invalid primer left")
+
+        all_block_length = self.block_len + self.hash_length +\
+            self.index_length
         a = 256**(all_block_length) - 1
         new_dna_len = 0
         while self.trie.dp[(new_dna_len, now)] < a:
             new_dna_len += 1
             # print(new_dna_len,self.trie.dp[(new_dna_len, now)])
-        print("- dna length: ",new_dna_len)
+        print("- dna length: ", new_dna_len)
         self.dna_length = new_dna_len
         tmp = (self.file_length - 1) // self.block_len + 1
         self.strand_number = (
-            ((tmp - 1) // (self.ec.param.k) + 1 ) 
+            ((tmp - 1) // (self.ec.param.k) + 1)
             * (self.ec.param.n - self.ec.param.k)
             + tmp
         )
+
     def encode_file(self,
                     filename="data/hamlet.txt",
                     dnafilename="data/dna.json",
@@ -267,9 +278,9 @@ class BioSys2:
             # # Transfer to np.array
             # data = np.array(data, dtype = np.uint8)
             # print(data)
-        
+
         list_file = self.encode(data)
-        print("# strands: ",len(list_file))
+        print("# strands: ", len(list_file))
         print(self.strand_number)
         with Timer("Store DNA"):
             with open(dnafilename, "w") as f:
@@ -289,10 +300,12 @@ class BioSys2:
                 Data = dataEC[i].tolist()
 
                 # Add index
-                DataWithIndex = safe_hash_algo.indexPut(Data, i, self.index_length)
+                DataWithIndex = safe_hash_algo.indexPut(
+                    Data, i, self.index_length)
 
                 # Add signature
-                DataWithSig = safe_hash_algo.hashPut(DataWithIndex, self.hash_length)
+                DataWithSig = safe_hash_algo.hashPut(
+                    DataWithIndex, self.hash_length)
                 NumWithSig = unit.list_to_int(DataWithSig)
 
                 # To DNA
@@ -308,7 +321,8 @@ class BioSys2:
                 # print(NumWithSig)
                 # print(DNA)
                 # print()
-                # print(NumWithSig, "->", self.trie.primer_l + DNA + self.trie.primer_r)
+                # print(NumWithSig, "->", self.trie.primer_l + DNA + self.trie.
+                # primer_r)
                 list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)
 
         return list_file
@@ -349,23 +363,29 @@ class BioSys2:
 
                 # To binary from DNA
                 # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
-                NumWithSig = t.get_index(DNA[len(self.trie.primer_l):len(DNA)-len(self.trie.primer_r)])
+                NumWithSig = t.get_index(
+                    DNA[len(self.trie.primer_l):
+                        len(DNA)-len(self.trie.primer_r)])
                 if NumWithSig is None:
                     continue
                 NumWithSig = NumWithSig
                 try:
-                    DataWithSig = unit.int_to_list(NumWithSig, block_len + HashLength + Index_length)
+                    DataWithSig = unit.int_to_list(
+                        NumWithSig, block_len + HashLength + Index_length)
                 except OverflowError:
                     continue
                 # Remove signiture
-                DataWithIndex = safe_hash_algo.hashRemove(DataWithSig, HashLength)
-                DataWithSig2 = safe_hash_algo.hashPut(DataWithIndex, HashLength)
+                DataWithIndex = safe_hash_algo.hashRemove(
+                    DataWithSig, HashLength)
+                DataWithSig2 = safe_hash_algo.hashPut(
+                    DataWithIndex, HashLength)
                 if (DataWithSig != DataWithSig2):
                     list_file[i] = None
                     continue
 
                 # Remove index
-                index, Data = safe_hash_algo.indexRemove(DataWithIndex, Index_length)
+                index, Data = safe_hash_algo.indexRemove(
+                    DataWithIndex, Index_length)
 
                 # print(DNA, "->", NumWithSig)
                 # # print(DataWithSig)

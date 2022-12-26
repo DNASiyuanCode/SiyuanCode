@@ -44,6 +44,7 @@ def sub_test_biosys1_encode(k=200-10, n=200):
 
     bs.encode_file(filename=filename1, dnafilename=dna_filename, indent=2)
 
+
 def sub_test_biosys1_decode(k=200-10, n=200):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')

@@ -56,7 +56,8 @@ def homopolymer(sequence, apply_for=None, error_function=default_error_function)
         if prev_char != sequence[char_pos]:
             error_prob = error_function(char_pos - curr_start_pos)
             if error_prob > 0.0:
-                tmp = create_result(curr_start_pos, char_pos - 1, error_prob, i)
+                tmp = create_result(
+                    curr_start_pos, char_pos - 1, error_prob, i)
                 tmp['base'] = prev_char
                 result.append(tmp)
                 i += 1

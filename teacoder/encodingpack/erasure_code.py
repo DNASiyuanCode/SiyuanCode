@@ -35,7 +35,8 @@ class ErasureCode:
         for i in range(flist.shape[0]):
             partlist = []
             for j in range(0, flist.shape[1], self.param.k):
-                partlist += self.coder.encode(flist[i, j:j+self.param.k].tobytes())
+                partlist += self.coder.encode(flist[i, j:j+self.param.k]
+                                              .tobytes())
             ans.append(partlist)
 
         return np.array(ans, dtype=np.uint8).T
@@ -50,7 +51,8 @@ class ErasureCode:
         for i in range(flist.shape[0]):
             partlist = []
             for j in range(0, flist.shape[1], self.param.n):
-                partlist += self.coder.decode(flist[i, j:j+self.param.n].tobytes())[0]
+                partlist += self.coder.decode(flist[i, j:j+self.param.n]
+                                              .tobytes())[0]
 
             ans.append(partlist)
 

@@ -27,11 +27,14 @@ def test_with_simulator_with_fountain_data():
         # crt = float(expected_strands - sub_error_list.shape[0] + 2)
         acc = 0
         for j in range(nn-kk+1):
-            acc = acc + fact[nn]//fact[nn-j]//fact[j] * (mean_acc**(nn-j)) *((1-mean_acc)**j)
+            acc = acc + fact[nn]//fact[nn-j]//fact[j] * \
+                (mean_acc**(nn-j)) * ((1-mean_acc)**j)
         err_list_for_groups.append(1-acc)
-        # print("%8.2f /%6.1f =%8.4f Group Err = %8.12f" % (expected_strands, sub_error_list.shape[0], mean_acc, 1-acc))
+        # print("%8.2f /%6.1f =%8.4f Group Err = %8.12f" % (expected_strands,
+        # sub_error_list.shape[0], mean_acc, 1-acc))
     print(np.array(err_list_for_groups).mean())
     print(np.array(mean_acc_list).mean())
+
 
 def test_with_simulator_outputall_with_fountain_data():
     # txt2json_with_gc_content_and_aaa(window_size=5, bound_1=.2, bound_2=1.)

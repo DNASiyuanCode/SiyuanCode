@@ -61,7 +61,7 @@ def sub_test_biosys1_decode():
                  k=200-120,
                  index_length=3,
                  n=200,
-                invalid_strand_path="data/rotation_invalid.json")
+                 invalid_strand_path="data/rotation_invalid.json")
     bs.shrink_dna_length()
 
     # bs.encode_file(filename = filename1, dnafilename = dna_filename)

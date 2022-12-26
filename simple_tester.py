@@ -36,8 +36,8 @@ from teacoder.simulator import homo, gcct, utils
 #     hash_length = 1,
 #     index_length = 3,
 #     invalid_strand_path = "data/invalid.json",
-#     window_size = 5, 
-#     bound_1 = .2, 
+#     window_size = 5,
+#     bound_1 = .2,
 #     bound_2 = 1.,
 #     homo_error = homo.default_error_function,
 #     gc_error = gcct.default_error_function,
@@ -54,13 +54,12 @@ from teacoder.simulator import homo, gcct, utils
 #     hash_length = 1,
 #     index_length = 3,
 #     invalid_strand_path = "data/invalid.json",
-#     window_size = 5, 
-#     bound_1 = .0, 
+#     window_size = 5,
+#     bound_1 = .0,
 #     bound_2 = 1.,
 #     homo_error = utils.get_error_function([0,2,4,5,6,7,20,1000],[0,0,.2,.5,.8,1,1,1]),
 #     gc_error = utils.get_error_function([0,30,40,60.17,70,100],[1.,1.,0.,0,1.,1]),
 # )
-
 
 
 # tests.test_new_biosys1.test_with_simulator2(
@@ -74,8 +73,8 @@ from teacoder.simulator import homo, gcct, utils
 #     hash_length = 1,
 #     index_length = 1,
 #     invalid_strand_path = "data/invalid.json",
-#     window_size = 5, 
-#     bound_1 = .2, 
+#     window_size = 5,
+#     bound_1 = .2,
 #     bound_2 = .8,
 #     homo_error = utils.get_error_function([0,2,4,5,6,7,20,1000],[0,0,.2,.5,.8,1,1,1]),
 #     gc_error = utils.get_error_function([0,30,40,60.17,70,100],[1.,1.,0.,0,1.,1]),

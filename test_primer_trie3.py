@@ -4,10 +4,10 @@ import time
 import numpy as np
 import math
 t = ptrie.Trie(4, "","")
-t.add_strand("AA")
-t.add_strand("TT")
-t.add_strand("CC")
-t.add_strand("GG")
+t.add_strand("AAA")
+t.add_strand("TTT")
+t.add_strand("CCC")
+t.add_strand("GGG")
 
 t.calculateFail()
 t.calculatePress()
