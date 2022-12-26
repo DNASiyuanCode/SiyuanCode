@@ -3,7 +3,7 @@ import teacoder.encodingpack.trie as trie
 import time
 import numpy as np
 import math
-t = ptrie.Trie(4, "","")
+t = ptrie.Trie(4, "", "")
 t.add_strand("AAA")
 t.add_strand("TTT")
 t.add_strand("CCC")
@@ -18,5 +18,5 @@ t.calculateDp(2000+1)
 #     rr = t.get_index(r)
 #     print(time.time(),i, "",r,"",rr)
 n = 2000
-print(math.log(t.dp[(n,t.root)])/n/math.log(2))
+print(math.log(t.dp[(n, t.root)])/n/math.log(2))
 # print(t.dp[(n,t.root)])

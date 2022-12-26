@@ -2,7 +2,7 @@ import teacoder.encodingpack.primer_trie as ptrie
 import teacoder.encodingpack.trie as trie
 import time
 print(time.time())
-t = ptrie.Trie(4, "ATA","TAT")
+t = ptrie.Trie(4, "ATA", "TAT")
 t.add_strand("AAA")
 t.add_strand("TTT")
 t.add_strand("CCC")
@@ -21,6 +21,6 @@ t.calculatePress()
 t.calculateInvalid()
 t.calculateDp(20)
 for i in range(1000):
-    r = t.get_strand(i,3)
+    r = t.get_strand(i, 3)
     rr = t.get_index(r)
-    print(time.time(),i, "ATA",r,"TAT",rr)
+    print(time.time(), i, "ATA", r, "TAT", rr)
