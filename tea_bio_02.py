@@ -78,6 +78,7 @@ for dup in [5.]:
                 primer_file="data/primer.json",
                 primer_l="CTCGTAGACTGCGTACCA",
                 primer_r="GACGATGAGTCCTGAGTA",
+                error_save_path="tests/scratch/sjtu_en/error.csv",
             )
             # print()
             # exit(0)

@@ -199,6 +199,7 @@ def test_with_simulator2(
     hash_length: int = 1,
     index_length: int = 3,
     invalid_strand_path: str = "data/invalid_with_primer.json",
+    error_save_path: str = None,
     window_size: int = 5,
     bound_1: float = .2,
     bound_2: float = 1.,
@@ -274,6 +275,9 @@ def test_with_simulator2(
         homo_error=homo_error,
         gc_error=gc_error,
     )
+
+    if error_save_path is not None:
+        np.savetxt(error_save_path, errors)
 
     print("single_error", np.mean(errors))
     errors = np.array(errors, dtype=np.float64)**duplicate

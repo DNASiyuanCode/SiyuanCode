@@ -4,10 +4,10 @@ import time
 import numpy as np
 import math
 t = ptrie.Trie(4, "", "")
-t.add_strand("AAA")
-t.add_strand("TTT")
-t.add_strand("CCC")
-t.add_strand("GGG")
+t.add_strand("AAAA")
+t.add_strand("TTTT")
+t.add_strand("CCCC")
+t.add_strand("GGGG")
 
 t.calculateFail()
 t.calculatePress()
@@ -17,6 +17,6 @@ t.calculateDp(2000+1)
 #     r = t.get_strand(i,5)
 #     rr = t.get_index(r)
 #     print(time.time(),i, "",r,"",rr)
-n = 2000
+n = 200
 print(math.log(t.dp[(n, t.root)])/n/math.log(2))
 # print(t.dp[(n,t.root)])
