@@ -25,16 +25,22 @@ with open("./tests/scratch/dna_sjtu_logo4.json", "r") as f:
         #     # errs.append(min_dist)
         #     if min_dist >= 1:
         #         errs.append(i)
-
+        cc = 0
+        cnt = [0]*25
         for i in a:
             # print(i, end = " ")
+            cc += 1
             if (i in b or inv(i) in b):
                 # print("ok")
                 pass
             else:
                 # print("err")
+                # print(cc)
                 pass
                 errs.append(i)
+                cnt[(cc-1)//100] += 1
+        print(len(errs))
+        print(cnt)
         min_dist_cnt = 0
         for i in errs:
             min_dist = 170

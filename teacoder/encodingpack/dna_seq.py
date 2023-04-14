@@ -328,11 +328,13 @@ class BioSys2:
         return list_file
 
     def decode_file(self, filename="data/hamlet2.txt",
-                    dnafilename="data/dna.json"):
+                    dnafilename="data/dna.json",
+                    redun=9999):
         with Timer("Read DNA"):
             with open(dnafilename) as f:
                 list_file = json.load(f)
-        data = self.decode(list_file)
+        # data = self.decode(list_file)
+        data = self.erasure_decode(list_file, redundancy=redun)
 
         with Timer("Output File"):
             writer = Write01fromBytes(filename, self.block_len)
@@ -401,6 +403,84 @@ class BioSys2:
         with Timer("Erasure Coding Checks"):
             dataEC = np.array(map_file, dtype=np.uint8)
             data = self.ec.decode(dataEC)
+
+        # print(data)
+        return data
+
+    def erasure_decode(self, list_file, redundancy=999):
+        block_len = self.block_len
+        HashLength = self.hash_length
+        Index_length = self.index_length
+
+        t = self.trie
+
+        map_file = [None]*self.strand_number
+
+        with Timer("DNA Degeneration"):
+
+            for i in range(len(list_file)):
+                # Reproduce data
+                DNA = list_file[i]
+                if DNA is None:
+                    continue
+
+                # To binary from DNA
+                # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
+                NumWithSig = t.get_index(
+                    DNA[len(self.trie.primer_l):
+                        len(DNA)-len(self.trie.primer_r)])
+                if NumWithSig is None:
+                    continue
+                NumWithSig = NumWithSig
+                try:
+                    DataWithSig = unit.int_to_list(
+                        NumWithSig, block_len + HashLength + Index_length)
+                except OverflowError:
+                    continue
+                # Remove signiture
+                DataWithIndex = safe_hash_algo.hashRemove(
+                    DataWithSig, HashLength)
+                DataWithSig2 = safe_hash_algo.hashPut(
+                    DataWithIndex, HashLength)
+                if (DataWithSig != DataWithSig2):
+                    list_file[i] = None
+                    continue
+
+                # Remove index
+                index, Data = safe_hash_algo.indexRemove(
+                    DataWithIndex, Index_length)
+
+                # print(DNA, "->", NumWithSig)
+                # # print(DataWithSig)
+                # # print(DataWithSig2)
+                # print(index, Data)
+                # print()
+                
+                # if map_file[index] is None and index % self.ec.param.n - self.ec.param.k <= redundancy:
+                #     map_file[index] = Data
+
+                tmp = (self.strand_number-1) // self.ec.param.n + 1
+
+                if tmp - 1 == index // self.ec.param.n:
+                    size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1
+                else:
+                    size_of_this_block = self.ec.param.n
+                size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy
+
+                if map_file[index] is None and index % self.ec.param.n < size_of_this_block2:
+                    map_file[index] = Data
+            # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
+            erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
+            for i in range(len(map_file)):
+                if map_file[i] is None:
+                    map_file[i] = [0] * block_len
+                    erasure_pos[i // self.ec.param.n].append(i % self.ec.param.n)
+                    # print(i)
+            # print(erasure_pos)
+
+        with Timer("Erasure Coding Checks"):
+            dataEC = np.array(map_file, dtype=np.uint8)
+            data = self.ec.erasure_decode(dataEC, nonelist=erasure_pos)
 
         # print(data)
         return data

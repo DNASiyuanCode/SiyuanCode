@@ -53,12 +53,12 @@ from teacoder.simulator import homo, gcct, utils
 
 for dup in [5.]:
     for block_len, index_len in [(27, 2)]:
-        for redun in [61]:
+        for redun in [44]:
             print(redun, dup)
             tests.test_new_biosys2.test_with_simulator2(
-                filename1="tests/samples/SJTU/sjtu_logo7.jpg",
-                filename2="tests/scratch/sjtu_en/sjtu_logo7.decode.jpg",
-                dna_filename="tests/scratch/dna_sjtu_logo7.json",
+                filename1="tests/samples/SJTU/sjtu_logo6.jpg",
+                filename2="tests/scratch/sjtu_en/sjtu_logo6.decode.jpg",
+                dna_filename="tests/scratch/dna_sjtu_logo6.json",
                 k=100-redun,
                 n=100,
                 dna_length_bound=600,

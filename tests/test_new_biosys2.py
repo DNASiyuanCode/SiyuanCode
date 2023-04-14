@@ -63,6 +63,7 @@ def sub_test_biosys1_decode(
     invalid_strand_path="data/invalid.json",
     primer_l="",
     primer_r="",
+    redun=9999,
 ):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
@@ -82,7 +83,7 @@ def sub_test_biosys1_decode(
     bs.shrink_dna_length()
 
     # bs.encode_file(filename=filename1, dnafilename=dna_filename)
-    bs.decode_file(filename=filename2, dnafilename=dna_filename)
+    bs.decode_file(filename=filename2, dnafilename=dna_filename, redun=redun)
 
     with open(filename1, "rb") as f:
         f1 = f.read()
@@ -210,6 +211,9 @@ def test_with_simulator2(
     primer_file="data/primer.json",
     primer_l="",
     primer_r="",
+    encode=True,
+    decode=True,
+    redun=9999,
 ):
     """_summary_
 
@@ -237,35 +241,38 @@ def test_with_simulator2(
         window_size=window_size, bound_1=bound_1, bound_2=bound_2,
         jsonfile=invalid_strand_path, primerfile=primer_file)
 
-    sub_test_biosys1_encode(
-        filename1=filename1,
-        filename2=filename2,
-        dna_filename=dna_filename,
-        k=k,
-        n=n,
-        dna_length_bound=dna_length_bound,
-        block_len=block_len,
-        hash_length=hash_length,
-        index_length=index_length,
-        invalid_strand_path=invalid_strand_path,
-        primer_l=primer_l,
-        primer_r=primer_r,
-    )
+    if encode:
+        sub_test_biosys1_encode(
+            filename1=filename1,
+            filename2=filename2,
+            dna_filename=dna_filename,
+            k=k,
+            n=n,
+            dna_length_bound=dna_length_bound,
+            block_len=block_len,
+            hash_length=hash_length,
+            index_length=index_length,
+            invalid_strand_path=invalid_strand_path,
+            primer_l=primer_l,
+            primer_r=primer_r,
+        )
 
-    sub_test_biosys1_decode(
-        filename1=filename1,
-        filename2=filename2,
-        dna_filename=dna_filename,
-        k=k,
-        n=n,
-        dna_length_bound=dna_length_bound,
-        block_len=block_len,
-        hash_length=hash_length,
-        index_length=index_length,
-        invalid_strand_path=invalid_strand_path,
-        primer_l=primer_l,
-        primer_r=primer_r,
-    )
+    if decode:
+        sub_test_biosys1_decode(
+            filename1=filename1,
+            filename2=filename2,
+            dna_filename=dna_filename,
+            k=k,
+            n=n,
+            dna_length_bound=dna_length_bound,
+            block_len=block_len,
+            hash_length=hash_length,
+            index_length=index_length,
+            invalid_strand_path=invalid_strand_path,
+            primer_l=primer_l,
+            primer_r=primer_r,
+            redun=redun
+        )
 
     if not test_eval:
         return
