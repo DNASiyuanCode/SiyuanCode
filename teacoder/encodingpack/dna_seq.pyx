@@ -7,7 +7,10 @@ from teacoder.encodingpack.reader import Read01toBigNum
 from teacoder.encodingpack.writer import Write01fromBytes
 from teacoder.encodingpack.timer import Timer
 from teacoder.encodingpack import primer_trie as ptrie
+import multiprocessing
+from multiprocessing import Pipe
 
+num_workers:int = 8
 
 class BioSys1:
     def __init__(
@@ -85,6 +88,31 @@ class BioSys1:
             with open(dnafilename, "w") as f:
                 json.dump(list_file, f, indent=indent)
 
+    def sub_encode(self, dataEC:np.ndarray, return_list, j: int):
+        return_list2 = []
+        for i in range(dataEC.shape[0]):
+            # Read data
+            Data = dataEC[i].tolist()
+
+            # Add index
+            DataWithIndex = safe_hash_algo.indexPut(
+                Data, i*num_workers+j, self.index_length)
+
+            # Add signature
+            DataWithSig = safe_hash_algo.hashPut(
+                DataWithIndex, self.hash_length)
+            # DataWithSig = DataWithIndex
+            
+            NumWithSig = unit.list_to_int(DataWithSig)
+
+            # To DNA
+            DNA = self.trie.get_strand(NumWithSig, self.dna_length)
+
+            if DNA is None:
+                exit()
+            return_list2.append(DNA)
+        return_list.put(return_list2)
+
     def encode(self, binaryData):
 
         # Erasure code
@@ -95,37 +123,19 @@ class BioSys1:
         list_file = []
 
         with Timer("DNA Generation"):
-            for i in range(dataEC.shape[0]):
-                # Read data
-                Data = dataEC[i].tolist()
+            my_argv = []
+            my_process = []
+            for i in range(num_workers):
+                my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
+                # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+                my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
+                my_process[i].start()
 
-                # Add index
-                DataWithIndex = safe_hash_algo.indexPut(
-                    Data, i, self.index_length)
-
-                # Add signature
-                DataWithSig = safe_hash_algo.hashPut(
-                    DataWithIndex, self.hash_length)
-                # DataWithSig = DataWithIndex
-                
-                NumWithSig = unit.list_to_int(DataWithSig)
-
-                # To DNA
-                DNA = self.trie.get_strand(NumWithSig, self.dna_length)
-
-                if DNA is None:
-                    exit()
-
-                # # Print Outputs
-                # print(Data)
-                # # print(Num)
-                # print(len(DataWithSig))
-                # print(NumWithSig)
-                # print(DNA)
-                # print()
-
-                list_file.append(DNA)
-
+            for i in range(num_workers):
+                list_file.extend(my_argv[i][1].get())
+                # print("getok")
+                my_process[i].join()
+        
         return list_file
 
     def decode_file(self, filename="data/hamlet2.txt",
@@ -145,6 +155,51 @@ class BioSys1:
                 datai = datai[: self.file_length - i * self.block_len]
                 writer.writeBytes(bytes(datai))
 
+    def sub_decode(self, list_file, returnQueue):
+        map_file = {}
+        
+        block_len = self.block_len
+        HashLength = self.hash_length
+        Index_length = self.index_length
+        t = self.trie
+        for i in range(len(list_file)):
+            # Reproduce data
+            DNA = list_file[i]
+            if DNA is None:
+                continue
+
+            # To binary from DNA
+            NumWithSig = t.get_index(DNA)
+            if NumWithSig is None:
+                continue
+            NumWithSig = NumWithSig
+            try:
+                DataWithSig = unit.int_to_list(
+                    NumWithSig, block_len + HashLength + Index_length)
+            except OverflowError:
+                continue
+            # Remove signiture
+            DataWithIndex = safe_hash_algo.hashRemove(
+                DataWithSig, HashLength)
+            DataWithSig2 = safe_hash_algo.hashPut(
+                DataWithIndex, HashLength)
+            if (DataWithSig != DataWithSig2):
+                list_file[i] = None
+                continue
+
+            # Remove index
+            index, Data = safe_hash_algo.indexRemove(
+                DataWithIndex, Index_length)
+
+            # # print(DataWithSig)
+            # # print(DataWithSig2)
+            # print(index, Data)
+            # print()
+            map_file[index] = Data
+
+
+        returnQueue.put(map_file)
+        
     def decode(self, list_file):
         block_len = self.block_len
         HashLength = self.hash_length
@@ -152,48 +207,29 @@ class BioSys1:
 
         t = self.trie
 
-        map_file = [None]*self.strand_number
+        # map_file = [None]*self.strand_number
+        map_file = {}
+
 
         with Timer("DNA Degeneration"):
+            my_argv = []
+            my_process = []
+            for i in range(num_workers):
+                my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
+                my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
+                my_process[i].start()
 
-            for i in range(len(list_file)):
-                # Reproduce data
-                DNA = list_file[i]
-                if DNA is None:
-                    continue
-
-                # To binary from DNA
-                NumWithSig = t.get_index(DNA)
-                if NumWithSig is None:
-                    continue
-                NumWithSig = NumWithSig
-                try:
-                    DataWithSig = unit.int_to_list(
-                        NumWithSig, block_len + HashLength + Index_length)
-                except OverflowError:
-                    continue
-                # Remove signiture
-                DataWithIndex = safe_hash_algo.hashRemove(
-                    DataWithSig, HashLength)
-                DataWithSig2 = safe_hash_algo.hashPut(
-                    DataWithIndex, HashLength)
-                if (DataWithSig != DataWithSig2):
-                    list_file[i] = None
-                    continue
-
-                # Remove index
-                index, Data = safe_hash_algo.indexRemove(
-                    DataWithIndex, Index_length)
-
-                # # print(DataWithSig)
-                # # print(DataWithSig2)
-                # print(index, Data)
-                # print()
-                map_file[index] = Data
-
-            for i in range(len(map_file)):
-                if map_file[i] is None:
+            for i in range(num_workers):
+                tmp = my_argv[i][1].get()
+                # print(tmp)
+                map_file.update(tmp)
+                my_process[i].join()
+            
+            for i in range(self.strand_number):
+                if i not in map_file:
                     map_file[i] = [0] * block_len
+
+            map_file = [map_file[i] for i in range(self.strand_number)]
 
         with Timer("Erasure Coding Checks"):
             dataEC = np.array(map_file, dtype=np.uint8)
@@ -289,6 +325,30 @@ class BioSys2:
             with open(dnafilename, "w") as f:
                 json.dump(list_file, f, indent=indent)
 
+    def sub_encode(self, dataEC, return_list, j):
+        list_file = []
+        for i in range(dataEC.shape[0]):
+            # Read data
+            Data = dataEC[i].tolist()
+
+            # Add index
+            DataWithIndex = safe_hash_algo.indexPut(
+                Data, i*num_workers+j, self.index_length)
+
+            # Add signature
+            DataWithSig = safe_hash_algo.hashPut(
+                DataWithIndex, self.hash_length)
+            NumWithSig = unit.list_to_int(DataWithSig)
+
+            # To DNA
+            DNA = self.trie.get_strand(NumWithSig, self.dna_length)
+
+            if DNA is None:
+                exit()
+
+            list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)
+        return_list.put(list_file)
+
     def encode(self, binaryData):
 
         # Erasure code
@@ -298,35 +358,18 @@ class BioSys2:
         list_file = []
 
         with Timer("DNA Generation"):
-            for i in range(dataEC.shape[0]):
-                # Read data
-                Data = dataEC[i].tolist()
+            my_argv = []
+            my_process = []
+            for i in range(num_workers):
+                my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
+                # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+                my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
+                my_process[i].start()
 
-                # Add index
-                DataWithIndex = safe_hash_algo.indexPut(
-                    Data, i, self.index_length)
-
-                # Add signature
-                DataWithSig = safe_hash_algo.hashPut(
-                    DataWithIndex, self.hash_length)
-                NumWithSig = unit.list_to_int(DataWithSig)
-
-                # To DNA
-                DNA = self.trie.get_strand(NumWithSig, self.dna_length)
-
-                if DNA is None:
-                    exit()
-
-                # # Print Outputs
-                # print(Data)
-                # # print(Num)
-                # print(len(DataWithSig))
-                # print(NumWithSig)
-                # print(DNA)
-                # print()
-                # print(NumWithSig, "->", self.trie.primer_l + DNA + self.trie.
-                # primer_r)
-                list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)
+            for i in range(num_workers):
+                list_file.extend(my_argv[i][1].get())
+                # print("getok")
+                my_process[i].join()
 
         return list_file
 
@@ -349,6 +392,54 @@ class BioSys2:
                 datai = datai[: self.file_length - i * self.block_len]
                 writer.writeBytes(bytes(datai))
 
+    def sub_decode(self, list_file, returnQueue):
+        block_len = self.block_len
+        HashLength = self.hash_length
+        Index_length = self.index_length
+
+        t = self.trie
+
+        map_file = {}
+        for i in range(len(list_file)):
+            # Reproduce data
+            DNA = list_file[i]
+            if DNA is None:
+                continue
+
+            # To binary from DNA
+            # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
+            NumWithSig = t.get_index(
+                DNA[len(self.trie.primer_l):
+                    len(DNA)-len(self.trie.primer_r)])
+            if NumWithSig is None:
+                continue
+            NumWithSig = NumWithSig
+            try:
+                DataWithSig = unit.int_to_list(
+                    NumWithSig, block_len + HashLength + Index_length)
+            except OverflowError:
+                continue
+            # Remove signiture
+            DataWithIndex = safe_hash_algo.hashRemove(
+                DataWithSig, HashLength)
+            DataWithSig2 = safe_hash_algo.hashPut(
+                DataWithIndex, HashLength)
+            if (DataWithSig != DataWithSig2):
+                list_file[i] = None
+                continue
+
+            # Remove index
+            index, Data = safe_hash_algo.indexRemove(
+                DataWithIndex, Index_length)
+
+            # print(DNA, "->", NumWithSig)
+            # # print(DataWithSig)
+            # # print(DataWithSig2)
+            # print(index, Data)
+            # print()
+            map_file[index] = Data
+        returnQueue.put(map_file)
+
     def decode(self, list_file):
         block_len = self.block_len
         HashLength = self.hash_length
@@ -356,52 +447,27 @@ class BioSys2:
 
         t = self.trie
 
-        map_file = [None]*self.strand_number
-
+        #map_file = [None]*self.strand_number
+        map_file = {}
         with Timer("DNA Degeneration"):
+            my_argv = []
+            my_process = []
+            for i in range(num_workers):
+                my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
+                my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
+                my_process[i].start()
 
-            for i in range(len(list_file)):
-                # Reproduce data
-                DNA = list_file[i]
-                if DNA is None:
-                    continue
-
-                # To binary from DNA
-                # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
-                NumWithSig = t.get_index(
-                    DNA[len(self.trie.primer_l):
-                        len(DNA)-len(self.trie.primer_r)])
-                if NumWithSig is None:
-                    continue
-                NumWithSig = NumWithSig
-                try:
-                    DataWithSig = unit.int_to_list(
-                        NumWithSig, block_len + HashLength + Index_length)
-                except OverflowError:
-                    continue
-                # Remove signiture
-                DataWithIndex = safe_hash_algo.hashRemove(
-                    DataWithSig, HashLength)
-                DataWithSig2 = safe_hash_algo.hashPut(
-                    DataWithIndex, HashLength)
-                if (DataWithSig != DataWithSig2):
-                    list_file[i] = None
-                    continue
-
-                # Remove index
-                index, Data = safe_hash_algo.indexRemove(
-                    DataWithIndex, Index_length)
-
-                # print(DNA, "->", NumWithSig)
-                # # print(DataWithSig)
-                # # print(DataWithSig2)
-                # print(index, Data)
-                # print()
-                map_file[index] = Data
-
-            for i in range(len(map_file)):
-                if map_file[i] is None:
+            for i in range(num_workers):
+                tmp = my_argv[i][1].get()
+                # print(tmp)
+                map_file.update(tmp)
+                my_process[i].join()
+            
+            for i in range(self.strand_number):
+                if i not in map_file:
                     map_file[i] = [0] * block_len
+
+            map_file = [map_file[i] for i in range(self.strand_number)]
 
         with Timer("Erasure Coding Checks"):
             dataEC = np.array(map_file, dtype=np.uint8)
@@ -410,79 +476,108 @@ class BioSys2:
         # print(data)
         return data
 
+    def sub_erasure_decode(self, list_file, returnQueue):
+        map_file = {}
+        
+        block_len = self.block_len
+        HashLength = self.hash_length
+        Index_length = self.index_length
+        redundancy =  self.redundancy
+
+        t = self.trie
+
+        for i in range(len(list_file)):
+            # Reproduce data
+            DNA = list_file[i]
+            if DNA is None:
+                continue
+
+            # To binary from DNA
+            # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
+            try:
+                NumWithSig = t.get_index(
+                    DNA[len(self.trie.primer_l):
+                        len(DNA)-len(self.trie.primer_r)])
+            except ptrie.InvalidStrandException:
+                continue
+            if NumWithSig is None:
+                continue
+            NumWithSig = NumWithSig
+            try:
+                DataWithSig = unit.int_to_list(
+                    NumWithSig, block_len + HashLength + Index_length)
+            except OverflowError:
+                continue
+            # Remove signiture
+            DataWithIndex = safe_hash_algo.hashRemove(
+                DataWithSig, HashLength)
+            DataWithSig2 = safe_hash_algo.hashPut(
+                DataWithIndex, HashLength)
+            if (DataWithSig != DataWithSig2):
+                list_file[i] = None
+                continue
+
+            # Remove index
+            index, Data = safe_hash_algo.indexRemove(
+                DataWithIndex, Index_length)
+
+            # print(DNA, "->", NumWithSig)
+            # # print(DataWithSig)
+            # # print(DataWithSig2)
+            # print(index, Data)
+            # print()
+            
+            # if map_file[index] is None and index % self.ec.param.n - self.ec.param.k <= redundancy:
+            #     map_file[index] = Data
+
+            tmp = (self.strand_number-1) // self.ec.param.n + 1
+
+            if tmp - 1 == index // self.ec.param.n:
+                size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1
+            else:
+                size_of_this_block = self.ec.param.n
+            size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy
+
+            if index not in map_file and index % self.ec.param.n < size_of_this_block2:
+                map_file[index] = Data
+        returnQueue.put(map_file)
+
     def erasure_decode(self, list_file, redundancy=999):
         block_len = self.block_len
         HashLength = self.hash_length
         Index_length = self.index_length
 
+        self.redundancy = redundancy
+
         t = self.trie
 
         map_file = [None]*self.strand_number
 
+        map_file = {}
+
         with Timer("DNA Degeneration"):
+            my_argv = []
+            my_process = []
+            for i in range(num_workers):
+                my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
+                my_process.append(multiprocessing.Process(target=self.sub_erasure_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
+                my_process[i].start()
 
-            for i in range(len(list_file)):
-                # Reproduce data
-                DNA = list_file[i]
-                if DNA is None:
-                    continue
-
-                # To binary from DNA
-                # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
-                try:
-                    NumWithSig = t.get_index(
-                        DNA[len(self.trie.primer_l):
-                            len(DNA)-len(self.trie.primer_r)])
-                except ptrie.InvalidStrandException:
-                    continue
-                if NumWithSig is None:
-                    continue
-                NumWithSig = NumWithSig
-                try:
-                    DataWithSig = unit.int_to_list(
-                        NumWithSig, block_len + HashLength + Index_length)
-                except OverflowError:
-                    continue
-                # Remove signiture
-                DataWithIndex = safe_hash_algo.hashRemove(
-                    DataWithSig, HashLength)
-                DataWithSig2 = safe_hash_algo.hashPut(
-                    DataWithIndex, HashLength)
-                if (DataWithSig != DataWithSig2):
-                    list_file[i] = None
-                    continue
-
-                # Remove index
-                index, Data = safe_hash_algo.indexRemove(
-                    DataWithIndex, Index_length)
-
-                # print(DNA, "->", NumWithSig)
-                # # print(DataWithSig)
-                # # print(DataWithSig2)
-                # print(index, Data)
-                # print()
-                
-                # if map_file[index] is None and index % self.ec.param.n - self.ec.param.k <= redundancy:
-                #     map_file[index] = Data
-
-                tmp = (self.strand_number-1) // self.ec.param.n + 1
-
-                if tmp - 1 == index // self.ec.param.n:
-                    size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1
-                else:
-                    size_of_this_block = self.ec.param.n
-                size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy
-
-                if map_file[index] is None and index % self.ec.param.n < size_of_this_block2:
-                    map_file[index] = Data
+            for i in range(num_workers):
+                tmp = my_argv[i][1].get()
+                # print(tmp)
+                map_file.update(tmp)
+                my_process[i].join()
+            
             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
-            for i in range(len(map_file)):
-                if map_file[i] is None:
+            for i in range(self.strand_number):
+                if i not in map_file:
                     map_file[i] = [0] * block_len
                     erasure_pos[i // self.ec.param.n].append(i % self.ec.param.n)
                     # print(i)
             # print(erasure_pos)
+            map_file = [map_file[i] for i in range(self.strand_number)]
 
         with Timer("Erasure Coding Checks"):
             dataEC = np.array(map_file, dtype=np.uint8)
