@@ -64,6 +64,7 @@ def sub_test_biosys1_decode(
     primer_l="",
     primer_r="",
     redun=9999,
+    duplicate=6,
 ):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
@@ -81,6 +82,29 @@ def sub_test_biosys1_decode(
         primer_r=primer_r,
     )
     bs.shrink_dna_length()
+
+    tmp = (bs.file_length - 1) // bs.block_len + 1
+    print("Infomation: %d strands"%(tmp))
+    print("Number of blocks: %d"%((tmp - 1) // (k) + 1))
+    
+    print("Dna length %d with primer"%(bs.dna_length+len(primer_l)+len(primer_r),))
+
+    usd_str = (
+        ((tmp - 1) // (k) + 1)
+        * min(n - k, redun)
+        + tmp
+    )
+
+    print("Used Strand: %d / %d" % (usd_str, bs.strand_number, ))
+    print("redundancy: %.2f %%"%(100- 100* k/(k+min(redun,n-k)),))
+    
+    m_weight = 617.96*(bs.dna_length+len(primer_l)+len(primer_r)) / 6.02214e23 * duplicate * usd_str /2
+    
+    m_all = 617.96*(bs.dna_length+len(primer_l)+len(primer_r)) / 6.02214e23 * duplicate * bs.strand_number /2
+    
+    print("ssDNA Physics density: %.2f EByte / g"%(bs.file_length/m_weight/1024**6,))
+    print("dsDNA Physics density: %.2f EByte / g"%(bs.file_length/m_weight/1024**6 /2,))
+    
 
     # bs.encode_file(filename=filename1, dnafilename=dna_filename)
     bs.decode_file(filename=filename2, dnafilename=dna_filename, redun=redun)

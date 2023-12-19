@@ -73,7 +73,8 @@ for dup in [5.]:
                                                     0, 0, .2, .5, .8, 1, 1, 1]),
                 gc_error=utils.get_error_function(
                     [0, 30, 40, 60.17, 70, 100], [1., 1., 0., 0, 1., 1]),
-                duplicate=dup
+                duplicate=dup,
+                test_eval=False,
             )
             print()
 

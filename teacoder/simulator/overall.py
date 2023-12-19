@@ -52,6 +52,7 @@ def calculate_acc_list(
         pass
     res = gcct.windowed_gc_content(data, error_function=gc_error)
     # print(json.dumps(res,indent=4))
+    # print(res)
     for i in res:
         if i["endpos"] - i["startpos"] + 1 == gcct.default_window_size:
             acc_gcct = acc_gcct * (1-i["errorprob"])

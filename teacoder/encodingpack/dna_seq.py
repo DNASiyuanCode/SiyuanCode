@@ -90,6 +90,7 @@ class BioSys1:
         # Erasure code
         with Timer("Erasure Coding"):
             dataEC = self.ec.encode(binaryData)
+            # dataEC = binaryData
 
         list_file = []
 
@@ -105,6 +106,8 @@ class BioSys1:
                 # Add signature
                 DataWithSig = safe_hash_algo.hashPut(
                     DataWithIndex, self.hash_length)
+                # DataWithSig = DataWithIndex
+                
                 NumWithSig = unit.list_to_int(DataWithSig)
 
                 # To DNA
@@ -426,9 +429,12 @@ class BioSys2:
 
                 # To binary from DNA
                 # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
-                NumWithSig = t.get_index(
-                    DNA[len(self.trie.primer_l):
-                        len(DNA)-len(self.trie.primer_r)])
+                try:
+                    NumWithSig = t.get_index(
+                        DNA[len(self.trie.primer_l):
+                            len(DNA)-len(self.trie.primer_r)])
+                except ptrie.InvalidStrandException:
+                    continue
                 if NumWithSig is None:
                     continue
                 NumWithSig = NumWithSig

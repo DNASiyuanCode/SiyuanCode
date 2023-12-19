@@ -22,7 +22,6 @@ def error_rate_of_all_strands(
 
     f = open(strands_path, "r")
     strands = json.load(f)
-
     # print(strands)
     ans = []
     for strand in strands:

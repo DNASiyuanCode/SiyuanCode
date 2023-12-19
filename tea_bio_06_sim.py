@@ -74,7 +74,7 @@ for dup in [5.]:
                 gc_error=utils.get_error_function(
                     [0, 30, 40, 60.17, 70, 100], [1., 1., 0., 0, 1., 1]),
                 duplicate=dup,
-                test_eval=False,
+                test_eval=True,
                 encode=True,
                 decode=True,
                 primer_file="data/primer.json",
