@@ -115,7 +115,7 @@ def sub_test_biosys1_decode(
         f2 = f.read()
     # print(f2)
     assert f1 == f2
-
+    print("File %s %s Check Correct! " %( filename1, filename2 ) )
 
 def test_with_simulator(
     filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
