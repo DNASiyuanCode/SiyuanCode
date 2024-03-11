@@ -75,7 +75,7 @@ def txt2json_with_gc_content_and_aaa_with_primer(
     window_size=5,
     bound_1=.4,
     bound_2=.6,
-    homo_len=3
+    homo_len=3,
 ):
     ftxt = open(txtfile, "r")
     fprimer = open(primerfile, "r")

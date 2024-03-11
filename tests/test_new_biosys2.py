@@ -238,6 +238,7 @@ def test_with_simulator2(
     encode=True,
     decode=True,
     redun=9999,
+    homo_len = 3,
 ):
     """_summary_
 
@@ -263,7 +264,7 @@ def test_with_simulator2(
     """
     txt2json_with_gc_content_and_aaa_with_primer(
         window_size=window_size, bound_1=bound_1, bound_2=bound_2,
-        jsonfile=invalid_strand_path, primerfile=primer_file)
+        jsonfile=invalid_strand_path, primerfile=primer_file, homo_len=homo_len)
 
     if encode:
         sub_test_biosys1_encode(

@@ -10,6 +10,10 @@ from teacoder.encodingpack import primer_trie as ptrie
 import multiprocessing
 from multiprocessing import Pipe
 
+#from google_perftools_wrapped import StartProfiler, StopProfiler
+#import c_extension # extension to profile c_extension.so
+
+
 num_workers:int = 8
 
 class BioSys1:
@@ -350,6 +354,8 @@ class BioSys2:
         return_list.put(list_file)
 
     def encode(self, binaryData):
+        
+        #StartProfiler("output.prof")
 
         # Erasure code
         with Timer("Erasure Coding"):
@@ -370,6 +376,8 @@ class BioSys2:
                 list_file.extend(my_argv[i][1].get())
                 # print("getok")
                 my_process[i].join()
+
+        #StopProfiler()
 
         return list_file
 

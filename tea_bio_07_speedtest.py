@@ -82,6 +82,7 @@ for dup in [5.]:
                 primer_r="GACGATGAGTCCTGAGTA",
                 error_save_path="tests/scratch/sjtu_en/error.csv",
                 redun=0,
+                homo_len=3,
             )
             # print()
             # exit(0)

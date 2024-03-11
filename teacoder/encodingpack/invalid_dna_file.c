@@ -4750,7 +4750,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_16invalid_dna_file_4txt2json_
   __Pyx_RefNannySetupContext("txt2json_with_gc_content_and_aaa_with_primer", 1);
 
   /* "teacoder/encodingpack/invalid_dna_file.pyx":80
- *     homo_len=3
+ *     homo_len=3,
  * ):
  *     ftxt = open(txtfile, "r")             # <<<<<<<<<<<<<<
  *     fprimer = open(primerfile, "r")

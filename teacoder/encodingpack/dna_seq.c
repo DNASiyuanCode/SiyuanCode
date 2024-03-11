@@ -3667,7 +3667,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_codeobj__43 __pyx_mstate_global->__pyx_codeobj__43
 /* #### Code section: module_code ### */
 
-/* "teacoder/encodingpack/dna_seq.pyx":16
+/* "teacoder/encodingpack/dna_seq.pyx":20
  * 
  * class BioSys1:
  *     def __init__(             # <<<<<<<<<<<<<<
@@ -3764,75 +3764,75 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_invalid_strand_path);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dna_digits);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_block_len);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  4:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_hash_length);
           if (value) { values[4] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  5:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dna_length);
           if (value) { values[5] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  6:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_index_length);
           if (value) { values[6] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  7:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_file_length);
           if (value) { values[7] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  8:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_k);
           if (value) { values[8] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  9:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_n);
           if (value) { values[9] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 16, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 20, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__init__") < 0)) __PYX_ERR(0, 16, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__init__") < 0)) __PYX_ERR(0, 20, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -3872,7 +3872,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 0, 1, 10, __pyx_nargs); __PYX_ERR(0, 16, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 0, 1, 10, __pyx_nargs); __PYX_ERR(0, 20, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3930,7 +3930,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":28
+  /* "teacoder/encodingpack/dna_seq.pyx":32
  *             n=14,
  *     ) -> None:
  *         with Timer("init"):             # <<<<<<<<<<<<<<
@@ -3938,7 +3938,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
  *             with open(invalid_strand_path) as f:
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 28, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 32, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -3958,13 +3958,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_n_s_init};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 28, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 32, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 28, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 32, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 28, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 32, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -3984,7 +3984,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 28, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 32, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -4000,7 +4000,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":30
+          /* "teacoder/encodingpack/dna_seq.pyx":34
  *         with Timer("init"):
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:             # <<<<<<<<<<<<<<
@@ -4008,11 +4008,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
  *                 # print(self.invalid)
  */
           /*with:*/ {
-            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_invalid_strand_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 30, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_invalid_strand_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 34, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 30, __pyx_L7_error)
+            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 34, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_10);
-            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 30, __pyx_L13_error)
+            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 34, __pyx_L13_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_6 = NULL;
             __pyx_t_4 = 0;
@@ -4032,7 +4032,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 30, __pyx_L13_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 34, __pyx_L13_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
@@ -4051,16 +4051,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                   __pyx_v_f = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":31
+                  /* "teacoder/encodingpack/dna_seq.pyx":35
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:
  *                 self.invalid = json.load(f)             # <<<<<<<<<<<<<<
  *                 # print(self.invalid)
  * 
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 31, __pyx_L17_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 35, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 31, __pyx_L17_error)
+                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 35, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_2);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __pyx_t_1 = NULL;
@@ -4081,14 +4081,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_f};
                     __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
                     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 31, __pyx_L17_error)
+                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 35, __pyx_L17_error)
                     __Pyx_GOTREF(__pyx_t_3);
                     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
                   }
-                  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_invalid, __pyx_t_3) < 0) __PYX_ERR(0, 31, __pyx_L17_error)
+                  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_invalid, __pyx_t_3) < 0) __PYX_ERR(0, 35, __pyx_L17_error)
                   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":30
+                  /* "teacoder/encodingpack/dna_seq.pyx":34
  *         with Timer("init"):
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:             # <<<<<<<<<<<<<<
@@ -4107,20 +4107,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.__init__", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 30, __pyx_L19_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 34, __pyx_L19_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_2);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 30, __pyx_L19_except_error)
+                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 34, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_6);
                   __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_6, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 30, __pyx_L19_except_error)
+                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 34, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_14);
                   __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_14);
                   __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-                  if (__pyx_t_15 < 0) __PYX_ERR(0, 30, __pyx_L19_except_error)
+                  if (__pyx_t_15 < 0) __PYX_ERR(0, 34, __pyx_L19_except_error)
                   __pyx_t_16 = (!__pyx_t_15);
                   if (unlikely(__pyx_t_16)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -4128,7 +4128,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_2, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_2 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 30, __pyx_L19_except_error)
+                    __PYX_ERR(0, 34, __pyx_L19_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -4154,7 +4154,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                 if (__pyx_t_10) {
                   __pyx_t_13 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 30, __pyx_L7_error)
+                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 34, __pyx_L7_error)
                   __Pyx_GOTREF(__pyx_t_13);
                   __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
                 }
@@ -4169,16 +4169,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             __pyx_L26:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":35
+          /* "teacoder/encodingpack/dna_seq.pyx":39
  * 
  *             # Build a trie
  *             t = trie.Trie(dna_digits)             # <<<<<<<<<<<<<<
  *             for inv in self.invalid:
  *                 t.add_strand(trie.Trie.list_to_strand(inv))
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 35, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 39, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_Trie); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 35, __pyx_L7_error)
+          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_Trie); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 39, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __pyx_t_2 = NULL;
@@ -4199,30 +4199,30 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_dna_digits};
             __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 35, __pyx_L7_error)
+            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 39, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           }
           __pyx_v_t = __pyx_t_1;
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":36
+          /* "teacoder/encodingpack/dna_seq.pyx":40
  *             # Build a trie
  *             t = trie.Trie(dna_digits)
  *             for inv in self.invalid:             # <<<<<<<<<<<<<<
  *                 t.add_strand(trie.Trie.list_to_strand(inv))
  *             t.calculateFail()
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_invalid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 36, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_invalid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
             __pyx_t_3 = __pyx_t_1; __Pyx_INCREF(__pyx_t_3);
             __pyx_t_17 = 0;
             __pyx_t_18 = NULL;
           } else {
-            __pyx_t_17 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 36, __pyx_L7_error)
+            __pyx_t_17 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 40, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 36, __pyx_L7_error)
+            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 40, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           for (;;) {
@@ -4231,28 +4231,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_3);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 36, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 40, __pyx_L7_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_1); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 36, __pyx_L7_error)
+                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_1); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 40, __pyx_L7_error)
                 #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 36, __pyx_L7_error)
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_1);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_3);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 36, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 40, __pyx_L7_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_1); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 36, __pyx_L7_error)
+                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_1); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 40, __pyx_L7_error)
                 #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 36, __pyx_L7_error)
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_1);
                 #endif
               }
@@ -4262,7 +4262,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 36, __pyx_L7_error)
+                  else __PYX_ERR(0, 40, __pyx_L7_error)
                 }
                 break;
               }
@@ -4271,21 +4271,21 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             __Pyx_XDECREF_SET(__pyx_v_inv, __pyx_t_1);
             __pyx_t_1 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":37
+            /* "teacoder/encodingpack/dna_seq.pyx":41
  *             t = trie.Trie(dna_digits)
  *             for inv in self.invalid:
  *                 t.add_strand(trie.Trie.list_to_strand(inv))             # <<<<<<<<<<<<<<
  *             t.calculateFail()
  *             t.calculatePress()
  */
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_add_strand); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 37, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_add_strand); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 41, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __Pyx_GetModuleGlobalName(__pyx_t_19, __pyx_n_s_trie); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 37, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_19, __pyx_n_s_trie); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 41, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_19);
-            __pyx_t_20 = __Pyx_PyObject_GetAttrStr(__pyx_t_19, __pyx_n_s_Trie); if (unlikely(!__pyx_t_20)) __PYX_ERR(0, 37, __pyx_L7_error)
+            __pyx_t_20 = __Pyx_PyObject_GetAttrStr(__pyx_t_19, __pyx_n_s_Trie); if (unlikely(!__pyx_t_20)) __PYX_ERR(0, 41, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_20);
             __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
-            __pyx_t_19 = __Pyx_PyObject_GetAttrStr(__pyx_t_20, __pyx_n_s_list_to_strand); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 37, __pyx_L7_error)
+            __pyx_t_19 = __Pyx_PyObject_GetAttrStr(__pyx_t_20, __pyx_n_s_list_to_strand); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 41, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_19);
             __Pyx_DECREF(__pyx_t_20); __pyx_t_20 = 0;
             __pyx_t_20 = NULL;
@@ -4306,7 +4306,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_20, __pyx_v_inv};
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_19, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_20); __pyx_t_20 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 37, __pyx_L7_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 41, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
             }
@@ -4329,13 +4329,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
               __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_19); __pyx_t_19 = 0;
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 37, __pyx_L7_error)
+              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 41, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
               __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
             }
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":36
+            /* "teacoder/encodingpack/dna_seq.pyx":40
  *             # Build a trie
  *             t = trie.Trie(dna_digits)
  *             for inv in self.invalid:             # <<<<<<<<<<<<<<
@@ -4345,14 +4345,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":38
+          /* "teacoder/encodingpack/dna_seq.pyx":42
  *             for inv in self.invalid:
  *                 t.add_strand(trie.Trie.list_to_strand(inv))
  *             t.calculateFail()             # <<<<<<<<<<<<<<
  *             t.calculatePress()
  *             t.calculateInvalid()
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateFail); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 38, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateFail); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 42, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_t_2 = NULL;
           __pyx_t_4 = 0;
@@ -4372,20 +4372,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 38, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 42, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":39
+          /* "teacoder/encodingpack/dna_seq.pyx":43
  *                 t.add_strand(trie.Trie.list_to_strand(inv))
  *             t.calculateFail()
  *             t.calculatePress()             # <<<<<<<<<<<<<<
  *             t.calculateInvalid()
  *             t.calculateDp(dna_length + 2)
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculatePress); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 39, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculatePress); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 43, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_t_2 = NULL;
           __pyx_t_4 = 0;
@@ -4405,20 +4405,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 39, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 43, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":40
+          /* "teacoder/encodingpack/dna_seq.pyx":44
  *             t.calculateFail()
  *             t.calculatePress()
  *             t.calculateInvalid()             # <<<<<<<<<<<<<<
  *             t.calculateDp(dna_length + 2)
  * 
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateInvalid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateInvalid); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 44, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_t_2 = NULL;
           __pyx_t_4 = 0;
@@ -4438,22 +4438,22 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 40, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 44, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":41
+          /* "teacoder/encodingpack/dna_seq.pyx":45
  *             t.calculatePress()
  *             t.calculateInvalid()
  *             t.calculateDp(dna_length + 2)             # <<<<<<<<<<<<<<
  * 
  *             self.trie = t
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateDp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 41, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateDp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 45, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_v_dna_length, __pyx_int_2, 2, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 41, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_v_dna_length, __pyx_int_2, 2, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 45, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_6 = NULL;
           __pyx_t_4 = 0;
@@ -4474,37 +4474,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 41, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 45, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":43
+          /* "teacoder/encodingpack/dna_seq.pyx":47
  *             t.calculateDp(dna_length + 2)
  * 
  *             self.trie = t             # <<<<<<<<<<<<<<
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_trie, __pyx_v_t) < 0) __PYX_ERR(0, 43, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_trie, __pyx_v_t) < 0) __PYX_ERR(0, 47, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":45
+          /* "teacoder/encodingpack/dna_seq.pyx":49
  *             self.trie = t
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))             # <<<<<<<<<<<<<<
  *             self.block_len = block_len
  *             self.hash_length = hash_length
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ErasureCode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 45, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ErasureCode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 49, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_ECparam); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 45, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_ECparam); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 49, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_6 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 45, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 49, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
-          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_k, __pyx_v_k) < 0) __PYX_ERR(0, 45, __pyx_L7_error)
-          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_n, __pyx_v_n) < 0) __PYX_ERR(0, 45, __pyx_L7_error)
-          __pyx_t_19 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_empty_tuple, __pyx_t_6); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 45, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_k, __pyx_v_k) < 0) __PYX_ERR(0, 49, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_n, __pyx_v_n) < 0) __PYX_ERR(0, 49, __pyx_L7_error)
+          __pyx_t_19 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_empty_tuple, __pyx_t_6); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 49, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_19);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -4527,59 +4527,59 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 45, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 49, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_ec, __pyx_t_3) < 0) __PYX_ERR(0, 45, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_ec, __pyx_t_3) < 0) __PYX_ERR(0, 49, __pyx_L7_error)
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":46
+          /* "teacoder/encodingpack/dna_seq.pyx":50
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  *             self.block_len = block_len             # <<<<<<<<<<<<<<
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_block_len, __pyx_v_block_len) < 0) __PYX_ERR(0, 46, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_block_len, __pyx_v_block_len) < 0) __PYX_ERR(0, 50, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":47
+          /* "teacoder/encodingpack/dna_seq.pyx":51
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  *             self.block_len = block_len
  *             self.hash_length = hash_length             # <<<<<<<<<<<<<<
  *             self.dna_length = dna_length
  *             self.index_length = index_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_hash_length, __pyx_v_hash_length) < 0) __PYX_ERR(0, 47, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_hash_length, __pyx_v_hash_length) < 0) __PYX_ERR(0, 51, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":48
+          /* "teacoder/encodingpack/dna_seq.pyx":52
  *             self.block_len = block_len
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length             # <<<<<<<<<<<<<<
  *             self.index_length = index_length
  *             self.file_length = file_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_dna_length) < 0) __PYX_ERR(0, 48, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_dna_length) < 0) __PYX_ERR(0, 52, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":49
+          /* "teacoder/encodingpack/dna_seq.pyx":53
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length
  *             self.index_length = index_length             # <<<<<<<<<<<<<<
  *             self.file_length = file_length
  * 
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_index_length, __pyx_v_index_length) < 0) __PYX_ERR(0, 49, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_index_length, __pyx_v_index_length) < 0) __PYX_ERR(0, 53, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":50
+          /* "teacoder/encodingpack/dna_seq.pyx":54
  *             self.dna_length = dna_length
  *             self.index_length = index_length
  *             self.file_length = file_length             # <<<<<<<<<<<<<<
  * 
  *     def shrink_dna_length(self):
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_file_length, __pyx_v_file_length) < 0) __PYX_ERR(0, 50, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_file_length, __pyx_v_file_length) < 0) __PYX_ERR(0, 54, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":28
+          /* "teacoder/encodingpack/dna_seq.pyx":32
  *             n=14,
  *     ) -> None:
  *         with Timer("init"):             # <<<<<<<<<<<<<<
@@ -4600,20 +4600,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.__init__", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_1, &__pyx_t_19) < 0) __PYX_ERR(0, 28, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_1, &__pyx_t_19) < 0) __PYX_ERR(0, 32, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_19);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_1, __pyx_t_19); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 28, __pyx_L9_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_1, __pyx_t_19); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 32, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 28, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 32, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_16 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_16 < 0) __PYX_ERR(0, 28, __pyx_L9_except_error)
+          if (__pyx_t_16 < 0) __PYX_ERR(0, 32, __pyx_L9_except_error)
           __pyx_t_15 = (!__pyx_t_16);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_3);
@@ -4621,7 +4621,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
             __Pyx_XGIVEREF(__pyx_t_19);
             __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_1, __pyx_t_19);
             __pyx_t_3 = 0; __pyx_t_1 = 0; __pyx_t_19 = 0; 
-            __PYX_ERR(0, 28, __pyx_L9_except_error)
+            __PYX_ERR(0, 32, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -4647,7 +4647,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 28, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 32, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -4662,7 +4662,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
     __pyx_L33:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":16
+  /* "teacoder/encodingpack/dna_seq.pyx":20
  * 
  * class BioSys1:
  *     def __init__(             # <<<<<<<<<<<<<<
@@ -4691,7 +4691,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1___init__(CY
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":52
+/* "teacoder/encodingpack/dna_seq.pyx":56
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
@@ -4752,12 +4752,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 52, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 56, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "shrink_dna_length") < 0)) __PYX_ERR(0, 52, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "shrink_dna_length") < 0)) __PYX_ERR(0, 56, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
@@ -4768,7 +4768,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("shrink_dna_length", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 52, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("shrink_dna_length", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 56, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4812,62 +4812,62 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_2shrink_dna
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("shrink_dna_length", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":53
+  /* "teacoder/encodingpack/dna_seq.pyx":57
  * 
  *     def shrink_dna_length(self):
  *         all_block_length = self.block_len + self.hash_length +\             # <<<<<<<<<<<<<<
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 53, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 57, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 53, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = PyNumber_Add(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 53, __pyx_L1_error)
+  __pyx_t_3 = PyNumber_Add(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 57, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":54
+  /* "teacoder/encodingpack/dna_seq.pyx":58
  *     def shrink_dna_length(self):
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length             # <<<<<<<<<<<<<<
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0
  */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 54, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 58, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":53
+  /* "teacoder/encodingpack/dna_seq.pyx":57
  * 
  *     def shrink_dna_length(self):
  *         all_block_length = self.block_len + self.hash_length +\             # <<<<<<<<<<<<<<
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  */
-  __pyx_t_1 = PyNumber_Add(__pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 53, __pyx_L1_error)
+  __pyx_t_1 = PyNumber_Add(__pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 57, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_v_all_block_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":55
+  /* "teacoder/encodingpack/dna_seq.pyx":59
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length
  *         a = 256**(all_block_length) - 1             # <<<<<<<<<<<<<<
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, self.trie.root)] < a:
  */
-  __pyx_t_1 = PyNumber_Power(__pyx_int_256, __pyx_v_all_block_length, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 55, __pyx_L1_error)
+  __pyx_t_1 = PyNumber_Power(__pyx_int_256, __pyx_v_all_block_length, Py_None); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 59, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 55, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 59, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_a = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":56
+  /* "teacoder/encodingpack/dna_seq.pyx":60
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0             # <<<<<<<<<<<<<<
@@ -4877,7 +4877,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_2shrink_dna
   __Pyx_INCREF(__pyx_int_0);
   __pyx_v_new_dna_len = __pyx_int_0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":57
+  /* "teacoder/encodingpack/dna_seq.pyx":61
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, self.trie.root)] < a:             # <<<<<<<<<<<<<<
@@ -4885,179 +4885,179 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_2shrink_dna
  *         print("- dna length: ", new_dna_len)
  */
   while (1) {
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_dp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_dp); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_root); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_root); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_INCREF(__pyx_v_new_dna_len);
     __Pyx_GIVEREF(__pyx_v_new_dna_len);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_v_new_dna_len)) __PYX_ERR(0, 57, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_v_new_dna_len)) __PYX_ERR(0, 61, __pyx_L1_error);
     __Pyx_GIVEREF(__pyx_t_3);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_3)) __PYX_ERR(0, 57, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error);
     __pyx_t_3 = 0;
-    __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __pyx_t_2 = PyObject_RichCompare(__pyx_t_3, __pyx_v_a, Py_LT); __Pyx_XGOTREF(__pyx_t_2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_2 = PyObject_RichCompare(__pyx_t_3, __pyx_v_a, Py_LT); __Pyx_XGOTREF(__pyx_t_2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     if (!__pyx_t_4) break;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":58
+    /* "teacoder/encodingpack/dna_seq.pyx":62
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, self.trie.root)] < a:
  *             new_dna_len += 1             # <<<<<<<<<<<<<<
  *         print("- dna length: ", new_dna_len)
  *         self.dna_length = new_dna_len
  */
-    __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_v_new_dna_len, __pyx_int_1, 1, 1, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 58, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_v_new_dna_len, __pyx_int_1, 1, 1, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 62, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF_SET(__pyx_v_new_dna_len, __pyx_t_2);
     __pyx_t_2 = 0;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":59
+  /* "teacoder/encodingpack/dna_seq.pyx":63
  *         while self.trie.dp[(new_dna_len, self.trie.root)] < a:
  *             new_dna_len += 1
  *         print("- dna length: ", new_dna_len)             # <<<<<<<<<<<<<<
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1
  */
-  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 59, __pyx_L1_error)
+  __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 63, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(__pyx_kp_s_dna_length_2);
   __Pyx_GIVEREF(__pyx_kp_s_dna_length_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_kp_s_dna_length_2)) __PYX_ERR(0, 59, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_kp_s_dna_length_2)) __PYX_ERR(0, 63, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_new_dna_len);
   __Pyx_GIVEREF(__pyx_v_new_dna_len);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_v_new_dna_len)) __PYX_ERR(0, 59, __pyx_L1_error);
-  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_2, NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 59, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_v_new_dna_len)) __PYX_ERR(0, 63, __pyx_L1_error);
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_2, NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 63, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":60
+  /* "teacoder/encodingpack/dna_seq.pyx":64
  *             new_dna_len += 1
  *         print("- dna length: ", new_dna_len)
  *         self.dna_length = new_dna_len             # <<<<<<<<<<<<<<
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (
  */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_new_dna_len) < 0) __PYX_ERR(0, 60, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_new_dna_len) < 0) __PYX_ERR(0, 64, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":61
+  /* "teacoder/encodingpack/dna_seq.pyx":65
  *         print("- dna length: ", new_dna_len)
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1             # <<<<<<<<<<<<<<
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_2 = __Pyx_PyInt_SubtractObjC(__pyx_t_3, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_SubtractObjC(__pyx_t_3, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_1 = PyNumber_FloorDivide(__pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 61, __pyx_L1_error)
+  __pyx_t_1 = PyNumber_FloorDivide(__pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyInt_AddObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 61, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyInt_AddObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_tmp = __pyx_t_3;
   __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":63
+  /* "teacoder/encodingpack/dna_seq.pyx":67
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)             # <<<<<<<<<<<<<<
  *             * (self.ec.param.n - self.ec.param.k)
  *             + tmp
  */
-  __pyx_t_3 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = PyNumber_FloorDivide(__pyx_t_3, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_2 = PyNumber_FloorDivide(__pyx_t_3, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 67, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":64
+  /* "teacoder/encodingpack/dna_seq.pyx":68
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)             # <<<<<<<<<<<<<<
  *             + tmp
  *         )
  */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_param); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_param); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_k); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_k); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-  __pyx_t_5 = PyNumber_Subtract(__pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_5 = PyNumber_Subtract(__pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-  __pyx_t_3 = PyNumber_Multiply(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 64, __pyx_L1_error)
+  __pyx_t_3 = PyNumber_Multiply(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 68, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":65
+  /* "teacoder/encodingpack/dna_seq.pyx":69
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)
  *             + tmp             # <<<<<<<<<<<<<<
  *         )
  * 
  */
-  __pyx_t_5 = PyNumber_Add(__pyx_t_3, __pyx_v_tmp); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 65, __pyx_L1_error)
+  __pyx_t_5 = PyNumber_Add(__pyx_t_3, __pyx_v_tmp); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":62
+  /* "teacoder/encodingpack/dna_seq.pyx":66
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (             # <<<<<<<<<<<<<<
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)
  */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_strand_number, __pyx_t_5) < 0) __PYX_ERR(0, 62, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_strand_number, __pyx_t_5) < 0) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":52
+  /* "teacoder/encodingpack/dna_seq.pyx":56
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
@@ -5085,7 +5085,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_2shrink_dna
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":68
+/* "teacoder/encodingpack/dna_seq.pyx":72
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
@@ -5158,33 +5158,33 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 68, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 72, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_filename);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 68, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 72, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dnafilename);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 68, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 72, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_indent);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 68, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 72, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode_file") < 0)) __PYX_ERR(0, 68, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode_file") < 0)) __PYX_ERR(0, 72, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -5206,7 +5206,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("encode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 68, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("encode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 72, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5262,7 +5262,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("encode_file", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":73
+  /* "teacoder/encodingpack/dna_seq.pyx":77
  *                     indent=0):
  * 
  *         with Timer("Read Data"):             # <<<<<<<<<<<<<<
@@ -5270,7 +5270,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
  *             # with open(filename, "rb") as f:
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 73, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 77, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -5290,13 +5290,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Read_Data};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 73, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 73, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 77, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 73, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 77, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -5316,7 +5316,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 73, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 77, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -5332,32 +5332,32 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":74
+          /* "teacoder/encodingpack/dna_seq.pyx":78
  * 
  *         with Timer("Read Data"):
  *             data = Read01toBigNum(filename, blocksize=self.block_len).readAll()             # <<<<<<<<<<<<<<
  *             # with open(filename, "rb") as f:
  *             #     data = f.read()
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Read01toBigNum); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 74, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Read01toBigNum); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = PyTuple_New(1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 74, __pyx_L7_error)
+          __pyx_t_3 = PyTuple_New(1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_INCREF(__pyx_v_filename);
           __Pyx_GIVEREF(__pyx_v_filename);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_v_filename)) __PYX_ERR(0, 74, __pyx_L7_error);
-          __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 74, __pyx_L7_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_v_filename)) __PYX_ERR(0, 78, __pyx_L7_error);
+          __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 74, __pyx_L7_error)
+          __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_10);
-          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_blocksize, __pyx_t_10) < 0) __PYX_ERR(0, 74, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_blocksize, __pyx_t_10) < 0) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 74, __pyx_L7_error)
+          __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_readAll); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 74, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_readAll); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 78, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
           __pyx_t_10 = NULL;
@@ -5378,14 +5378,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
             PyObject *__pyx_callargs[2] = {__pyx_t_10, NULL};
             __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 74, __pyx_L7_error)
+            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 78, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __pyx_v_data = __pyx_t_1;
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":73
+          /* "teacoder/encodingpack/dna_seq.pyx":77
  *                     indent=0):
  * 
  *         with Timer("Read Data"):             # <<<<<<<<<<<<<<
@@ -5405,20 +5405,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_10) < 0) __PYX_ERR(0, 73, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_10) < 0) __PYX_ERR(0, 77, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_10);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_10); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 73, __pyx_L9_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_10); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 77, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_11 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 73, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 77, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_11);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_11);
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 73, __pyx_L9_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 77, __pyx_L9_except_error)
           __pyx_t_13 = (!__pyx_t_12);
           if (unlikely(__pyx_t_13)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -5426,7 +5426,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
             __Pyx_XGIVEREF(__pyx_t_10);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_6, __pyx_t_10);
             __pyx_t_1 = 0; __pyx_t_6 = 0; __pyx_t_10 = 0; 
-            __PYX_ERR(0, 73, __pyx_L9_except_error)
+            __PYX_ERR(0, 77, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -5452,7 +5452,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 73, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 77, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -5467,16 +5467,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
     __pyx_L16:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":84
+  /* "teacoder/encodingpack/dna_seq.pyx":88
  *             # print(data)
  * 
  *         list_file = self.encode(data)             # <<<<<<<<<<<<<<
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  */
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_encode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 84, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_encode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 88, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
-  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 84, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 88, __pyx_L1_error) }
   __pyx_t_1 = NULL;
   __pyx_t_4 = 0;
   #if CYTHON_UNPACK_METHODS
@@ -5495,51 +5495,51 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_data};
     __pyx_t_10 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 84, __pyx_L1_error)
+    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 88, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   }
   __pyx_v_list_file = __pyx_t_10;
   __pyx_t_10 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":85
+  /* "teacoder/encodingpack/dna_seq.pyx":89
  * 
  *         list_file = self.encode(data)
  *         print("# strands: ", len(list_file))             # <<<<<<<<<<<<<<
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  */
-  __pyx_t_14 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 85, __pyx_L1_error)
-  __pyx_t_10 = PyInt_FromSsize_t(__pyx_t_14); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 85, __pyx_L1_error)
+  __pyx_t_14 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 89, __pyx_L1_error)
+  __pyx_t_10 = PyInt_FromSsize_t(__pyx_t_14); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 89, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
-  __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 85, __pyx_L1_error)
+  __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 89, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_INCREF(__pyx_kp_s_strands);
   __Pyx_GIVEREF(__pyx_kp_s_strands);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_kp_s_strands)) __PYX_ERR(0, 85, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_kp_s_strands)) __PYX_ERR(0, 89, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_10);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_t_10)) __PYX_ERR(0, 85, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_t_10)) __PYX_ERR(0, 89, __pyx_L1_error);
   __pyx_t_10 = 0;
-  __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 85, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 89, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":86
+  /* "teacoder/encodingpack/dna_seq.pyx":90
  *         list_file = self.encode(data)
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)             # <<<<<<<<<<<<<<
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:
  */
-  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 86, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 90, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
-  __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_10); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 86, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_10); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 90, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":87
+  /* "teacoder/encodingpack/dna_seq.pyx":91
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  *         with Timer("Store DNA"):             # <<<<<<<<<<<<<<
@@ -5547,7 +5547,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
  *                 json.dump(list_file, f, indent=indent)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_Timer); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 87, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_Timer); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 91, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -5567,13 +5567,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_Store_DNA};
       __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_10, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 87, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 91, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 87, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 91, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 87, __pyx_L17_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 91, __pyx_L17_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -5593,7 +5593,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_10 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 87, __pyx_L17_error)
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 91, __pyx_L17_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -5609,7 +5609,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":88
+          /* "teacoder/encodingpack/dna_seq.pyx":92
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:             # <<<<<<<<<<<<<<
@@ -5617,20 +5617,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
  * 
  */
           /*with:*/ {
-            __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 88, __pyx_L21_error)
+            __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 92, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_INCREF(__pyx_v_dnafilename);
             __Pyx_GIVEREF(__pyx_v_dnafilename);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_v_dnafilename)) __PYX_ERR(0, 88, __pyx_L21_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_v_dnafilename)) __PYX_ERR(0, 92, __pyx_L21_error);
             __Pyx_INCREF(__pyx_n_s_w);
             __Pyx_GIVEREF(__pyx_n_s_w);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_n_s_w)) __PYX_ERR(0, 88, __pyx_L21_error);
-            __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_open, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 88, __pyx_L21_error)
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_n_s_w)) __PYX_ERR(0, 92, __pyx_L21_error);
+            __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_open, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 92, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_10);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __pyx_t_11 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 88, __pyx_L21_error)
+            __pyx_t_11 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 92, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_11);
-            __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 88, __pyx_L27_error)
+            __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 92, __pyx_L27_error)
             __Pyx_GOTREF(__pyx_t_1);
             __pyx_t_3 = NULL;
             __pyx_t_4 = 0;
@@ -5650,7 +5650,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
               PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 88, __pyx_L27_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 92, __pyx_L27_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             }
@@ -5669,37 +5669,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
                   __pyx_v_f = __pyx_t_1;
                   __pyx_t_1 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":89
+                  /* "teacoder/encodingpack/dna_seq.pyx":93
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:
  *                 json.dump(list_file, f, indent=indent)             # <<<<<<<<<<<<<<
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 89, __pyx_L31_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_dump); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 89, __pyx_L31_error)
+                  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_dump); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 93, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_10);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-                  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 89, __pyx_L31_error)
+                  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_1);
                   __Pyx_INCREF(__pyx_v_list_file);
                   __Pyx_GIVEREF(__pyx_v_list_file);
-                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_list_file)) __PYX_ERR(0, 89, __pyx_L31_error);
+                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_list_file)) __PYX_ERR(0, 93, __pyx_L31_error);
                   __Pyx_INCREF(__pyx_v_f);
                   __Pyx_GIVEREF(__pyx_v_f);
-                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_f)) __PYX_ERR(0, 89, __pyx_L31_error);
-                  __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 89, __pyx_L31_error)
+                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_f)) __PYX_ERR(0, 93, __pyx_L31_error);
+                  __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 93, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_6);
-                  if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_indent, __pyx_v_indent) < 0) __PYX_ERR(0, 89, __pyx_L31_error)
-                  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_1, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 89, __pyx_L31_error)
+                  if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_indent, __pyx_v_indent) < 0) __PYX_ERR(0, 93, __pyx_L31_error)
+                  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_1, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 93, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_3);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
                   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":88
+                  /* "teacoder/encodingpack/dna_seq.pyx":92
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:             # <<<<<<<<<<<<<<
@@ -5719,20 +5719,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 88, __pyx_L33_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 92, __pyx_L33_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_6);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_10 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 88, __pyx_L33_except_error)
+                  __pyx_t_10 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 92, __pyx_L33_except_error)
                   __Pyx_GOTREF(__pyx_t_10);
                   __pyx_t_18 = __Pyx_PyObject_Call(__pyx_t_11, __pyx_t_10, NULL);
                   __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 88, __pyx_L33_except_error)
+                  if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 92, __pyx_L33_except_error)
                   __Pyx_GOTREF(__pyx_t_18);
                   __pyx_t_13 = __Pyx_PyObject_IsTrue(__pyx_t_18);
                   __Pyx_DECREF(__pyx_t_18); __pyx_t_18 = 0;
-                  if (__pyx_t_13 < 0) __PYX_ERR(0, 88, __pyx_L33_except_error)
+                  if (__pyx_t_13 < 0) __PYX_ERR(0, 92, __pyx_L33_except_error)
                   __pyx_t_12 = (!__pyx_t_13);
                   if (unlikely(__pyx_t_12)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -5740,7 +5740,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_6, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_6 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 88, __pyx_L33_except_error)
+                    __PYX_ERR(0, 92, __pyx_L33_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -5766,7 +5766,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
                 if (__pyx_t_11) {
                   __pyx_t_17 = __Pyx_PyObject_Call(__pyx_t_11, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-                  if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 88, __pyx_L21_error)
+                  if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 92, __pyx_L21_error)
                   __Pyx_GOTREF(__pyx_t_17);
                   __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
                 }
@@ -5781,7 +5781,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
             __pyx_L40:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":87
+          /* "teacoder/encodingpack/dna_seq.pyx":91
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  *         with Timer("Store DNA"):             # <<<<<<<<<<<<<<
@@ -5801,20 +5801,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_3) < 0) __PYX_ERR(0, 87, __pyx_L23_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_3) < 0) __PYX_ERR(0, 91, __pyx_L23_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_3);
-          __pyx_t_10 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 87, __pyx_L23_except_error)
+          __pyx_t_10 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 91, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_11 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_10, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 87, __pyx_L23_except_error)
+          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 91, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_11);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_11);
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 87, __pyx_L23_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 91, __pyx_L23_except_error)
           __pyx_t_13 = (!__pyx_t_12);
           if (unlikely(__pyx_t_13)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -5822,7 +5822,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
             __Pyx_XGIVEREF(__pyx_t_3);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_6, __pyx_t_3);
             __pyx_t_1 = 0; __pyx_t_6 = 0; __pyx_t_3 = 0; 
-            __PYX_ERR(0, 87, __pyx_L23_except_error)
+            __PYX_ERR(0, 91, __pyx_L23_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -5848,7 +5848,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 87, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 91, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -5863,7 +5863,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
     __pyx_L44:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":68
+  /* "teacoder/encodingpack/dna_seq.pyx":72
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
@@ -5891,7 +5891,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_4encode_fil
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":91
+/* "teacoder/encodingpack/dna_seq.pyx":95
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):             # <<<<<<<<<<<<<<
@@ -5961,7 +5961,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 91, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 95, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -5969,9 +5969,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 91, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 95, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 1); __PYX_ERR(0, 91, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 1); __PYX_ERR(0, 95, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -5979,9 +5979,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 91, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 95, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 2); __PYX_ERR(0, 91, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 2); __PYX_ERR(0, 95, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
@@ -5989,14 +5989,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[3]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 91, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 95, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 3); __PYX_ERR(0, 91, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 3); __PYX_ERR(0, 95, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_encode") < 0)) __PYX_ERR(0, 91, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_encode") < 0)) __PYX_ERR(0, 95, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
@@ -6013,7 +6013,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 91, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 95, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6027,7 +6027,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_j), (&PyInt_Type), 0, "j", 1))) __PYX_ERR(0, 91, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_j), (&PyInt_Type), 0, "j", 1))) __PYX_ERR(0, 95, __pyx_L1_error)
   __pyx_r = __pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode(__pyx_self, __pyx_v_self, __pyx_v_dataEC, __pyx_v_return_list, __pyx_v_j);
 
   /* function exit code */
@@ -6071,31 +6071,31 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("sub_encode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":92
+  /* "teacoder/encodingpack/dna_seq.pyx":96
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):
  *         return_list2 = []             # <<<<<<<<<<<<<<
  *         for i in range(dataEC.shape[0]):
  *             # Read data
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 92, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 96, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_return_list2 = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":93
+  /* "teacoder/encodingpack/dna_seq.pyx":97
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):
  *         return_list2 = []
  *         for i in range(dataEC.shape[0]):             # <<<<<<<<<<<<<<
  *             # Read data
  *             Data = dataEC[i].tolist()
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_dataEC, __pyx_n_s_shape); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_dataEC, __pyx_n_s_shape); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 93, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
@@ -6103,9 +6103,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
     __pyx_t_3 = 0;
     __pyx_t_4 = NULL;
   } else {
-    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 93, __pyx_L1_error)
+    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 97, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 93, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 97, __pyx_L1_error)
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   for (;;) {
@@ -6114,28 +6114,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 93, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 93, __pyx_L1_error)
+        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       } else {
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 93, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 93, __pyx_L1_error)
+        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 97, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       }
@@ -6145,7 +6145,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
           if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-          else __PYX_ERR(0, 93, __pyx_L1_error)
+          else __PYX_ERR(0, 97, __pyx_L1_error)
         }
         break;
       }
@@ -6154,16 +6154,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
     __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":95
+    /* "teacoder/encodingpack/dna_seq.pyx":99
  *         for i in range(dataEC.shape[0]):
  *             # Read data
  *             Data = dataEC[i].tolist()             # <<<<<<<<<<<<<<
  * 
  *             # Add index
  */
-    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_v_i); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 95, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_v_i); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 99, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_tolist); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 95, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_tolist); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 99, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __pyx_t_5 = NULL;
@@ -6184,42 +6184,42 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
       PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 95, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 99, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_Data, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":98
+    /* "teacoder/encodingpack/dna_seq.pyx":102
  * 
  *             # Add index
  *             DataWithIndex = safe_hash_algo.indexPut(             # <<<<<<<<<<<<<<
  *                 Data, i*num_workers+j, self.index_length)
  * 
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 98, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 102, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_indexPut); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 98, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_indexPut); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 102, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":99
+    /* "teacoder/encodingpack/dna_seq.pyx":103
  *             # Add index
  *             DataWithIndex = safe_hash_algo.indexPut(
  *                 Data, i*num_workers+j, self.index_length)             # <<<<<<<<<<<<<<
  * 
  *             # Add signature
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 99, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 103, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_8 = PyNumber_Multiply(__pyx_v_i, __pyx_t_6); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 99, __pyx_L1_error)
+    __pyx_t_8 = PyNumber_Multiply(__pyx_v_i, __pyx_t_6); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 103, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = PyNumber_Add(__pyx_t_8, __pyx_v_j); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 99, __pyx_L1_error)
+    __pyx_t_6 = PyNumber_Add(__pyx_t_8, __pyx_v_j); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 103, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 99, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 103, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __pyx_t_9 = NULL;
     __pyx_t_7 = 0;
@@ -6241,34 +6241,34 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
       __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 98, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 102, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithIndex, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":102
+    /* "teacoder/encodingpack/dna_seq.pyx":106
  * 
  *             # Add signature
  *             DataWithSig = safe_hash_algo.hashPut(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, self.hash_length)
  *             # DataWithSig = DataWithIndex
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 102, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 106, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 102, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 106, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":103
+    /* "teacoder/encodingpack/dna_seq.pyx":107
  *             # Add signature
  *             DataWithSig = safe_hash_algo.hashPut(
  *                 DataWithIndex, self.hash_length)             # <<<<<<<<<<<<<<
  *             # DataWithSig = DataWithIndex
  * 
  */
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 103, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 107, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_6 = NULL;
     __pyx_t_7 = 0;
@@ -6289,23 +6289,23 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+1-__pyx_t_7, 2+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 102, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 106, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":106
+    /* "teacoder/encodingpack/dna_seq.pyx":110
  *             # DataWithSig = DataWithIndex
  * 
  *             NumWithSig = unit.list_to_int(DataWithSig)             # <<<<<<<<<<<<<<
  * 
  *             # To DNA
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_n_s_unit); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 106, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_n_s_unit); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 110, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_list_to_int); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 106, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_list_to_int); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 110, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     __pyx_t_8 = NULL;
@@ -6326,26 +6326,26 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
       PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_DataWithSig};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 1+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 106, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 110, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_NumWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":109
+    /* "teacoder/encodingpack/dna_seq.pyx":113
  * 
  *             # To DNA
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)             # <<<<<<<<<<<<<<
  * 
  *             if DNA is None:
  */
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 109, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 113, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_get_strand); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 109, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_get_strand); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 113, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_dna_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 109, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_dna_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 113, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_6 = NULL;
     __pyx_t_7 = 0;
@@ -6366,14 +6366,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+1-__pyx_t_7, 2+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 109, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 113, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DNA, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":111
+    /* "teacoder/encodingpack/dna_seq.pyx":115
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)
  * 
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -6383,18 +6383,18 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
     __pyx_t_10 = (__pyx_v_DNA == Py_None);
     if (__pyx_t_10) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":112
+      /* "teacoder/encodingpack/dna_seq.pyx":116
  * 
  *             if DNA is None:
  *                 exit()             # <<<<<<<<<<<<<<
  *             return_list2.append(DNA)
  *         return_list.put(return_list2)
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(__pyx_builtin_exit); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 112, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_CallNoArg(__pyx_builtin_exit); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 116, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":111
+      /* "teacoder/encodingpack/dna_seq.pyx":115
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)
  * 
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -6403,16 +6403,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":113
+    /* "teacoder/encodingpack/dna_seq.pyx":117
  *             if DNA is None:
  *                 exit()
  *             return_list2.append(DNA)             # <<<<<<<<<<<<<<
  *         return_list.put(return_list2)
  * 
  */
-    __pyx_t_11 = __Pyx_PyList_Append(__pyx_v_return_list2, __pyx_v_DNA); if (unlikely(__pyx_t_11 == ((int)-1))) __PYX_ERR(0, 113, __pyx_L1_error)
+    __pyx_t_11 = __Pyx_PyList_Append(__pyx_v_return_list2, __pyx_v_DNA); if (unlikely(__pyx_t_11 == ((int)-1))) __PYX_ERR(0, 117, __pyx_L1_error)
 
-    /* "teacoder/encodingpack/dna_seq.pyx":93
+    /* "teacoder/encodingpack/dna_seq.pyx":97
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):
  *         return_list2 = []
  *         for i in range(dataEC.shape[0]):             # <<<<<<<<<<<<<<
@@ -6422,14 +6422,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":114
+  /* "teacoder/encodingpack/dna_seq.pyx":118
  *                 exit()
  *             return_list2.append(DNA)
  *         return_list.put(return_list2)             # <<<<<<<<<<<<<<
  * 
  *     def encode(self, binaryData):
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_return_list, __pyx_n_s_put); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_return_list, __pyx_n_s_put); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 118, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_t_8 = NULL;
   __pyx_t_7 = 0;
@@ -6449,13 +6449,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
     PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_return_list2};
     __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_7, 1+__pyx_t_7);
     __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 114, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 118, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":91
+  /* "teacoder/encodingpack/dna_seq.pyx":95
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):             # <<<<<<<<<<<<<<
@@ -6488,7 +6488,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_6sub_encode
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":116
+/* "teacoder/encodingpack/dna_seq.pyx":120
  *         return_list.put(return_list2)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
@@ -6552,7 +6552,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 116, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 120, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -6560,14 +6560,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 116, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 120, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, 1); __PYX_ERR(0, 116, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, 1); __PYX_ERR(0, 120, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode") < 0)) __PYX_ERR(0, 116, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode") < 0)) __PYX_ERR(0, 120, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
@@ -6580,7 +6580,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 116, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 120, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6638,7 +6638,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("encode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":119
+  /* "teacoder/encodingpack/dna_seq.pyx":123
  * 
  *         # Erasure code
  *         with Timer("Erasure Coding"):             # <<<<<<<<<<<<<<
@@ -6646,7 +6646,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
  *             # dataEC = binaryData
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 123, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -6666,13 +6666,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Erasure_Coding};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 119, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 123, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 119, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 123, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 119, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 123, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -6692,7 +6692,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 123, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -6708,16 +6708,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":120
+          /* "teacoder/encodingpack/dna_seq.pyx":124
  *         # Erasure code
  *         with Timer("Erasure Coding"):
  *             dataEC = self.ec.encode(binaryData)             # <<<<<<<<<<<<<<
  *             # dataEC = binaryData
  * 
  */
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 120, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 124, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 120, __pyx_L7_error)
+          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 124, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __pyx_t_2 = NULL;
@@ -6738,14 +6738,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_binaryData};
             __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 120, __pyx_L7_error)
+            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 124, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           }
           __pyx_v_dataEC = __pyx_t_1;
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":119
+          /* "teacoder/encodingpack/dna_seq.pyx":123
  * 
  *         # Erasure code
  *         with Timer("Erasure Coding"):             # <<<<<<<<<<<<<<
@@ -6764,20 +6764,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.encode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 119, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 123, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_2);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 119, __pyx_L9_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 123, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 119, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 123, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_11 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_11 < 0) __PYX_ERR(0, 119, __pyx_L9_except_error)
+          if (__pyx_t_11 < 0) __PYX_ERR(0, 123, __pyx_L9_except_error)
           __pyx_t_12 = (!__pyx_t_11);
           if (unlikely(__pyx_t_12)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -6785,7 +6785,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __Pyx_XGIVEREF(__pyx_t_2);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_3, __pyx_t_2);
             __pyx_t_1 = 0; __pyx_t_3 = 0; __pyx_t_2 = 0; 
-            __PYX_ERR(0, 119, __pyx_L9_except_error)
+            __PYX_ERR(0, 123, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -6811,7 +6811,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 119, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 123, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -6826,19 +6826,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
     __pyx_L16:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":123
+  /* "teacoder/encodingpack/dna_seq.pyx":127
  *             # dataEC = binaryData
  * 
  *         list_file = []             # <<<<<<<<<<<<<<
  * 
  *         with Timer("DNA Generation"):
  */
-  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 123, __pyx_L1_error)
+  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 127, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_list_file = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":125
+  /* "teacoder/encodingpack/dna_seq.pyx":129
  *         list_file = []
  * 
  *         with Timer("DNA Generation"):             # <<<<<<<<<<<<<<
@@ -6846,7 +6846,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
  *             my_process = []
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_Timer); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 125, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_Timer); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 129, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -6866,13 +6866,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_DNA_Generation};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 125, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 129, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 125, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 129, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 125, __pyx_L17_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L17_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -6892,7 +6892,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 125, __pyx_L17_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 129, __pyx_L17_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -6908,40 +6908,40 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":126
+          /* "teacoder/encodingpack/dna_seq.pyx":130
  * 
  *         with Timer("DNA Generation"):
  *             my_argv = []             # <<<<<<<<<<<<<<
  *             my_process = []
  *             for i in range(num_workers):
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 126, __pyx_L21_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 130, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_argv = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":127
+          /* "teacoder/encodingpack/dna_seq.pyx":131
  *         with Timer("DNA Generation"):
  *             my_argv = []
  *             my_process = []             # <<<<<<<<<<<<<<
  *             for i in range(num_workers):
  *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 127, __pyx_L21_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 131, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_process = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":128
+          /* "teacoder/encodingpack/dna_seq.pyx":132
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
  *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 128, __pyx_L21_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 132, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 128, __pyx_L21_error)
+          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
@@ -6949,9 +6949,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __pyx_t_13 = 0;
             __pyx_t_14 = NULL;
           } else {
-            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 128, __pyx_L21_error)
+            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 132, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 128, __pyx_L21_error)
+            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 132, __pyx_L21_error)
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           for (;;) {
@@ -6960,28 +6960,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 128, __pyx_L21_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 132, __pyx_L21_error)
                   #endif
                   if (__pyx_t_13 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 128, __pyx_L21_error)
+                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 132, __pyx_L21_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 128, __pyx_L21_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L21_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 128, __pyx_L21_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 132, __pyx_L21_error)
                   #endif
                   if (__pyx_t_13 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 128, __pyx_L21_error)
+                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 132, __pyx_L21_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 128, __pyx_L21_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L21_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               }
@@ -6991,7 +6991,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 128, __pyx_L21_error)
+                  else __PYX_ERR(0, 132, __pyx_L21_error)
                 }
                 break;
               }
@@ -7000,25 +7000,25 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_3);
             __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":129
+            /* "teacoder/encodingpack/dna_seq.pyx":133
  *             my_process = []
  *             for i in range(num_workers):
  *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])             # <<<<<<<<<<<<<<
  *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
  *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_v_dataEC)) { __Pyx_RaiseUnboundLocalError("dataEC"); __PYX_ERR(0, 129, __pyx_L21_error) }
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L21_error)
+            if (unlikely(!__pyx_v_dataEC)) { __Pyx_RaiseUnboundLocalError("dataEC"); __PYX_ERR(0, 133, __pyx_L21_error) }
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_15 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_15 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_t_15); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_t_15); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             __pyx_t_15 = NULL;
@@ -7040,13 +7040,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 129, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 133, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             }
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Queue); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Queue); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             __pyx_t_1 = NULL;
@@ -7067,87 +7067,87 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_15, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 129, __pyx_L21_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 133, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             }
-            __pyx_t_15 = PyList_New(3); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_15 = PyList_New(3); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_GIVEREF(__pyx_t_3);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 0, __pyx_t_3)) __PYX_ERR(0, 129, __pyx_L21_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 0, __pyx_t_3)) __PYX_ERR(0, 133, __pyx_L21_error);
             __Pyx_GIVEREF(__pyx_t_6);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 1, __pyx_t_6)) __PYX_ERR(0, 129, __pyx_L21_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 1, __pyx_t_6)) __PYX_ERR(0, 133, __pyx_L21_error);
             __Pyx_INCREF(__pyx_v_i);
             __Pyx_GIVEREF(__pyx_v_i);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 2, __pyx_v_i)) __PYX_ERR(0, 129, __pyx_L21_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 2, __pyx_v_i)) __PYX_ERR(0, 133, __pyx_L21_error);
             __pyx_t_3 = 0;
             __pyx_t_6 = 0;
-            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_15); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 129, __pyx_L21_error)
+            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_15); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 133, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":131
+            /* "teacoder/encodingpack/dna_seq.pyx":135
  *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
  *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
  *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )             # <<<<<<<<<<<<<<
  *                 my_process[i].start()
  * 
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_Process); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_Process); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_15 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
-            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_target, __pyx_t_3) < 0) __PYX_ERR(0, 131, __pyx_L21_error)
+            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_target, __pyx_t_3) < 0) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_17 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_17 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_17);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_18 = __Pyx_GetItemInt(__pyx_t_3, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_18 = __Pyx_GetItemInt(__pyx_t_3, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_18);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = PyTuple_New(3); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = PyTuple_New(3); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_GIVEREF(__pyx_t_1);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(0, 131, __pyx_L21_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(0, 135, __pyx_L21_error);
             __Pyx_GIVEREF(__pyx_t_17);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_17)) __PYX_ERR(0, 131, __pyx_L21_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_17)) __PYX_ERR(0, 135, __pyx_L21_error);
             __Pyx_GIVEREF(__pyx_t_18);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 2, __pyx_t_18)) __PYX_ERR(0, 131, __pyx_L21_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 2, __pyx_t_18)) __PYX_ERR(0, 135, __pyx_L21_error);
             __pyx_t_1 = 0;
             __pyx_t_17 = 0;
             __pyx_t_18 = 0;
-            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_args, __pyx_t_3) < 0) __PYX_ERR(0, 131, __pyx_L21_error)
+            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_args, __pyx_t_3) < 0) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_empty_tuple, __pyx_t_15); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_empty_tuple, __pyx_t_15); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 131, __pyx_L21_error)
+            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 135, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":132
+            /* "teacoder/encodingpack/dna_seq.pyx":136
  *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
  *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
  *                 my_process[i].start()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(num_workers):
  */
-            __pyx_t_15 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 132, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 136, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 132, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 136, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             __pyx_t_15 = NULL;
@@ -7168,13 +7168,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 136, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             }
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":128
+            /* "teacoder/encodingpack/dna_seq.pyx":132
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -7184,16 +7184,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":134
+          /* "teacoder/encodingpack/dna_seq.pyx":138
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 list_file.extend(my_argv[i][1].get())
  *                 # print("getok")
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 134, __pyx_L21_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 138, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 134, __pyx_L21_error)
+          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 138, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
@@ -7201,9 +7201,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __pyx_t_13 = 0;
             __pyx_t_14 = NULL;
           } else {
-            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 134, __pyx_L21_error)
+            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 138, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 134, __pyx_L21_error)
+            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 138, __pyx_L21_error)
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           for (;;) {
@@ -7212,28 +7212,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 134, __pyx_L21_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 138, __pyx_L21_error)
                   #endif
                   if (__pyx_t_13 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 134, __pyx_L21_error)
+                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 138, __pyx_L21_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 134, __pyx_L21_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 138, __pyx_L21_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 134, __pyx_L21_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 138, __pyx_L21_error)
                   #endif
                   if (__pyx_t_13 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 134, __pyx_L21_error)
+                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 138, __pyx_L21_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 134, __pyx_L21_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 138, __pyx_L21_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               }
@@ -7243,7 +7243,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 134, __pyx_L21_error)
+                  else __PYX_ERR(0, 138, __pyx_L21_error)
                 }
                 break;
               }
@@ -7252,19 +7252,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_3);
             __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":135
+            /* "teacoder/encodingpack/dna_seq.pyx":139
  * 
  *             for i in range(num_workers):
  *                 list_file.extend(my_argv[i][1].get())             # <<<<<<<<<<<<<<
  *                 # print("getok")
  *                 my_process[i].join()
  */
-            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 135, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 139, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_15 = __Pyx_GetItemInt(__pyx_t_6, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 135, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_GetItemInt(__pyx_t_6, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 139, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 135, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 139, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             __pyx_t_15 = NULL;
@@ -7285,23 +7285,23 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 135, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 139, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             }
-            __pyx_t_16 = __Pyx_PyList_Extend(__pyx_v_list_file, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 135, __pyx_L21_error)
+            __pyx_t_16 = __Pyx_PyList_Extend(__pyx_v_list_file, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 139, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":137
+            /* "teacoder/encodingpack/dna_seq.pyx":141
  *                 list_file.extend(my_argv[i][1].get())
  *                 # print("getok")
  *                 my_process[i].join()             # <<<<<<<<<<<<<<
  * 
  *         return list_file
  */
-            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 137, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 141, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_join); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 137, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_join); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 141, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __pyx_t_6 = NULL;
@@ -7322,13 +7322,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_15, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 137, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 141, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             }
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":134
+            /* "teacoder/encodingpack/dna_seq.pyx":138
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -7338,7 +7338,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":125
+          /* "teacoder/encodingpack/dna_seq.pyx":129
  *         list_file = []
  * 
  *         with Timer("DNA Generation"):             # <<<<<<<<<<<<<<
@@ -7360,20 +7360,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.encode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_3, &__pyx_t_15) < 0) __PYX_ERR(0, 125, __pyx_L23_except_error)
+          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_3, &__pyx_t_15) < 0) __PYX_ERR(0, 129, __pyx_L23_except_error)
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_15);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_3, __pyx_t_15); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 125, __pyx_L23_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_3, __pyx_t_15); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 129, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 125, __pyx_L23_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 129, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 125, __pyx_L23_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 129, __pyx_L23_except_error)
           __pyx_t_11 = (!__pyx_t_12);
           if (unlikely(__pyx_t_11)) {
             __Pyx_GIVEREF(__pyx_t_2);
@@ -7381,7 +7381,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
             __Pyx_XGIVEREF(__pyx_t_15);
             __Pyx_ErrRestoreWithState(__pyx_t_2, __pyx_t_3, __pyx_t_15);
             __pyx_t_2 = 0; __pyx_t_3 = 0; __pyx_t_15 = 0; 
-            __PYX_ERR(0, 125, __pyx_L23_except_error)
+            __PYX_ERR(0, 129, __pyx_L23_except_error)
           }
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -7407,7 +7407,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 125, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 129, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -7422,7 +7422,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
     __pyx_L36:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":139
+  /* "teacoder/encodingpack/dna_seq.pyx":143
  *                 my_process[i].join()
  * 
  *         return list_file             # <<<<<<<<<<<<<<
@@ -7434,7 +7434,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
   __pyx_r = __pyx_v_list_file;
   goto __pyx_L0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":116
+  /* "teacoder/encodingpack/dna_seq.pyx":120
  *         return_list.put(return_list2)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
@@ -7464,7 +7464,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_8encode(CYT
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":141
+/* "teacoder/encodingpack/dna_seq.pyx":145
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
@@ -7533,26 +7533,26 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 141, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 145, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_filename);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 141, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 145, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dnafilename);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 141, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 145, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode_file") < 0)) __PYX_ERR(0, 141, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode_file") < 0)) __PYX_ERR(0, 145, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -7571,7 +7571,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("decode_file", 0, 1, 3, __pyx_nargs); __PYX_ERR(0, 141, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("decode_file", 0, 1, 3, __pyx_nargs); __PYX_ERR(0, 145, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7631,7 +7631,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("decode_file", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":143
+  /* "teacoder/encodingpack/dna_seq.pyx":147
  *     def decode_file(self, filename="data/hamlet2.txt",
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):             # <<<<<<<<<<<<<<
@@ -7639,7 +7639,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
  *                 list_file = json.load(f)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 143, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 147, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -7659,13 +7659,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Read_DNA};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 143, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 147, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 143, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 147, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 143, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 147, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -7685,7 +7685,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 143, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 147, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -7701,7 +7701,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":144
+          /* "teacoder/encodingpack/dna_seq.pyx":148
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:             # <<<<<<<<<<<<<<
@@ -7709,11 +7709,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
  *         data = self.decode(list_file)
  */
           /*with:*/ {
-            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_dnafilename); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 144, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_dnafilename); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 148, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 144, __pyx_L7_error)
+            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 148, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_10);
-            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 144, __pyx_L13_error)
+            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 148, __pyx_L13_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_6 = NULL;
             __pyx_t_4 = 0;
@@ -7733,7 +7733,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 144, __pyx_L13_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 148, __pyx_L13_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
@@ -7752,16 +7752,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                   __pyx_v_f = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":145
+                  /* "teacoder/encodingpack/dna_seq.pyx":149
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:
  *                 list_file = json.load(f)             # <<<<<<<<<<<<<<
  *         data = self.decode(list_file)
  * 
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 145, __pyx_L17_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 149, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 145, __pyx_L17_error)
+                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 149, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_2);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __pyx_t_1 = NULL;
@@ -7782,14 +7782,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_f};
                     __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
                     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 145, __pyx_L17_error)
+                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 149, __pyx_L17_error)
                     __Pyx_GOTREF(__pyx_t_3);
                     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
                   }
                   __pyx_v_list_file = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":144
+                  /* "teacoder/encodingpack/dna_seq.pyx":148
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:             # <<<<<<<<<<<<<<
@@ -7808,20 +7808,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 144, __pyx_L19_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 148, __pyx_L19_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_2);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 144, __pyx_L19_except_error)
+                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 148, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_6);
                   __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_6, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 144, __pyx_L19_except_error)
+                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 148, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_14);
                   __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_14);
                   __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-                  if (__pyx_t_15 < 0) __PYX_ERR(0, 144, __pyx_L19_except_error)
+                  if (__pyx_t_15 < 0) __PYX_ERR(0, 148, __pyx_L19_except_error)
                   __pyx_t_16 = (!__pyx_t_15);
                   if (unlikely(__pyx_t_16)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -7829,7 +7829,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_2, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_2 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 144, __pyx_L19_except_error)
+                    __PYX_ERR(0, 148, __pyx_L19_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -7855,7 +7855,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                 if (__pyx_t_10) {
                   __pyx_t_13 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 144, __pyx_L7_error)
+                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 148, __pyx_L7_error)
                   __Pyx_GOTREF(__pyx_t_13);
                   __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
                 }
@@ -7870,7 +7870,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __pyx_L26:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":143
+          /* "teacoder/encodingpack/dna_seq.pyx":147
  *     def decode_file(self, filename="data/hamlet2.txt",
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):             # <<<<<<<<<<<<<<
@@ -7889,20 +7889,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_3) < 0) __PYX_ERR(0, 143, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_3) < 0) __PYX_ERR(0, 147, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_3);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 143, __pyx_L9_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 147, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 143, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 147, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_16 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_16 < 0) __PYX_ERR(0, 143, __pyx_L9_except_error)
+          if (__pyx_t_16 < 0) __PYX_ERR(0, 147, __pyx_L9_except_error)
           __pyx_t_15 = (!__pyx_t_16);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -7910,7 +7910,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __Pyx_XGIVEREF(__pyx_t_3);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_2, __pyx_t_3);
             __pyx_t_1 = 0; __pyx_t_2 = 0; __pyx_t_3 = 0; 
-            __PYX_ERR(0, 143, __pyx_L9_except_error)
+            __PYX_ERR(0, 147, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -7936,7 +7936,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 143, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 147, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -7951,16 +7951,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
     __pyx_L30:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":146
+  /* "teacoder/encodingpack/dna_seq.pyx":150
  *             with open(dnafilename) as f:
  *                 list_file = json.load(f)
  *         data = self.decode(list_file)             # <<<<<<<<<<<<<<
  * 
  *         with Timer("Output File"):
  */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 146, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 150, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (unlikely(!__pyx_v_list_file)) { __Pyx_RaiseUnboundLocalError("list_file"); __PYX_ERR(0, 146, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_list_file)) { __Pyx_RaiseUnboundLocalError("list_file"); __PYX_ERR(0, 150, __pyx_L1_error) }
   __pyx_t_1 = NULL;
   __pyx_t_4 = 0;
   #if CYTHON_UNPACK_METHODS
@@ -7979,14 +7979,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_list_file};
     __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 146, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 150, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   }
   __pyx_v_data = __pyx_t_3;
   __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":148
+  /* "teacoder/encodingpack/dna_seq.pyx":152
  *         data = self.decode(list_file)
  * 
  *         with Timer("Output File"):             # <<<<<<<<<<<<<<
@@ -7994,7 +7994,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
  *             for i in range(data.shape[0]):
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 148, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 152, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -8014,13 +8014,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_Output_File};
       __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 148, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 152, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_3, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 148, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_3, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 152, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_3, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 148, __pyx_L31_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_3, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 152, __pyx_L31_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -8040,7 +8040,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 148, __pyx_L31_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 152, __pyx_L31_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -8056,16 +8056,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":149
+          /* "teacoder/encodingpack/dna_seq.pyx":153
  * 
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)             # <<<<<<<<<<<<<<
  *             for i in range(data.shape[0]):
  *                 # print(bytes(map_file[i]).decode(),end="")
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Write01fromBytes); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 149, __pyx_L35_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Write01fromBytes); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 153, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 149, __pyx_L35_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 153, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_t_6 = NULL;
           __pyx_t_4 = 0;
@@ -8086,26 +8086,26 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 2+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 149, __pyx_L35_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 153, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           }
           __pyx_v_writer = __pyx_t_3;
           __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":150
+          /* "teacoder/encodingpack/dna_seq.pyx":154
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)
  *             for i in range(data.shape[0]):             # <<<<<<<<<<<<<<
  *                 # print(bytes(map_file[i]).decode(),end="")
  *                 # print(data[i])
  */
-          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_data, __pyx_n_s_shape); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 150, __pyx_L35_error)
+          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_data, __pyx_n_s_shape); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 154, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_3);
-          __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 150, __pyx_L35_error)
+          __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 154, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 150, __pyx_L35_error)
+          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 154, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
@@ -8113,9 +8113,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __pyx_t_17 = 0;
             __pyx_t_18 = NULL;
           } else {
-            __pyx_t_17 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 150, __pyx_L35_error)
+            __pyx_t_17 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 154, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 150, __pyx_L35_error)
+            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 154, __pyx_L35_error)
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           for (;;) {
@@ -8124,28 +8124,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 150, __pyx_L35_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 154, __pyx_L35_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_17); __Pyx_INCREF(__pyx_t_3); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 150, __pyx_L35_error)
+                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_17); __Pyx_INCREF(__pyx_t_3); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 154, __pyx_L35_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 150, __pyx_L35_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 154, __pyx_L35_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 150, __pyx_L35_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 154, __pyx_L35_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_17); __Pyx_INCREF(__pyx_t_3); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 150, __pyx_L35_error)
+                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_17); __Pyx_INCREF(__pyx_t_3); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 154, __pyx_L35_error)
                 #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 150, __pyx_L35_error)
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 154, __pyx_L35_error)
                 __Pyx_GOTREF(__pyx_t_3);
                 #endif
               }
@@ -8155,7 +8155,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 150, __pyx_L35_error)
+                  else __PYX_ERR(0, 154, __pyx_L35_error)
                 }
                 break;
               }
@@ -8164,52 +8164,52 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_3);
             __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":153
+            /* "teacoder/encodingpack/dna_seq.pyx":157
  *                 # print(bytes(map_file[i]).decode(),end="")
  *                 # print(data[i])
  *                 datai = data[i]             # <<<<<<<<<<<<<<
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]
  */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 153, __pyx_L35_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 157, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_XDECREF_SET(__pyx_v_datai, __pyx_t_3);
             __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":155
+            /* "teacoder/encodingpack/dna_seq.pyx":159
  *                 datai = data[i]
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]             # <<<<<<<<<<<<<<
  *                 writer.writeBytes(bytes(datai))
  * 
  */
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 155, __pyx_L35_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 159, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 155, __pyx_L35_error)
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 159, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_6 = PyNumber_Multiply(__pyx_v_i, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 155, __pyx_L35_error)
+            __pyx_t_6 = PyNumber_Multiply(__pyx_v_i, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 159, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = PyNumber_Subtract(__pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 155, __pyx_L35_error)
+            __pyx_t_1 = PyNumber_Subtract(__pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 159, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __pyx_t_6 = __Pyx_PyObject_GetSlice(__pyx_v_datai, 0, 0, NULL, &__pyx_t_1, NULL, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 155, __pyx_L35_error)
+            __pyx_t_6 = __Pyx_PyObject_GetSlice(__pyx_v_datai, 0, 0, NULL, &__pyx_t_1, NULL, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 159, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             __Pyx_DECREF_SET(__pyx_v_datai, __pyx_t_6);
             __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":156
+            /* "teacoder/encodingpack/dna_seq.pyx":160
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]
  *                 writer.writeBytes(bytes(datai))             # <<<<<<<<<<<<<<
  * 
  *     def sub_decode(self, list_file, returnQueue):
  */
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_writer, __pyx_n_s_writeBytes); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 156, __pyx_L35_error)
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_writer, __pyx_n_s_writeBytes); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 160, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_3 = __Pyx_PyObject_CallOneArg(((PyObject *)(&PyBytes_Type)), __pyx_v_datai); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 156, __pyx_L35_error)
+            __pyx_t_3 = __Pyx_PyObject_CallOneArg(((PyObject *)(&PyBytes_Type)), __pyx_v_datai); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 160, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_19 = NULL;
             __pyx_t_4 = 0;
@@ -8230,13 +8230,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_19); __pyx_t_19 = 0;
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 156, __pyx_L35_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 160, __pyx_L35_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             }
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":150
+            /* "teacoder/encodingpack/dna_seq.pyx":154
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)
  *             for i in range(data.shape[0]):             # <<<<<<<<<<<<<<
@@ -8246,7 +8246,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":148
+          /* "teacoder/encodingpack/dna_seq.pyx":152
  *         data = self.decode(list_file)
  * 
  *         with Timer("Output File"):             # <<<<<<<<<<<<<<
@@ -8266,20 +8266,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 148, __pyx_L37_except_error)
+          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 152, __pyx_L37_except_error)
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_1);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 148, __pyx_L37_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 152, __pyx_L37_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 148, __pyx_L37_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 152, __pyx_L37_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_15 < 0) __PYX_ERR(0, 148, __pyx_L37_except_error)
+          if (__pyx_t_15 < 0) __PYX_ERR(0, 152, __pyx_L37_except_error)
           __pyx_t_16 = (!__pyx_t_15);
           if (unlikely(__pyx_t_16)) {
             __Pyx_GIVEREF(__pyx_t_2);
@@ -8287,7 +8287,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
             __Pyx_XGIVEREF(__pyx_t_1);
             __Pyx_ErrRestoreWithState(__pyx_t_2, __pyx_t_6, __pyx_t_1);
             __pyx_t_2 = 0; __pyx_t_6 = 0; __pyx_t_1 = 0; 
-            __PYX_ERR(0, 148, __pyx_L37_except_error)
+            __PYX_ERR(0, 152, __pyx_L37_except_error)
           }
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -8313,7 +8313,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 148, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 152, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -8328,7 +8328,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
     __pyx_L47:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":141
+  /* "teacoder/encodingpack/dna_seq.pyx":145
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
@@ -8359,7 +8359,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_10decode_fi
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":158
+/* "teacoder/encodingpack/dna_seq.pyx":162
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -8426,7 +8426,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 158, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 162, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -8434,9 +8434,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 158, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 162, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 1); __PYX_ERR(0, 158, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 1); __PYX_ERR(0, 162, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -8444,14 +8444,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 158, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 162, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 2); __PYX_ERR(0, 158, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 2); __PYX_ERR(0, 162, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_decode") < 0)) __PYX_ERR(0, 158, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_decode") < 0)) __PYX_ERR(0, 162, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -8466,7 +8466,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 158, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 162, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8527,91 +8527,91 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("sub_decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":159
+  /* "teacoder/encodingpack/dna_seq.pyx":163
  * 
  *     def sub_decode(self, list_file, returnQueue):
  *         map_file = {}             # <<<<<<<<<<<<<<
  * 
  *         block_len = self.block_len
  */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 159, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 163, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_map_file = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":161
+  /* "teacoder/encodingpack/dna_seq.pyx":165
  *         map_file = {}
  * 
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 161, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 165, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":162
+  /* "teacoder/encodingpack/dna_seq.pyx":166
  * 
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  *         t = self.trie
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 162, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 166, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":163
+  /* "teacoder/encodingpack/dna_seq.pyx":167
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  *         t = self.trie
  *         for i in range(len(list_file)):
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 163, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":164
+  /* "teacoder/encodingpack/dna_seq.pyx":168
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  *         t = self.trie             # <<<<<<<<<<<<<<
  *         for i in range(len(list_file)):
  *             # Reproduce data
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 164, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 168, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":165
+  /* "teacoder/encodingpack/dna_seq.pyx":169
  *         Index_length = self.index_length
  *         t = self.trie
  *         for i in range(len(list_file)):             # <<<<<<<<<<<<<<
  *             # Reproduce data
  *             DNA = list_file[i]
  */
-  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 165, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 169, __pyx_L1_error)
   __pyx_t_3 = __pyx_t_2;
   for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
     __pyx_v_i = __pyx_t_4;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":167
+    /* "teacoder/encodingpack/dna_seq.pyx":171
  *         for i in range(len(list_file)):
  *             # Reproduce data
  *             DNA = list_file[i]             # <<<<<<<<<<<<<<
  *             if DNA is None:
  *                 continue
  */
-    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 167, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 171, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_DNA, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":168
+    /* "teacoder/encodingpack/dna_seq.pyx":172
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -8621,7 +8621,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
     __pyx_t_5 = (__pyx_v_DNA == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":169
+      /* "teacoder/encodingpack/dna_seq.pyx":173
  *             DNA = list_file[i]
  *             if DNA is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -8630,7 +8630,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":168
+      /* "teacoder/encodingpack/dna_seq.pyx":172
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -8639,14 +8639,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":172
+    /* "teacoder/encodingpack/dna_seq.pyx":176
  * 
  *             # To binary from DNA
  *             NumWithSig = t.get_index(DNA)             # <<<<<<<<<<<<<<
  *             if NumWithSig is None:
  *                 continue
  */
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 172, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 176, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __pyx_t_7 = NULL;
     __pyx_t_8 = 0;
@@ -8666,14 +8666,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       PyObject *__pyx_callargs[2] = {__pyx_t_7, __pyx_v_DNA};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_8, 1+__pyx_t_8);
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 172, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 176, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_NumWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":173
+    /* "teacoder/encodingpack/dna_seq.pyx":177
  *             # To binary from DNA
  *             NumWithSig = t.get_index(DNA)
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -8683,7 +8683,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
     __pyx_t_5 = (__pyx_v_NumWithSig == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":174
+      /* "teacoder/encodingpack/dna_seq.pyx":178
  *             NumWithSig = t.get_index(DNA)
  *             if NumWithSig is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -8692,7 +8692,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":173
+      /* "teacoder/encodingpack/dna_seq.pyx":177
  *             # To binary from DNA
  *             NumWithSig = t.get_index(DNA)
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -8701,7 +8701,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":175
+    /* "teacoder/encodingpack/dna_seq.pyx":179
  *             if NumWithSig is None:
  *                 continue
  *             NumWithSig = NumWithSig             # <<<<<<<<<<<<<<
@@ -8711,7 +8711,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
     __Pyx_INCREF(__pyx_v_NumWithSig);
     __Pyx_DECREF_SET(__pyx_v_NumWithSig, __pyx_v_NumWithSig);
 
-    /* "teacoder/encodingpack/dna_seq.pyx":176
+    /* "teacoder/encodingpack/dna_seq.pyx":180
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -8727,29 +8727,29 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __Pyx_XGOTREF(__pyx_t_11);
       /*try:*/ {
 
-        /* "teacoder/encodingpack/dna_seq.pyx":177
+        /* "teacoder/encodingpack/dna_seq.pyx":181
  *             NumWithSig = NumWithSig
  *             try:
  *                 DataWithSig = unit.int_to_list(             # <<<<<<<<<<<<<<
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  */
-        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_unit); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 177, __pyx_L7_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_unit); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 181, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_6);
-        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 177, __pyx_L7_error)
+        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 181, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_7);
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":178
+        /* "teacoder/encodingpack/dna_seq.pyx":182
  *             try:
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)             # <<<<<<<<<<<<<<
  *             except OverflowError:
  *                 continue
  */
-        __pyx_t_6 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 178, __pyx_L7_error)
+        __pyx_t_6 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 182, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_6);
-        __pyx_t_12 = PyNumber_Add(__pyx_t_6, __pyx_v_Index_length); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 178, __pyx_L7_error)
+        __pyx_t_12 = PyNumber_Add(__pyx_t_6, __pyx_v_Index_length); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 182, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_12);
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __pyx_t_6 = NULL;
@@ -8771,14 +8771,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
           __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_8, 2+__pyx_t_8);
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 177, __pyx_L7_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 181, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
         __Pyx_XDECREF_SET(__pyx_v_DataWithSig, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":176
+        /* "teacoder/encodingpack/dna_seq.pyx":180
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -8796,7 +8796,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":179
+      /* "teacoder/encodingpack/dna_seq.pyx":183
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:             # <<<<<<<<<<<<<<
@@ -8806,12 +8806,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __pyx_t_8 = __Pyx_PyErr_ExceptionMatches(__pyx_builtin_OverflowError);
       if (__pyx_t_8) {
         __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.sub_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_7, &__pyx_t_12) < 0) __PYX_ERR(0, 179, __pyx_L9_except_error)
+        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_7, &__pyx_t_12) < 0) __PYX_ERR(0, 183, __pyx_L9_except_error)
         __Pyx_XGOTREF(__pyx_t_1);
         __Pyx_XGOTREF(__pyx_t_7);
         __Pyx_XGOTREF(__pyx_t_12);
 
-        /* "teacoder/encodingpack/dna_seq.pyx":180
+        /* "teacoder/encodingpack/dna_seq.pyx":184
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  *                 continue             # <<<<<<<<<<<<<<
@@ -8827,7 +8827,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       }
       goto __pyx_L9_except_error;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":176
+      /* "teacoder/encodingpack/dna_seq.pyx":180
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -8849,20 +8849,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __pyx_L14_try_end:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":182
+    /* "teacoder/encodingpack/dna_seq.pyx":186
  *                 continue
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(             # <<<<<<<<<<<<<<
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 182, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 186, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 182, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 186, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":183
+    /* "teacoder/encodingpack/dna_seq.pyx":187
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)             # <<<<<<<<<<<<<<
@@ -8887,27 +8887,27 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_7, __pyx_v_DataWithSig, __pyx_v_HashLength};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 2+__pyx_t_8);
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 182, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 186, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithIndex, __pyx_t_12);
     __pyx_t_12 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":184
+    /* "teacoder/encodingpack/dna_seq.pyx":188
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 184, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 188, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 184, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 188, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":185
+    /* "teacoder/encodingpack/dna_seq.pyx":189
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)             # <<<<<<<<<<<<<<
@@ -8932,35 +8932,35 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_1, __pyx_v_DataWithIndex, __pyx_v_HashLength};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_8, 2+__pyx_t_8);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 184, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 188, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithSig2, __pyx_t_12);
     __pyx_t_12 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":186
+    /* "teacoder/encodingpack/dna_seq.pyx":190
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
  *                 list_file[i] = None
  *                 continue
  */
-    __pyx_t_12 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_12); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 186, __pyx_L1_error)
-    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_12); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 186, __pyx_L1_error)
+    __pyx_t_12 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_12); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 190, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_12); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 190, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":187
+      /* "teacoder/encodingpack/dna_seq.pyx":191
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None             # <<<<<<<<<<<<<<
  *                 continue
  * 
  */
-      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 187, __pyx_L1_error)
+      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 191, __pyx_L1_error)
 
-      /* "teacoder/encodingpack/dna_seq.pyx":188
+      /* "teacoder/encodingpack/dna_seq.pyx":192
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None
  *                 continue             # <<<<<<<<<<<<<<
@@ -8969,7 +8969,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":186
+      /* "teacoder/encodingpack/dna_seq.pyx":190
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
@@ -8978,20 +8978,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":191
+    /* "teacoder/encodingpack/dna_seq.pyx":195
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, Index_length)
  * 
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 191, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 195, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 191, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 195, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":192
+    /* "teacoder/encodingpack/dna_seq.pyx":196
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(
  *                 DataWithIndex, Index_length)             # <<<<<<<<<<<<<<
@@ -9016,7 +9016,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_7, __pyx_v_DataWithIndex, __pyx_v_Index_length};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 2+__pyx_t_8);
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 191, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 195, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -9026,7 +9026,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       if (unlikely(size != 2)) {
         if (size > 2) __Pyx_RaiseTooManyValuesError(2);
         else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-        __PYX_ERR(0, 191, __pyx_L1_error)
+        __PYX_ERR(0, 195, __pyx_L1_error)
       }
       #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
       if (likely(PyTuple_CheckExact(sequence))) {
@@ -9039,15 +9039,15 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __Pyx_INCREF(__pyx_t_1);
       __Pyx_INCREF(__pyx_t_7);
       #else
-      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 191, __pyx_L1_error)
+      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 195, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_7 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 191, __pyx_L1_error)
+      __pyx_t_7 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 195, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
       #endif
       __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
     } else {
       Py_ssize_t index = -1;
-      __pyx_t_6 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 191, __pyx_L1_error)
+      __pyx_t_6 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 195, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
       __pyx_t_13 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_6);
@@ -9055,7 +9055,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __Pyx_GOTREF(__pyx_t_1);
       index = 1; __pyx_t_7 = __pyx_t_13(__pyx_t_6); if (unlikely(!__pyx_t_7)) goto __pyx_L18_unpacking_failed;
       __Pyx_GOTREF(__pyx_t_7);
-      if (__Pyx_IternextUnpackEndCheck(__pyx_t_13(__pyx_t_6), 2) < 0) __PYX_ERR(0, 191, __pyx_L1_error)
+      if (__Pyx_IternextUnpackEndCheck(__pyx_t_13(__pyx_t_6), 2) < 0) __PYX_ERR(0, 195, __pyx_L1_error)
       __pyx_t_13 = NULL;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       goto __pyx_L19_unpacking_done;
@@ -9063,11 +9063,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __pyx_t_13 = NULL;
       if (__Pyx_IterFinish() == 0) __Pyx_RaiseNeedMoreValuesError(index);
-      __PYX_ERR(0, 191, __pyx_L1_error)
+      __PYX_ERR(0, 195, __pyx_L1_error)
       __pyx_L19_unpacking_done:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":191
+    /* "teacoder/encodingpack/dna_seq.pyx":195
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
@@ -9079,25 +9079,25 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
     __Pyx_XDECREF_SET(__pyx_v_Data, __pyx_t_7);
     __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":198
+    /* "teacoder/encodingpack/dna_seq.pyx":202
  *             # print(index, Data)
  *             # print()
  *             map_file[index] = Data             # <<<<<<<<<<<<<<
  * 
  * 
  */
-    if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 198, __pyx_L1_error)
+    if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 202, __pyx_L1_error)
     __pyx_L3_continue:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":201
+  /* "teacoder/encodingpack/dna_seq.pyx":205
  * 
  * 
  *         returnQueue.put(map_file)             # <<<<<<<<<<<<<<
  * 
  *     def decode(self, list_file):
  */
-  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 201, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 205, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __pyx_t_1 = NULL;
   __pyx_t_8 = 0;
@@ -9117,13 +9117,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_map_file};
     __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_8, 1+__pyx_t_8);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 201, __pyx_L1_error)
+    if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 205, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_12);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   }
   __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":158
+  /* "teacoder/encodingpack/dna_seq.pyx":162
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -9159,7 +9159,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_12sub_decod
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":203
+/* "teacoder/encodingpack/dna_seq.pyx":207
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
@@ -9223,7 +9223,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 203, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 207, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -9231,14 +9231,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 203, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 207, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, 1); __PYX_ERR(0, 203, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, 1); __PYX_ERR(0, 207, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode") < 0)) __PYX_ERR(0, 203, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode") < 0)) __PYX_ERR(0, 207, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
@@ -9251,7 +9251,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 203, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 207, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9315,67 +9315,67 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":204
+  /* "teacoder/encodingpack/dna_seq.pyx":208
  * 
  *     def decode(self, list_file):
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 204, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 208, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":205
+  /* "teacoder/encodingpack/dna_seq.pyx":209
  *     def decode(self, list_file):
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 205, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 209, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":206
+  /* "teacoder/encodingpack/dna_seq.pyx":210
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  * 
  *         t = self.trie
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 206, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 210, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":208
+  /* "teacoder/encodingpack/dna_seq.pyx":212
  *         Index_length = self.index_length
  * 
  *         t = self.trie             # <<<<<<<<<<<<<<
  * 
  *         # map_file = [None]*self.strand_number
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 208, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 212, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":211
+  /* "teacoder/encodingpack/dna_seq.pyx":215
  * 
  *         # map_file = [None]*self.strand_number
  *         map_file = {}             # <<<<<<<<<<<<<<
  * 
  * 
  */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 211, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 215, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_map_file = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":214
+  /* "teacoder/encodingpack/dna_seq.pyx":218
  * 
  * 
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -9383,7 +9383,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
  *             my_process = []
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 214, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 218, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -9403,13 +9403,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_DNA_Degeneration};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 214, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 218, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 214, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 218, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 214, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -9429,7 +9429,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 214, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 218, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -9445,40 +9445,40 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":215
+          /* "teacoder/encodingpack/dna_seq.pyx":219
  * 
  *         with Timer("DNA Degeneration"):
  *             my_argv = []             # <<<<<<<<<<<<<<
  *             my_process = []
  *             for i in range(num_workers):
  */
-          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 215, __pyx_L7_error)
+          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 219, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_v_my_argv = ((PyObject*)__pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":216
+          /* "teacoder/encodingpack/dna_seq.pyx":220
  *         with Timer("DNA Degeneration"):
  *             my_argv = []
  *             my_process = []             # <<<<<<<<<<<<<<
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  */
-          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 216, __pyx_L7_error)
+          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 220, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_v_my_process = ((PyObject*)__pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":217
+          /* "teacoder/encodingpack/dna_seq.pyx":221
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 217, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 221, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 217, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 221, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -9486,9 +9486,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 217, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 221, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 217, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 221, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -9497,28 +9497,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 217, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 221, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 217, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 221, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 217, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 221, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 217, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 221, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 217, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 221, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 217, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 221, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -9528,7 +9528,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 217, __pyx_L7_error)
+                  else __PYX_ERR(0, 221, __pyx_L7_error)
                 }
                 break;
               }
@@ -9537,24 +9537,24 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":218
+            /* "teacoder/encodingpack/dna_seq.pyx":222
  *             my_process = []
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])             # <<<<<<<<<<<<<<
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __pyx_t_6 = NULL;
@@ -9575,76 +9575,76 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L7_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 222, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
-            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 218, __pyx_L7_error)
+            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_GIVEREF(__pyx_t_2);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_2)) __PYX_ERR(0, 218, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_3);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 218, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 222, __pyx_L7_error);
             __pyx_t_2 = 0;
             __pyx_t_3 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 218, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 222, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":219
+            /* "teacoder/encodingpack/dna_seq.pyx":223
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )             # <<<<<<<<<<<<<<
  *                 my_process[i].start()
  * 
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_2) < 0) __PYX_ERR(0, 219, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_2) < 0) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_2, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_2, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_2, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_2, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_14);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_GIVEREF(__pyx_t_6);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_6)) __PYX_ERR(0, 219, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_6)) __PYX_ERR(0, 223, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_14);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_14)) __PYX_ERR(0, 219, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_14)) __PYX_ERR(0, 223, __pyx_L7_error);
             __pyx_t_6 = 0;
             __pyx_t_14 = 0;
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_2) < 0) __PYX_ERR(0, 219, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_2) < 0) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_2); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 219, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_2); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 223, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":220
+            /* "teacoder/encodingpack/dna_seq.pyx":224
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(num_workers):
  */
-            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 220, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 224, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 220, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 224, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             __pyx_t_12 = NULL;
@@ -9665,13 +9665,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 220, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 224, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":217
+            /* "teacoder/encodingpack/dna_seq.pyx":221
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -9681,16 +9681,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":222
+          /* "teacoder/encodingpack/dna_seq.pyx":226
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 tmp = my_argv[i][1].get()
  *                 # print(tmp)
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 222, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 226, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 226, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -9698,9 +9698,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 222, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 226, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 222, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 226, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -9709,28 +9709,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 222, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 226, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 222, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 226, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 226, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 222, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 226, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 222, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 226, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 222, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 226, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -9740,7 +9740,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 222, __pyx_L7_error)
+                  else __PYX_ERR(0, 226, __pyx_L7_error)
                 }
                 break;
               }
@@ -9749,19 +9749,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":223
+            /* "teacoder/encodingpack/dna_seq.pyx":227
  * 
  *             for i in range(num_workers):
  *                 tmp = my_argv[i][1].get()             # <<<<<<<<<<<<<<
  *                 # print(tmp)
  *                 map_file.update(tmp)
  */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 223, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 227, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 223, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 227, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 223, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 227, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             __pyx_t_12 = NULL;
@@ -9782,21 +9782,21 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 223, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 227, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_XDECREF_SET(__pyx_v_tmp, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":225
+            /* "teacoder/encodingpack/dna_seq.pyx":229
  *                 tmp = my_argv[i][1].get()
  *                 # print(tmp)
  *                 map_file.update(tmp)             # <<<<<<<<<<<<<<
  *                 my_process[i].join()
  * 
  */
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 225, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 229, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_12 = NULL;
             __pyx_t_4 = 0;
@@ -9816,22 +9816,22 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, __pyx_v_tmp};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 225, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 229, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":226
+            /* "teacoder/encodingpack/dna_seq.pyx":230
  *                 # print(tmp)
  *                 map_file.update(tmp)
  *                 my_process[i].join()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(self.strand_number):
  */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 226, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 230, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 226, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 230, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __pyx_t_3 = NULL;
@@ -9852,13 +9852,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 226, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 230, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":222
+            /* "teacoder/encodingpack/dna_seq.pyx":226
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -9868,16 +9868,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":228
+          /* "teacoder/encodingpack/dna_seq.pyx":232
  *                 my_process[i].join()
  * 
  *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 228, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 232, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 228, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 232, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -9885,9 +9885,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 228, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 232, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 228, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 232, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -9896,28 +9896,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 228, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 232, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 228, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 232, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 228, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 232, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 228, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 232, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 228, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 232, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 228, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 232, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -9927,7 +9927,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 228, __pyx_L7_error)
+                  else __PYX_ERR(0, 232, __pyx_L7_error)
                 }
                 break;
               }
@@ -9936,37 +9936,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":229
+            /* "teacoder/encodingpack/dna_seq.pyx":233
  * 
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
  *                     map_file[i] = [0] * block_len
  * 
  */
-            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 229, __pyx_L7_error)
+            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 233, __pyx_L7_error)
             if (__pyx_t_15) {
 
-              /* "teacoder/encodingpack/dna_seq.pyx":230
+              /* "teacoder/encodingpack/dna_seq.pyx":234
  *             for i in range(self.strand_number):
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len             # <<<<<<<<<<<<<<
  * 
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  */
-              __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 230, __pyx_L7_error)
+              __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 234, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_INCREF(__pyx_int_0);
               __Pyx_GIVEREF(__pyx_int_0);
-              if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_int_0)) __PYX_ERR(0, 230, __pyx_L7_error);
-              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 230, __pyx_L7_error)
+              if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_int_0)) __PYX_ERR(0, 234, __pyx_L7_error);
+              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 234, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_temp);
                 __Pyx_DECREF(__pyx_t_2);
                 __pyx_t_2 = __pyx_temp;
               }
-              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_2) < 0))) __PYX_ERR(0, 230, __pyx_L7_error)
+              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_2) < 0))) __PYX_ERR(0, 234, __pyx_L7_error)
               __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-              /* "teacoder/encodingpack/dna_seq.pyx":229
+              /* "teacoder/encodingpack/dna_seq.pyx":233
  * 
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
@@ -9975,7 +9975,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
  */
             }
 
-            /* "teacoder/encodingpack/dna_seq.pyx":228
+            /* "teacoder/encodingpack/dna_seq.pyx":232
  *                 my_process[i].join()
  * 
  *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
@@ -9985,7 +9985,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":232
+          /* "teacoder/encodingpack/dna_seq.pyx":236
  *                     map_file[i] = [0] * block_len
  * 
  *             map_file = [map_file[i] for i in range(self.strand_number)]             # <<<<<<<<<<<<<<
@@ -9993,11 +9993,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
  *         with Timer("Erasure Coding Checks"):
  */
           { /* enter inner scope */
-            __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 232, __pyx_L25_error)
+            __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 236, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 232, __pyx_L25_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 236, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_12 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 232, __pyx_L25_error)
+            __pyx_t_12 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 236, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
             if (likely(PyList_CheckExact(__pyx_t_12)) || PyTuple_CheckExact(__pyx_t_12)) {
@@ -10005,9 +10005,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               __pyx_t_10 = 0;
               __pyx_t_11 = NULL;
             } else {
-              __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 232, __pyx_L25_error)
+              __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 236, __pyx_L25_error)
               __Pyx_GOTREF(__pyx_t_2);
-              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 232, __pyx_L25_error)
+              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 236, __pyx_L25_error)
             }
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             for (;;) {
@@ -10016,28 +10016,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 232, __pyx_L25_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 236, __pyx_L25_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_12 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 232, __pyx_L25_error)
+                  __pyx_t_12 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 236, __pyx_L25_error)
                   #else
-                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 232, __pyx_L25_error)
+                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 236, __pyx_L25_error)
                   __Pyx_GOTREF(__pyx_t_12);
                   #endif
                 } else {
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 232, __pyx_L25_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 236, __pyx_L25_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_12 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 232, __pyx_L25_error)
+                  __pyx_t_12 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 236, __pyx_L25_error)
                   #else
-                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 232, __pyx_L25_error)
+                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 236, __pyx_L25_error)
                   __Pyx_GOTREF(__pyx_t_12);
                   #endif
                 }
@@ -10047,7 +10047,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
                   PyObject* exc_type = PyErr_Occurred();
                   if (exc_type) {
                     if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                    else __PYX_ERR(0, 232, __pyx_L25_error)
+                    else __PYX_ERR(0, 236, __pyx_L25_error)
                   }
                   break;
                 }
@@ -10055,9 +10055,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
               }
               __Pyx_XDECREF_SET(__pyx_7genexpr__pyx_v_i, __pyx_t_12);
               __pyx_t_12 = 0;
-              __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_7genexpr__pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 232, __pyx_L25_error)
+              __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_7genexpr__pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 236, __pyx_L25_error)
               __Pyx_GOTREF(__pyx_t_12);
-              if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_12))) __PYX_ERR(0, 232, __pyx_L25_error)
+              if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_12))) __PYX_ERR(0, 236, __pyx_L25_error)
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -10071,7 +10071,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
           __Pyx_DECREF_SET(__pyx_v_map_file, __pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":214
+          /* "teacoder/encodingpack/dna_seq.pyx":218
  * 
  * 
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -10092,20 +10092,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_12) < 0) __PYX_ERR(0, 214, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_12) < 0) __PYX_ERR(0, 218, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_12);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_12); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 214, __pyx_L9_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_12); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 218, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 214, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 218, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_15 < 0) __PYX_ERR(0, 214, __pyx_L9_except_error)
+          if (__pyx_t_15 < 0) __PYX_ERR(0, 218, __pyx_L9_except_error)
           __pyx_t_17 = (!__pyx_t_15);
           if (unlikely(__pyx_t_17)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -10113,7 +10113,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __Pyx_XGIVEREF(__pyx_t_12);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_2, __pyx_t_12);
             __pyx_t_1 = 0; __pyx_t_2 = 0; __pyx_t_12 = 0; 
-            __PYX_ERR(0, 214, __pyx_L9_except_error)
+            __PYX_ERR(0, 218, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -10139,7 +10139,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 214, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 218, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -10154,7 +10154,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
     __pyx_L33:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":234
+  /* "teacoder/encodingpack/dna_seq.pyx":238
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -10162,7 +10162,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
  *             data = self.ec.decode(dataEC)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 234, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 238, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -10182,13 +10182,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_Erasure_Coding_Checks};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 234, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 238, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 234, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 238, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 234, __pyx_L34_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 238, __pyx_L34_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -10208,7 +10208,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 234, __pyx_L34_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 238, __pyx_L34_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -10224,33 +10224,33 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":235
+          /* "teacoder/encodingpack/dna_seq.pyx":239
  * 
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)             # <<<<<<<<<<<<<<
  *             data = self.ec.decode(dataEC)
  * 
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_np); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_np); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_array); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_array); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-          __pyx_t_12 = PyTuple_New(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __pyx_t_12 = PyTuple_New(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_INCREF(__pyx_v_map_file);
           __Pyx_GIVEREF(__pyx_v_map_file);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_12, 0, __pyx_v_map_file)) __PYX_ERR(0, 235, __pyx_L38_error);
-          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 235, __pyx_L38_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_12, 0, __pyx_v_map_file)) __PYX_ERR(0, 239, __pyx_L38_error);
+          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_3);
-          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 235, __pyx_L38_error)
+          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 235, __pyx_L38_error)
+          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 239, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -10258,16 +10258,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
           __pyx_v_dataEC = __pyx_t_14;
           __pyx_t_14 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":236
+          /* "teacoder/encodingpack/dna_seq.pyx":240
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)
  *             data = self.ec.decode(dataEC)             # <<<<<<<<<<<<<<
  * 
  *         # print(data)
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 236, __pyx_L38_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 240, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_decode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 236, __pyx_L38_error)
+          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_decode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 240, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           __pyx_t_1 = NULL;
@@ -10288,14 +10288,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_dataEC};
             __pyx_t_14 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 236, __pyx_L38_error)
+            if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 240, __pyx_L38_error)
             __Pyx_GOTREF(__pyx_t_14);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
           }
           __pyx_v_data = __pyx_t_14;
           __pyx_t_14 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":234
+          /* "teacoder/encodingpack/dna_seq.pyx":238
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -10316,20 +10316,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys1.decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_14, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 234, __pyx_L40_except_error)
+          if (__Pyx_GetException(&__pyx_t_14, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 238, __pyx_L40_except_error)
           __Pyx_XGOTREF(__pyx_t_14);
           __Pyx_XGOTREF(__pyx_t_12);
           __Pyx_XGOTREF(__pyx_t_1);
-          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_14, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 234, __pyx_L40_except_error)
+          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_14, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 238, __pyx_L40_except_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_2, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 234, __pyx_L40_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 238, __pyx_L40_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_17 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_17 < 0) __PYX_ERR(0, 234, __pyx_L40_except_error)
+          if (__pyx_t_17 < 0) __PYX_ERR(0, 238, __pyx_L40_except_error)
           __pyx_t_15 = (!__pyx_t_17);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_14);
@@ -10337,7 +10337,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
             __Pyx_XGIVEREF(__pyx_t_1);
             __Pyx_ErrRestoreWithState(__pyx_t_14, __pyx_t_12, __pyx_t_1);
             __pyx_t_14 = 0; __pyx_t_12 = 0; __pyx_t_1 = 0; 
-            __PYX_ERR(0, 234, __pyx_L40_except_error)
+            __PYX_ERR(0, 238, __pyx_L40_except_error)
           }
           __Pyx_XDECREF(__pyx_t_14); __pyx_t_14 = 0;
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -10363,7 +10363,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 234, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 238, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -10378,7 +10378,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
     __pyx_L47:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":239
+  /* "teacoder/encodingpack/dna_seq.pyx":243
  * 
  *         # print(data)
  *         return data             # <<<<<<<<<<<<<<
@@ -10386,12 +10386,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
  * 
  */
   __Pyx_XDECREF(__pyx_r);
-  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 239, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 243, __pyx_L1_error) }
   __Pyx_INCREF(__pyx_v_data);
   __pyx_r = __pyx_v_data;
   goto __pyx_L0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":203
+  /* "teacoder/encodingpack/dna_seq.pyx":207
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
@@ -10427,7 +10427,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys1_14decode(CY
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":243
+/* "teacoder/encodingpack/dna_seq.pyx":247
  * 
  * class BioSys2:
  *     def __init__(             # <<<<<<<<<<<<<<
@@ -10536,96 +10536,96 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_invalid_strand_path);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dna_digits);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_block_len);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  4:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_hash_length);
           if (value) { values[4] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  5:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dna_length);
           if (value) { values[5] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  6:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_index_length);
           if (value) { values[6] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  7:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_file_length);
           if (value) { values[7] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  8:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_k);
           if (value) { values[8] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  9:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_n);
           if (value) { values[9] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case 10:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_primer_l);
           if (value) { values[10] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case 11:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_primer_r);
           if (value) { values[11] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case 12:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_primer_lib);
           if (value) { values[12] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 243, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 247, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__init__") < 0)) __PYX_ERR(0, 243, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__init__") < 0)) __PYX_ERR(0, 247, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -10674,7 +10674,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 0, 1, 13, __pyx_nargs); __PYX_ERR(0, 243, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 0, 1, 13, __pyx_nargs); __PYX_ERR(0, 247, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10732,7 +10732,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":258
+  /* "teacoder/encodingpack/dna_seq.pyx":262
  *             primer_lib="data/primer.json"
  *     ) -> None:
  *         with Timer("init"):             # <<<<<<<<<<<<<<
@@ -10740,7 +10740,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
  *             with open(invalid_strand_path) as f:
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 258, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 262, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -10760,13 +10760,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_n_s_init};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 258, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 262, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 258, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 262, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 258, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 262, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -10786,7 +10786,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 258, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 262, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -10802,7 +10802,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":260
+          /* "teacoder/encodingpack/dna_seq.pyx":264
  *         with Timer("init"):
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:             # <<<<<<<<<<<<<<
@@ -10810,11 +10810,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
  *                 # print(self.invalid)
  */
           /*with:*/ {
-            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_invalid_strand_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 260, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_invalid_strand_path); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 264, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 260, __pyx_L7_error)
+            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 264, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_10);
-            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 260, __pyx_L13_error)
+            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 264, __pyx_L13_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_6 = NULL;
             __pyx_t_4 = 0;
@@ -10834,7 +10834,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 260, __pyx_L13_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 264, __pyx_L13_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
@@ -10853,16 +10853,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                   __pyx_v_f = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":261
+                  /* "teacoder/encodingpack/dna_seq.pyx":265
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:
  *                 self.invalid = json.load(f)             # <<<<<<<<<<<<<<
  *                 # print(self.invalid)
  * 
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 261, __pyx_L17_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 265, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 261, __pyx_L17_error)
+                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 265, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_2);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __pyx_t_1 = NULL;
@@ -10883,14 +10883,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_f};
                     __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
                     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 261, __pyx_L17_error)
+                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 265, __pyx_L17_error)
                     __Pyx_GOTREF(__pyx_t_3);
                     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
                   }
-                  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_invalid, __pyx_t_3) < 0) __PYX_ERR(0, 261, __pyx_L17_error)
+                  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_invalid, __pyx_t_3) < 0) __PYX_ERR(0, 265, __pyx_L17_error)
                   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":260
+                  /* "teacoder/encodingpack/dna_seq.pyx":264
  *         with Timer("init"):
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:             # <<<<<<<<<<<<<<
@@ -10909,20 +10909,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.__init__", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 260, __pyx_L19_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 264, __pyx_L19_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_2);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 260, __pyx_L19_except_error)
+                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 264, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_6);
                   __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_6, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 260, __pyx_L19_except_error)
+                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 264, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_14);
                   __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_14);
                   __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-                  if (__pyx_t_15 < 0) __PYX_ERR(0, 260, __pyx_L19_except_error)
+                  if (__pyx_t_15 < 0) __PYX_ERR(0, 264, __pyx_L19_except_error)
                   __pyx_t_16 = (!__pyx_t_15);
                   if (unlikely(__pyx_t_16)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -10930,7 +10930,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_2, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_2 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 260, __pyx_L19_except_error)
+                    __PYX_ERR(0, 264, __pyx_L19_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -10956,7 +10956,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                 if (__pyx_t_10) {
                   __pyx_t_13 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 260, __pyx_L7_error)
+                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 264, __pyx_L7_error)
                   __Pyx_GOTREF(__pyx_t_13);
                   __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
                 }
@@ -10971,28 +10971,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             __pyx_L26:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":265
+          /* "teacoder/encodingpack/dna_seq.pyx":269
  * 
  *             # Build a trie
  *             t = ptrie.Trie(dna_digits, primer_l=primer_l, primer_r=primer_r)             # <<<<<<<<<<<<<<
  *             for inv in self.invalid:
  *                 t.add_strand(ptrie.Trie.list_to_strand(inv))
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 265, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 269, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 265, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 269, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-          __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 265, __pyx_L7_error)
+          __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 269, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_INCREF(__pyx_v_dna_digits);
           __Pyx_GIVEREF(__pyx_v_dna_digits);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_dna_digits)) __PYX_ERR(0, 265, __pyx_L7_error);
-          __pyx_t_3 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 265, __pyx_L7_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_dna_digits)) __PYX_ERR(0, 269, __pyx_L7_error);
+          __pyx_t_3 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 269, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
-          if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_primer_l, __pyx_v_primer_l) < 0) __PYX_ERR(0, 265, __pyx_L7_error)
-          if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_primer_r, __pyx_v_primer_r) < 0) __PYX_ERR(0, 265, __pyx_L7_error)
-          __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_1, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 265, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_primer_l, __pyx_v_primer_l) < 0) __PYX_ERR(0, 269, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_primer_r, __pyx_v_primer_r) < 0) __PYX_ERR(0, 269, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_1, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 269, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -11000,23 +11000,23 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
           __pyx_v_t = __pyx_t_6;
           __pyx_t_6 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":266
+          /* "teacoder/encodingpack/dna_seq.pyx":270
  *             # Build a trie
  *             t = ptrie.Trie(dna_digits, primer_l=primer_l, primer_r=primer_r)
  *             for inv in self.invalid:             # <<<<<<<<<<<<<<
  *                 t.add_strand(ptrie.Trie.list_to_strand(inv))
  *             t.calculateFail()
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_invalid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 266, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_invalid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 270, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           if (likely(PyList_CheckExact(__pyx_t_6)) || PyTuple_CheckExact(__pyx_t_6)) {
             __pyx_t_3 = __pyx_t_6; __Pyx_INCREF(__pyx_t_3);
             __pyx_t_17 = 0;
             __pyx_t_18 = NULL;
           } else {
-            __pyx_t_17 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 266, __pyx_L7_error)
+            __pyx_t_17 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 270, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 266, __pyx_L7_error)
+            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 270, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           for (;;) {
@@ -11025,28 +11025,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_3);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 266, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 270, __pyx_L7_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_6 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 266, __pyx_L7_error)
+                __pyx_t_6 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 270, __pyx_L7_error)
                 #else
-                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 266, __pyx_L7_error)
+                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 270, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_6);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_3);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 266, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 270, __pyx_L7_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_6 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 266, __pyx_L7_error)
+                __pyx_t_6 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 270, __pyx_L7_error)
                 #else
-                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 266, __pyx_L7_error)
+                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 270, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_6);
                 #endif
               }
@@ -11056,7 +11056,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 266, __pyx_L7_error)
+                  else __PYX_ERR(0, 270, __pyx_L7_error)
                 }
                 break;
               }
@@ -11065,21 +11065,21 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             __Pyx_XDECREF_SET(__pyx_v_inv, __pyx_t_6);
             __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":267
+            /* "teacoder/encodingpack/dna_seq.pyx":271
  *             t = ptrie.Trie(dna_digits, primer_l=primer_l, primer_r=primer_r)
  *             for inv in self.invalid:
  *                 t.add_strand(ptrie.Trie.list_to_strand(inv))             # <<<<<<<<<<<<<<
  *             t.calculateFail()
  *             t.calculatePress()
  */
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_add_strand); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 267, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_add_strand); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 271, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __Pyx_GetModuleGlobalName(__pyx_t_19, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 267, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_19, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 271, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_19);
-            __pyx_t_20 = __Pyx_PyObject_GetAttrStr(__pyx_t_19, __pyx_n_s_Trie); if (unlikely(!__pyx_t_20)) __PYX_ERR(0, 267, __pyx_L7_error)
+            __pyx_t_20 = __Pyx_PyObject_GetAttrStr(__pyx_t_19, __pyx_n_s_Trie); if (unlikely(!__pyx_t_20)) __PYX_ERR(0, 271, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_20);
             __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
-            __pyx_t_19 = __Pyx_PyObject_GetAttrStr(__pyx_t_20, __pyx_n_s_list_to_strand); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 267, __pyx_L7_error)
+            __pyx_t_19 = __Pyx_PyObject_GetAttrStr(__pyx_t_20, __pyx_n_s_list_to_strand); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 271, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_19);
             __Pyx_DECREF(__pyx_t_20); __pyx_t_20 = 0;
             __pyx_t_20 = NULL;
@@ -11100,7 +11100,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_20, __pyx_v_inv};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_19, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_20); __pyx_t_20 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 267, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 271, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
             }
@@ -11123,13 +11123,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_19); __pyx_t_19 = 0;
               __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 267, __pyx_L7_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 271, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             }
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":266
+            /* "teacoder/encodingpack/dna_seq.pyx":270
  *             # Build a trie
  *             t = ptrie.Trie(dna_digits, primer_l=primer_l, primer_r=primer_r)
  *             for inv in self.invalid:             # <<<<<<<<<<<<<<
@@ -11139,14 +11139,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":268
+          /* "teacoder/encodingpack/dna_seq.pyx":272
  *             for inv in self.invalid:
  *                 t.add_strand(ptrie.Trie.list_to_strand(inv))
  *             t.calculateFail()             # <<<<<<<<<<<<<<
  *             t.calculatePress()
  *             t.calculateInvalid()
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateFail); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 268, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateFail); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 272, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_1 = NULL;
           __pyx_t_4 = 0;
@@ -11166,20 +11166,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 268, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 272, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":269
+          /* "teacoder/encodingpack/dna_seq.pyx":273
  *                 t.add_strand(ptrie.Trie.list_to_strand(inv))
  *             t.calculateFail()
  *             t.calculatePress()             # <<<<<<<<<<<<<<
  *             t.calculateInvalid()
  *             t.calculateDp(dna_length + 2)
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculatePress); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 269, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculatePress); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 273, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_1 = NULL;
           __pyx_t_4 = 0;
@@ -11199,20 +11199,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 269, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 273, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":270
+          /* "teacoder/encodingpack/dna_seq.pyx":274
  *             t.calculateFail()
  *             t.calculatePress()
  *             t.calculateInvalid()             # <<<<<<<<<<<<<<
  *             t.calculateDp(dna_length + 2)
  * 
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateInvalid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 270, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateInvalid); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 274, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_1 = NULL;
           __pyx_t_4 = 0;
@@ -11232,22 +11232,22 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 270, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 274, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":271
+          /* "teacoder/encodingpack/dna_seq.pyx":275
  *             t.calculatePress()
  *             t.calculateInvalid()
  *             t.calculateDp(dna_length + 2)             # <<<<<<<<<<<<<<
  * 
  *             self.trie = t
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateDp); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 271, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_calculateDp); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 275, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_v_dna_length, __pyx_int_2, 2, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 271, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_v_dna_length, __pyx_int_2, 2, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 275, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_t_2 = NULL;
           __pyx_t_4 = 0;
@@ -11268,37 +11268,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 271, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 275, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":273
+          /* "teacoder/encodingpack/dna_seq.pyx":277
  *             t.calculateDp(dna_length + 2)
  * 
  *             self.trie = t             # <<<<<<<<<<<<<<
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_trie, __pyx_v_t) < 0) __PYX_ERR(0, 273, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_trie, __pyx_v_t) < 0) __PYX_ERR(0, 277, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":275
+          /* "teacoder/encodingpack/dna_seq.pyx":279
  *             self.trie = t
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))             # <<<<<<<<<<<<<<
  *             self.block_len = block_len
  *             self.hash_length = hash_length
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_ErasureCode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 275, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_ErasureCode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 279, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ECparam); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 275, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_ECparam); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 279, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 275, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 279, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_k, __pyx_v_k) < 0) __PYX_ERR(0, 275, __pyx_L7_error)
-          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_n, __pyx_v_n) < 0) __PYX_ERR(0, 275, __pyx_L7_error)
-          __pyx_t_19 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_empty_tuple, __pyx_t_2); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 275, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_k, __pyx_v_k) < 0) __PYX_ERR(0, 279, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_n, __pyx_v_n) < 0) __PYX_ERR(0, 279, __pyx_L7_error)
+          __pyx_t_19 = __Pyx_PyObject_Call(__pyx_t_1, __pyx_empty_tuple, __pyx_t_2); if (unlikely(!__pyx_t_19)) __PYX_ERR(0, 279, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_19);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -11321,59 +11321,59 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
             __Pyx_DECREF(__pyx_t_19); __pyx_t_19 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 275, __pyx_L7_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 279, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_ec, __pyx_t_3) < 0) __PYX_ERR(0, 275, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_ec, __pyx_t_3) < 0) __PYX_ERR(0, 279, __pyx_L7_error)
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":276
+          /* "teacoder/encodingpack/dna_seq.pyx":280
  *             # Record other parameters
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  *             self.block_len = block_len             # <<<<<<<<<<<<<<
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_block_len, __pyx_v_block_len) < 0) __PYX_ERR(0, 276, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_block_len, __pyx_v_block_len) < 0) __PYX_ERR(0, 280, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":277
+          /* "teacoder/encodingpack/dna_seq.pyx":281
  *             self.ec = ErasureCode(ECparam(k=k, n=n))
  *             self.block_len = block_len
  *             self.hash_length = hash_length             # <<<<<<<<<<<<<<
  *             self.dna_length = dna_length
  *             self.index_length = index_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_hash_length, __pyx_v_hash_length) < 0) __PYX_ERR(0, 277, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_hash_length, __pyx_v_hash_length) < 0) __PYX_ERR(0, 281, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":278
+          /* "teacoder/encodingpack/dna_seq.pyx":282
  *             self.block_len = block_len
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length             # <<<<<<<<<<<<<<
  *             self.index_length = index_length
  *             self.file_length = file_length
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_dna_length) < 0) __PYX_ERR(0, 278, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_dna_length) < 0) __PYX_ERR(0, 282, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":279
+          /* "teacoder/encodingpack/dna_seq.pyx":283
  *             self.hash_length = hash_length
  *             self.dna_length = dna_length
  *             self.index_length = index_length             # <<<<<<<<<<<<<<
  *             self.file_length = file_length
  * 
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_index_length, __pyx_v_index_length) < 0) __PYX_ERR(0, 279, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_index_length, __pyx_v_index_length) < 0) __PYX_ERR(0, 283, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":280
+          /* "teacoder/encodingpack/dna_seq.pyx":284
  *             self.dna_length = dna_length
  *             self.index_length = index_length
  *             self.file_length = file_length             # <<<<<<<<<<<<<<
  * 
  *     def shrink_dna_length(self):
  */
-          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_file_length, __pyx_v_file_length) < 0) __PYX_ERR(0, 280, __pyx_L7_error)
+          if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_file_length, __pyx_v_file_length) < 0) __PYX_ERR(0, 284, __pyx_L7_error)
 
-          /* "teacoder/encodingpack/dna_seq.pyx":258
+          /* "teacoder/encodingpack/dna_seq.pyx":262
  *             primer_lib="data/primer.json"
  *     ) -> None:
  *         with Timer("init"):             # <<<<<<<<<<<<<<
@@ -11394,20 +11394,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.__init__", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_19) < 0) __PYX_ERR(0, 258, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_19) < 0) __PYX_ERR(0, 262, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_19);
-          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_19); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 258, __pyx_L9_except_error)
+          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_19); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 262, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_2, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 258, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 262, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_16 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_16 < 0) __PYX_ERR(0, 258, __pyx_L9_except_error)
+          if (__pyx_t_16 < 0) __PYX_ERR(0, 262, __pyx_L9_except_error)
           __pyx_t_15 = (!__pyx_t_16);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_3);
@@ -11415,7 +11415,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
             __Pyx_XGIVEREF(__pyx_t_19);
             __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_6, __pyx_t_19);
             __pyx_t_3 = 0; __pyx_t_6 = 0; __pyx_t_19 = 0; 
-            __PYX_ERR(0, 258, __pyx_L9_except_error)
+            __PYX_ERR(0, 262, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -11441,7 +11441,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 258, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 262, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -11456,7 +11456,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
     __pyx_L33:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":243
+  /* "teacoder/encodingpack/dna_seq.pyx":247
  * 
  * class BioSys2:
  *     def __init__(             # <<<<<<<<<<<<<<
@@ -11485,7 +11485,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2___init__(CY
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":282
+/* "teacoder/encodingpack/dna_seq.pyx":286
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
@@ -11546,12 +11546,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 282, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 286, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "shrink_dna_length") < 0)) __PYX_ERR(0, 282, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "shrink_dna_length") < 0)) __PYX_ERR(0, 286, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
@@ -11562,7 +11562,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("shrink_dna_length", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 282, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("shrink_dna_length", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 286, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11611,31 +11611,31 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("shrink_dna_length", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":283
+  /* "teacoder/encodingpack/dna_seq.pyx":287
  * 
  *     def shrink_dna_length(self):
  *         now = self.trie.root             # <<<<<<<<<<<<<<
  *         for item in self.trie.primer_l_list:
  *             now = now.press[item]
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 283, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 287, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_root); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 283, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_root); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 287, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_now = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":284
+  /* "teacoder/encodingpack/dna_seq.pyx":288
  *     def shrink_dna_length(self):
  *         now = self.trie.root
  *         for item in self.trie.primer_l_list:             # <<<<<<<<<<<<<<
  *             now = now.press[item]
  *             if not now.valid:
  */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 284, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 288, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_primer_l_list); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 284, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_primer_l_list); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 288, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
@@ -11643,9 +11643,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
     __pyx_t_3 = 0;
     __pyx_t_4 = NULL;
   } else {
-    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 284, __pyx_L1_error)
+    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 288, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 284, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 288, __pyx_L1_error)
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   for (;;) {
@@ -11654,28 +11654,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 284, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 284, __pyx_L1_error)
+        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 284, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 288, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       } else {
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 284, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 284, __pyx_L1_error)
+        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 288, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 284, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 288, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       }
@@ -11685,7 +11685,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
           if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-          else __PYX_ERR(0, 284, __pyx_L1_error)
+          else __PYX_ERR(0, 288, __pyx_L1_error)
         }
         break;
       }
@@ -11694,47 +11694,47 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
     __Pyx_XDECREF_SET(__pyx_v_item, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":285
+    /* "teacoder/encodingpack/dna_seq.pyx":289
  *         now = self.trie.root
  *         for item in self.trie.primer_l_list:
  *             now = now.press[item]             # <<<<<<<<<<<<<<
  *             if not now.valid:
  *                 print("invalid primer left")
  */
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_n_s_press); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 285, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_n_s_press); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 289, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_item); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 285, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_item); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 289, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF_SET(__pyx_v_now, __pyx_t_5);
     __pyx_t_5 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":286
+    /* "teacoder/encodingpack/dna_seq.pyx":290
  *         for item in self.trie.primer_l_list:
  *             now = now.press[item]
  *             if not now.valid:             # <<<<<<<<<<<<<<
  *                 print("invalid primer left")
  * 
  */
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_n_s_valid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 286, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_n_s_valid); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 290, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 286, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 290, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __pyx_t_7 = (!__pyx_t_6);
     if (__pyx_t_7) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":287
+      /* "teacoder/encodingpack/dna_seq.pyx":291
  *             now = now.press[item]
  *             if not now.valid:
  *                 print("invalid primer left")             # <<<<<<<<<<<<<<
  * 
  *         all_block_length = self.block_len + self.hash_length +\
  */
-      __pyx_t_5 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_tuple__3, NULL); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 287, __pyx_L1_error)
+      __pyx_t_5 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_tuple__3, NULL); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 291, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":286
+      /* "teacoder/encodingpack/dna_seq.pyx":290
  *         for item in self.trie.primer_l_list:
  *             now = now.press[item]
  *             if not now.valid:             # <<<<<<<<<<<<<<
@@ -11743,7 +11743,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":284
+    /* "teacoder/encodingpack/dna_seq.pyx":288
  *     def shrink_dna_length(self):
  *         now = self.trie.root
  *         for item in self.trie.primer_l_list:             # <<<<<<<<<<<<<<
@@ -11753,62 +11753,62 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":289
+  /* "teacoder/encodingpack/dna_seq.pyx":293
  *                 print("invalid primer left")
  * 
  *         all_block_length = self.block_len + self.hash_length +\             # <<<<<<<<<<<<<<
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  */
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 289, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 293, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 289, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 293, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_1 = PyNumber_Add(__pyx_t_2, __pyx_t_5); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 289, __pyx_L1_error)
+  __pyx_t_1 = PyNumber_Add(__pyx_t_2, __pyx_t_5); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 293, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":290
+  /* "teacoder/encodingpack/dna_seq.pyx":294
  * 
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length             # <<<<<<<<<<<<<<
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0
  */
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 290, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 294, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":289
+  /* "teacoder/encodingpack/dna_seq.pyx":293
  *                 print("invalid primer left")
  * 
  *         all_block_length = self.block_len + self.hash_length +\             # <<<<<<<<<<<<<<
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  */
-  __pyx_t_2 = PyNumber_Add(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 289, __pyx_L1_error)
+  __pyx_t_2 = PyNumber_Add(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 293, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __pyx_v_all_block_length = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":291
+  /* "teacoder/encodingpack/dna_seq.pyx":295
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length
  *         a = 256**(all_block_length) - 1             # <<<<<<<<<<<<<<
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, now)] < a:
  */
-  __pyx_t_2 = PyNumber_Power(__pyx_int_256, __pyx_v_all_block_length, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 291, __pyx_L1_error)
+  __pyx_t_2 = PyNumber_Power(__pyx_int_256, __pyx_v_all_block_length, Py_None); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 295, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyInt_SubtractObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 291, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyInt_SubtractObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 295, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_v_a = __pyx_t_5;
   __pyx_t_5 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":292
+  /* "teacoder/encodingpack/dna_seq.pyx":296
  *             self.index_length
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0             # <<<<<<<<<<<<<<
@@ -11818,7 +11818,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
   __Pyx_INCREF(__pyx_int_0);
   __pyx_v_new_dna_len = __pyx_int_0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":293
+  /* "teacoder/encodingpack/dna_seq.pyx":297
  *         a = 256**(all_block_length) - 1
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, now)] < a:             # <<<<<<<<<<<<<<
@@ -11826,174 +11826,174 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
  *             # print(new_dna_len,self.trie.dp[(new_dna_len, now)])
  */
   while (1) {
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_dp); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_dp); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_5 = PyTuple_New(2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_5 = PyTuple_New(2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_INCREF(__pyx_v_new_dna_len);
     __Pyx_GIVEREF(__pyx_v_new_dna_len);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 0, __pyx_v_new_dna_len)) __PYX_ERR(0, 293, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 0, __pyx_v_new_dna_len)) __PYX_ERR(0, 297, __pyx_L1_error);
     __Pyx_INCREF(__pyx_v_now);
     __Pyx_GIVEREF(__pyx_v_now);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 1, __pyx_v_now)) __PYX_ERR(0, 293, __pyx_L1_error);
-    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_t_5); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 293, __pyx_L1_error)
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 1, __pyx_v_now)) __PYX_ERR(0, 297, __pyx_L1_error);
+    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_t_5); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_5 = PyObject_RichCompare(__pyx_t_1, __pyx_v_a, Py_LT); __Pyx_XGOTREF(__pyx_t_5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_5 = PyObject_RichCompare(__pyx_t_1, __pyx_v_a, Py_LT); __Pyx_XGOTREF(__pyx_t_5); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 293, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_IsTrue(__pyx_t_5); if (unlikely((__pyx_t_7 < 0))) __PYX_ERR(0, 297, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     if (!__pyx_t_7) break;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":294
+    /* "teacoder/encodingpack/dna_seq.pyx":298
  *         new_dna_len = 0
  *         while self.trie.dp[(new_dna_len, now)] < a:
  *             new_dna_len += 1             # <<<<<<<<<<<<<<
  *             # print(new_dna_len,self.trie.dp[(new_dna_len, now)])
  *         print("- dna length: ", new_dna_len)
  */
-    __pyx_t_5 = __Pyx_PyInt_AddObjC(__pyx_v_new_dna_len, __pyx_int_1, 1, 1, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 294, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyInt_AddObjC(__pyx_v_new_dna_len, __pyx_int_1, 1, 1, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 298, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF_SET(__pyx_v_new_dna_len, __pyx_t_5);
     __pyx_t_5 = 0;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":296
+  /* "teacoder/encodingpack/dna_seq.pyx":300
  *             new_dna_len += 1
  *             # print(new_dna_len,self.trie.dp[(new_dna_len, now)])
  *         print("- dna length: ", new_dna_len)             # <<<<<<<<<<<<<<
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1
  */
-  __pyx_t_5 = PyTuple_New(2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 296, __pyx_L1_error)
+  __pyx_t_5 = PyTuple_New(2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 300, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_INCREF(__pyx_kp_s_dna_length_2);
   __Pyx_GIVEREF(__pyx_kp_s_dna_length_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 0, __pyx_kp_s_dna_length_2)) __PYX_ERR(0, 296, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 0, __pyx_kp_s_dna_length_2)) __PYX_ERR(0, 300, __pyx_L1_error);
   __Pyx_INCREF(__pyx_v_new_dna_len);
   __Pyx_GIVEREF(__pyx_v_new_dna_len);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 1, __pyx_v_new_dna_len)) __PYX_ERR(0, 296, __pyx_L1_error);
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_5, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 296, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 1, __pyx_v_new_dna_len)) __PYX_ERR(0, 300, __pyx_L1_error);
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_5, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 300, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":297
+  /* "teacoder/encodingpack/dna_seq.pyx":301
  *             # print(new_dna_len,self.trie.dp[(new_dna_len, now)])
  *         print("- dna length: ", new_dna_len)
  *         self.dna_length = new_dna_len             # <<<<<<<<<<<<<<
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (
  */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_new_dna_len) < 0) __PYX_ERR(0, 297, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_dna_length, __pyx_v_new_dna_len) < 0) __PYX_ERR(0, 301, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":298
+  /* "teacoder/encodingpack/dna_seq.pyx":302
  *         print("- dna length: ", new_dna_len)
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1             # <<<<<<<<<<<<<<
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 298, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 302, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_5 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 298, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 302, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 298, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 302, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyNumber_FloorDivide(__pyx_t_5, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 298, __pyx_L1_error)
+  __pyx_t_2 = PyNumber_FloorDivide(__pyx_t_5, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 302, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 298, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_2, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 302, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_v_tmp = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":300
+  /* "teacoder/encodingpack/dna_seq.pyx":304
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)             # <<<<<<<<<<<<<<
  *             * (self.ec.param.n - self.ec.param.k)
  *             + tmp
  */
-  __pyx_t_1 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_param); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_param); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_k); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_k); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-  __pyx_t_5 = PyNumber_FloorDivide(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_5 = PyNumber_FloorDivide(__pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_t_5, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 300, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_AddObjC(__pyx_t_5, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 304, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":301
+  /* "teacoder/encodingpack/dna_seq.pyx":305
  *         self.strand_number = (
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)             # <<<<<<<<<<<<<<
  *             + tmp
  *         )
  */
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_param); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_param); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_n); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_n); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_5);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_k); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-  __pyx_t_8 = PyNumber_Subtract(__pyx_t_5, __pyx_t_1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_8 = PyNumber_Subtract(__pyx_t_5, __pyx_t_1); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = PyNumber_Multiply(__pyx_t_2, __pyx_t_8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 301, __pyx_L1_error)
+  __pyx_t_1 = PyNumber_Multiply(__pyx_t_2, __pyx_t_8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 305, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":302
+  /* "teacoder/encodingpack/dna_seq.pyx":306
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)
  *             + tmp             # <<<<<<<<<<<<<<
  *         )
  * 
  */
-  __pyx_t_8 = PyNumber_Add(__pyx_t_1, __pyx_v_tmp); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 302, __pyx_L1_error)
+  __pyx_t_8 = PyNumber_Add(__pyx_t_1, __pyx_v_tmp); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 306, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":299
+  /* "teacoder/encodingpack/dna_seq.pyx":303
  *         self.dna_length = new_dna_len
  *         tmp = (self.file_length - 1) // self.block_len + 1
  *         self.strand_number = (             # <<<<<<<<<<<<<<
  *             ((tmp - 1) // (self.ec.param.k) + 1)
  *             * (self.ec.param.n - self.ec.param.k)
  */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_strand_number, __pyx_t_8) < 0) __PYX_ERR(0, 299, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_strand_number, __pyx_t_8) < 0) __PYX_ERR(0, 303, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":282
+  /* "teacoder/encodingpack/dna_seq.pyx":286
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
@@ -12023,7 +12023,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_2shrink_dna
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":305
+/* "teacoder/encodingpack/dna_seq.pyx":309
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
@@ -12096,33 +12096,33 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 305, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 309, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_filename);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 305, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 309, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dnafilename);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 305, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 309, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_indent);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 305, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 309, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode_file") < 0)) __PYX_ERR(0, 305, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode_file") < 0)) __PYX_ERR(0, 309, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -12144,7 +12144,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("encode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 305, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("encode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 309, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12200,7 +12200,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("encode_file", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":310
+  /* "teacoder/encodingpack/dna_seq.pyx":314
  *                     indent=0):
  * 
  *         with Timer("Read Data"):             # <<<<<<<<<<<<<<
@@ -12208,7 +12208,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
  *             # with open(filename, "rb") as f:
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 310, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 314, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -12228,13 +12228,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Read_Data};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 310, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 314, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 310, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 314, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 310, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 314, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -12254,7 +12254,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 310, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 314, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -12270,32 +12270,32 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":311
+          /* "teacoder/encodingpack/dna_seq.pyx":315
  * 
  *         with Timer("Read Data"):
  *             data = Read01toBigNum(filename, blocksize=self.block_len).readAll()             # <<<<<<<<<<<<<<
  *             # with open(filename, "rb") as f:
  *             #     data = f.read()
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Read01toBigNum); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 311, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Read01toBigNum); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = PyTuple_New(1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 311, __pyx_L7_error)
+          __pyx_t_3 = PyTuple_New(1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_INCREF(__pyx_v_filename);
           __Pyx_GIVEREF(__pyx_v_filename);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_v_filename)) __PYX_ERR(0, 311, __pyx_L7_error);
-          __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 311, __pyx_L7_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_v_filename)) __PYX_ERR(0, 315, __pyx_L7_error);
+          __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 311, __pyx_L7_error)
+          __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_10);
-          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_blocksize, __pyx_t_10) < 0) __PYX_ERR(0, 311, __pyx_L7_error)
+          if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_blocksize, __pyx_t_10) < 0) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 311, __pyx_L7_error)
+          __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_3, __pyx_t_6); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_readAll); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 311, __pyx_L7_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_readAll); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 315, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_6);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
           __pyx_t_10 = NULL;
@@ -12316,14 +12316,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
             PyObject *__pyx_callargs[2] = {__pyx_t_10, NULL};
             __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 311, __pyx_L7_error)
+            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 315, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           }
           __pyx_v_data = __pyx_t_1;
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":310
+          /* "teacoder/encodingpack/dna_seq.pyx":314
  *                     indent=0):
  * 
  *         with Timer("Read Data"):             # <<<<<<<<<<<<<<
@@ -12343,20 +12343,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_10) < 0) __PYX_ERR(0, 310, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_10) < 0) __PYX_ERR(0, 314, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_10);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_10); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 310, __pyx_L9_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_10); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 314, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_11 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 310, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 314, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_11);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_11);
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 310, __pyx_L9_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 314, __pyx_L9_except_error)
           __pyx_t_13 = (!__pyx_t_12);
           if (unlikely(__pyx_t_13)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -12364,7 +12364,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
             __Pyx_XGIVEREF(__pyx_t_10);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_6, __pyx_t_10);
             __pyx_t_1 = 0; __pyx_t_6 = 0; __pyx_t_10 = 0; 
-            __PYX_ERR(0, 310, __pyx_L9_except_error)
+            __PYX_ERR(0, 314, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -12390,7 +12390,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 310, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 314, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -12405,16 +12405,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
     __pyx_L16:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":321
+  /* "teacoder/encodingpack/dna_seq.pyx":325
  *             # print(data)
  * 
  *         list_file = self.encode(data)             # <<<<<<<<<<<<<<
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  */
-  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_encode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 321, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_encode); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 325, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
-  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 321, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 325, __pyx_L1_error) }
   __pyx_t_1 = NULL;
   __pyx_t_4 = 0;
   #if CYTHON_UNPACK_METHODS
@@ -12433,51 +12433,51 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_data};
     __pyx_t_10 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 321, __pyx_L1_error)
+    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 325, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   }
   __pyx_v_list_file = __pyx_t_10;
   __pyx_t_10 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":322
+  /* "teacoder/encodingpack/dna_seq.pyx":326
  * 
  *         list_file = self.encode(data)
  *         print("# strands: ", len(list_file))             # <<<<<<<<<<<<<<
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  */
-  __pyx_t_14 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 322, __pyx_L1_error)
-  __pyx_t_10 = PyInt_FromSsize_t(__pyx_t_14); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 322, __pyx_L1_error)
+  __pyx_t_14 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 326, __pyx_L1_error)
+  __pyx_t_10 = PyInt_FromSsize_t(__pyx_t_14); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
-  __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 322, __pyx_L1_error)
+  __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_INCREF(__pyx_kp_s_strands);
   __Pyx_GIVEREF(__pyx_kp_s_strands);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_kp_s_strands)) __PYX_ERR(0, 322, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_kp_s_strands)) __PYX_ERR(0, 326, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_10);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_t_10)) __PYX_ERR(0, 322, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_t_10)) __PYX_ERR(0, 326, __pyx_L1_error);
   __pyx_t_10 = 0;
-  __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 322, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_print, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 326, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":323
+  /* "teacoder/encodingpack/dna_seq.pyx":327
  *         list_file = self.encode(data)
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)             # <<<<<<<<<<<<<<
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:
  */
-  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 323, __pyx_L1_error)
+  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 327, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_10);
-  __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_10); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 323, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_10); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 327, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":324
+  /* "teacoder/encodingpack/dna_seq.pyx":328
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  *         with Timer("Store DNA"):             # <<<<<<<<<<<<<<
@@ -12485,7 +12485,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
  *                 json.dump(list_file, f, indent=indent)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_Timer); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 324, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_Timer); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 328, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -12505,13 +12505,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_Store_DNA};
       __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_10, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 324, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 328, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 324, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 328, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 324, __pyx_L17_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 328, __pyx_L17_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -12531,7 +12531,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_10 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 324, __pyx_L17_error)
+      if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 328, __pyx_L17_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -12547,7 +12547,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":325
+          /* "teacoder/encodingpack/dna_seq.pyx":329
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:             # <<<<<<<<<<<<<<
@@ -12555,20 +12555,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
  * 
  */
           /*with:*/ {
-            __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 325, __pyx_L21_error)
+            __pyx_t_6 = PyTuple_New(2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 329, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_INCREF(__pyx_v_dnafilename);
             __Pyx_GIVEREF(__pyx_v_dnafilename);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_v_dnafilename)) __PYX_ERR(0, 325, __pyx_L21_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 0, __pyx_v_dnafilename)) __PYX_ERR(0, 329, __pyx_L21_error);
             __Pyx_INCREF(__pyx_n_s_w);
             __Pyx_GIVEREF(__pyx_n_s_w);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_n_s_w)) __PYX_ERR(0, 325, __pyx_L21_error);
-            __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_open, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 325, __pyx_L21_error)
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_6, 1, __pyx_n_s_w)) __PYX_ERR(0, 329, __pyx_L21_error);
+            __pyx_t_10 = __Pyx_PyObject_Call(__pyx_builtin_open, __pyx_t_6, NULL); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 329, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_10);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __pyx_t_11 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 325, __pyx_L21_error)
+            __pyx_t_11 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 329, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_11);
-            __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 325, __pyx_L27_error)
+            __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_10, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 329, __pyx_L27_error)
             __Pyx_GOTREF(__pyx_t_1);
             __pyx_t_3 = NULL;
             __pyx_t_4 = 0;
@@ -12588,7 +12588,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
               PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
               __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 325, __pyx_L27_error)
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 329, __pyx_L27_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             }
@@ -12607,37 +12607,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
                   __pyx_v_f = __pyx_t_1;
                   __pyx_t_1 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":326
+                  /* "teacoder/encodingpack/dna_seq.pyx":330
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:
  *                 json.dump(list_file, f, indent=indent)             # <<<<<<<<<<<<<<
  * 
  *     def sub_encode(self, dataEC, return_list, j):
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L31_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_dump); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 326, __pyx_L31_error)
+                  __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_dump); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 330, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_10);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-                  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 326, __pyx_L31_error)
+                  __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_1);
                   __Pyx_INCREF(__pyx_v_list_file);
                   __Pyx_GIVEREF(__pyx_v_list_file);
-                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_list_file)) __PYX_ERR(0, 326, __pyx_L31_error);
+                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_list_file)) __PYX_ERR(0, 330, __pyx_L31_error);
                   __Pyx_INCREF(__pyx_v_f);
                   __Pyx_GIVEREF(__pyx_v_f);
-                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_f)) __PYX_ERR(0, 326, __pyx_L31_error);
-                  __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 326, __pyx_L31_error)
+                  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_v_f)) __PYX_ERR(0, 330, __pyx_L31_error);
+                  __pyx_t_6 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 330, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_6);
-                  if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_indent, __pyx_v_indent) < 0) __PYX_ERR(0, 326, __pyx_L31_error)
-                  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_1, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 326, __pyx_L31_error)
+                  if (PyDict_SetItem(__pyx_t_6, __pyx_n_s_indent, __pyx_v_indent) < 0) __PYX_ERR(0, 330, __pyx_L31_error)
+                  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_1, __pyx_t_6); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 330, __pyx_L31_error)
                   __Pyx_GOTREF(__pyx_t_3);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
                   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":325
+                  /* "teacoder/encodingpack/dna_seq.pyx":329
  *         print(self.strand_number)
  *         with Timer("Store DNA"):
  *             with open(dnafilename, "w") as f:             # <<<<<<<<<<<<<<
@@ -12657,20 +12657,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 325, __pyx_L33_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_6, &__pyx_t_1) < 0) __PYX_ERR(0, 329, __pyx_L33_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_6);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_10 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 325, __pyx_L33_except_error)
+                  __pyx_t_10 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_6, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 329, __pyx_L33_except_error)
                   __Pyx_GOTREF(__pyx_t_10);
                   __pyx_t_18 = __Pyx_PyObject_Call(__pyx_t_11, __pyx_t_10, NULL);
                   __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 325, __pyx_L33_except_error)
+                  if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 329, __pyx_L33_except_error)
                   __Pyx_GOTREF(__pyx_t_18);
                   __pyx_t_13 = __Pyx_PyObject_IsTrue(__pyx_t_18);
                   __Pyx_DECREF(__pyx_t_18); __pyx_t_18 = 0;
-                  if (__pyx_t_13 < 0) __PYX_ERR(0, 325, __pyx_L33_except_error)
+                  if (__pyx_t_13 < 0) __PYX_ERR(0, 329, __pyx_L33_except_error)
                   __pyx_t_12 = (!__pyx_t_13);
                   if (unlikely(__pyx_t_12)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -12678,7 +12678,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_6, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_6 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 325, __pyx_L33_except_error)
+                    __PYX_ERR(0, 329, __pyx_L33_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -12704,7 +12704,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
                 if (__pyx_t_11) {
                   __pyx_t_17 = __Pyx_PyObject_Call(__pyx_t_11, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-                  if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 325, __pyx_L21_error)
+                  if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 329, __pyx_L21_error)
                   __Pyx_GOTREF(__pyx_t_17);
                   __Pyx_DECREF(__pyx_t_17); __pyx_t_17 = 0;
                 }
@@ -12719,7 +12719,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
             __pyx_L40:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":324
+          /* "teacoder/encodingpack/dna_seq.pyx":328
  *         print("# strands: ", len(list_file))
  *         print(self.strand_number)
  *         with Timer("Store DNA"):             # <<<<<<<<<<<<<<
@@ -12739,20 +12739,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.encode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_3) < 0) __PYX_ERR(0, 324, __pyx_L23_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_6, &__pyx_t_3) < 0) __PYX_ERR(0, 328, __pyx_L23_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_6);
           __Pyx_XGOTREF(__pyx_t_3);
-          __pyx_t_10 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 324, __pyx_L23_except_error)
+          __pyx_t_10 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 328, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_11 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_10, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 324, __pyx_L23_except_error)
+          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 328, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_11);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_11);
           __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 324, __pyx_L23_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 328, __pyx_L23_except_error)
           __pyx_t_13 = (!__pyx_t_12);
           if (unlikely(__pyx_t_13)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -12760,7 +12760,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
             __Pyx_XGIVEREF(__pyx_t_3);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_6, __pyx_t_3);
             __pyx_t_1 = 0; __pyx_t_6 = 0; __pyx_t_3 = 0; 
-            __PYX_ERR(0, 324, __pyx_L23_except_error)
+            __PYX_ERR(0, 328, __pyx_L23_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
@@ -12786,7 +12786,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 324, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 328, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -12801,7 +12801,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
     __pyx_L44:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":305
+  /* "teacoder/encodingpack/dna_seq.pyx":309
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
@@ -12829,7 +12829,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_4encode_fil
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":328
+/* "teacoder/encodingpack/dna_seq.pyx":332
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC, return_list, j):             # <<<<<<<<<<<<<<
@@ -12899,7 +12899,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 328, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 332, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -12907,9 +12907,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 328, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 332, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 1); __PYX_ERR(0, 328, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 1); __PYX_ERR(0, 332, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -12917,9 +12917,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 328, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 332, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 2); __PYX_ERR(0, 328, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 2); __PYX_ERR(0, 332, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
@@ -12927,14 +12927,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[3]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 328, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 332, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 3); __PYX_ERR(0, 328, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, 3); __PYX_ERR(0, 332, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_encode") < 0)) __PYX_ERR(0, 328, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_encode") < 0)) __PYX_ERR(0, 332, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
@@ -12951,7 +12951,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 328, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("sub_encode", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 332, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13004,31 +13004,31 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("sub_encode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":329
+  /* "teacoder/encodingpack/dna_seq.pyx":333
  * 
  *     def sub_encode(self, dataEC, return_list, j):
  *         list_file = []             # <<<<<<<<<<<<<<
  *         for i in range(dataEC.shape[0]):
  *             # Read data
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 329, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 333, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_list_file = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":330
+  /* "teacoder/encodingpack/dna_seq.pyx":334
  *     def sub_encode(self, dataEC, return_list, j):
  *         list_file = []
  *         for i in range(dataEC.shape[0]):             # <<<<<<<<<<<<<<
  *             # Read data
  *             Data = dataEC[i].tolist()
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_dataEC, __pyx_n_s_shape); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_dataEC, __pyx_n_s_shape); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 334, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 330, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 334, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 334, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
@@ -13036,9 +13036,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
     __pyx_t_3 = 0;
     __pyx_t_4 = NULL;
   } else {
-    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 330, __pyx_L1_error)
+    __pyx_t_3 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 334, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 330, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 334, __pyx_L1_error)
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   for (;;) {
@@ -13047,28 +13047,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 330, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 334, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 330, __pyx_L1_error)
+        __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 334, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 334, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       } else {
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 330, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 334, __pyx_L1_error)
           #endif
           if (__pyx_t_3 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 330, __pyx_L1_error)
+        __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_3); __Pyx_INCREF(__pyx_t_1); __pyx_t_3++; if (unlikely((0 < 0))) __PYX_ERR(0, 334, __pyx_L1_error)
         #else
-        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 330, __pyx_L1_error)
+        __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_3); __pyx_t_3++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 334, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_1);
         #endif
       }
@@ -13078,7 +13078,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
           if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-          else __PYX_ERR(0, 330, __pyx_L1_error)
+          else __PYX_ERR(0, 334, __pyx_L1_error)
         }
         break;
       }
@@ -13087,16 +13087,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
     __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":332
+    /* "teacoder/encodingpack/dna_seq.pyx":336
  *         for i in range(dataEC.shape[0]):
  *             # Read data
  *             Data = dataEC[i].tolist()             # <<<<<<<<<<<<<<
  * 
  *             # Add index
  */
-    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_v_i); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 332, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_v_i); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 336, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_tolist); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 332, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_tolist); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 336, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     __pyx_t_5 = NULL;
@@ -13117,42 +13117,42 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
       PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 332, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 336, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_Data, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":335
+    /* "teacoder/encodingpack/dna_seq.pyx":339
  * 
  *             # Add index
  *             DataWithIndex = safe_hash_algo.indexPut(             # <<<<<<<<<<<<<<
  *                 Data, i*num_workers+j, self.index_length)
  * 
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 335, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 339, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_indexPut); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 335, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_indexPut); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 339, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":336
+    /* "teacoder/encodingpack/dna_seq.pyx":340
  *             # Add index
  *             DataWithIndex = safe_hash_algo.indexPut(
  *                 Data, i*num_workers+j, self.index_length)             # <<<<<<<<<<<<<<
  * 
  *             # Add signature
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 336, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 340, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
-    __pyx_t_8 = PyNumber_Multiply(__pyx_v_i, __pyx_t_6); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 336, __pyx_L1_error)
+    __pyx_t_8 = PyNumber_Multiply(__pyx_v_i, __pyx_t_6); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 340, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-    __pyx_t_6 = PyNumber_Add(__pyx_t_8, __pyx_v_j); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 336, __pyx_L1_error)
+    __pyx_t_6 = PyNumber_Add(__pyx_t_8, __pyx_v_j); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 340, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 336, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 340, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __pyx_t_9 = NULL;
     __pyx_t_7 = 0;
@@ -13174,34 +13174,34 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
       __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 335, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 339, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithIndex, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":339
+    /* "teacoder/encodingpack/dna_seq.pyx":343
  * 
  *             # Add signature
  *             DataWithSig = safe_hash_algo.hashPut(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, self.hash_length)
  *             NumWithSig = unit.list_to_int(DataWithSig)
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 339, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_5, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 343, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 339, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 343, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":340
+    /* "teacoder/encodingpack/dna_seq.pyx":344
  *             # Add signature
  *             DataWithSig = safe_hash_algo.hashPut(
  *                 DataWithIndex, self.hash_length)             # <<<<<<<<<<<<<<
  *             NumWithSig = unit.list_to_int(DataWithSig)
  * 
  */
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 340, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 344, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_6 = NULL;
     __pyx_t_7 = 0;
@@ -13222,23 +13222,23 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+1-__pyx_t_7, 2+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 339, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 343, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":341
+    /* "teacoder/encodingpack/dna_seq.pyx":345
  *             DataWithSig = safe_hash_algo.hashPut(
  *                 DataWithIndex, self.hash_length)
  *             NumWithSig = unit.list_to_int(DataWithSig)             # <<<<<<<<<<<<<<
  * 
  *             # To DNA
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_n_s_unit); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 341, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_n_s_unit); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 345, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_list_to_int); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 341, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_list_to_int); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 345, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     __pyx_t_8 = NULL;
@@ -13259,26 +13259,26 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
       PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_DataWithSig};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 1+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 341, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 345, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_NumWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":344
+    /* "teacoder/encodingpack/dna_seq.pyx":348
  * 
  *             # To DNA
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)             # <<<<<<<<<<<<<<
  * 
  *             if DNA is None:
  */
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 344, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 348, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_get_strand); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 344, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_5, __pyx_n_s_get_strand); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 348, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_dna_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 344, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_dna_length); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 348, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __pyx_t_6 = NULL;
     __pyx_t_7 = 0;
@@ -13299,14 +13299,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+1-__pyx_t_7, 2+__pyx_t_7);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 344, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 348, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DNA, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":346
+    /* "teacoder/encodingpack/dna_seq.pyx":350
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)
  * 
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -13316,18 +13316,18 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
     __pyx_t_10 = (__pyx_v_DNA == Py_None);
     if (__pyx_t_10) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":347
+      /* "teacoder/encodingpack/dna_seq.pyx":351
  * 
  *             if DNA is None:
  *                 exit()             # <<<<<<<<<<<<<<
  * 
  *             list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(__pyx_builtin_exit); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 347, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_CallNoArg(__pyx_builtin_exit); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 351, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":346
+      /* "teacoder/encodingpack/dna_seq.pyx":350
  *             DNA = self.trie.get_strand(NumWithSig, self.dna_length)
  * 
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -13336,34 +13336,34 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":349
+    /* "teacoder/encodingpack/dna_seq.pyx":353
  *                 exit()
  * 
  *             list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)             # <<<<<<<<<<<<<<
  *         return_list.put(list_file)
  * 
  */
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_1 = PyNumber_Add(__pyx_t_8, __pyx_v_DNA); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_1 = PyNumber_Add(__pyx_t_8, __pyx_v_DNA); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = PyNumber_Add(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_8 = PyNumber_Add(__pyx_t_1, __pyx_t_5); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-    __pyx_t_11 = __Pyx_PyList_Append(__pyx_v_list_file, __pyx_t_8); if (unlikely(__pyx_t_11 == ((int)-1))) __PYX_ERR(0, 349, __pyx_L1_error)
+    __pyx_t_11 = __Pyx_PyList_Append(__pyx_v_list_file, __pyx_t_8); if (unlikely(__pyx_t_11 == ((int)-1))) __PYX_ERR(0, 353, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":330
+    /* "teacoder/encodingpack/dna_seq.pyx":334
  *     def sub_encode(self, dataEC, return_list, j):
  *         list_file = []
  *         for i in range(dataEC.shape[0]):             # <<<<<<<<<<<<<<
@@ -13373,14 +13373,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":350
+  /* "teacoder/encodingpack/dna_seq.pyx":354
  * 
  *             list_file.append(self.trie.primer_l + DNA + self.trie.primer_r)
  *         return_list.put(list_file)             # <<<<<<<<<<<<<<
  * 
  *     def encode(self, binaryData):
  */
-  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_return_list, __pyx_n_s_put); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 350, __pyx_L1_error)
+  __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_return_list, __pyx_n_s_put); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 354, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __pyx_t_5 = NULL;
   __pyx_t_7 = 0;
@@ -13400,13 +13400,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
     PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_v_list_file};
     __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+1-__pyx_t_7, 1+__pyx_t_7);
     __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 350, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 354, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
   }
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":328
+  /* "teacoder/encodingpack/dna_seq.pyx":332
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC, return_list, j):             # <<<<<<<<<<<<<<
@@ -13439,12 +13439,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_6sub_encode
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":352
+/* "teacoder/encodingpack/dna_seq.pyx":356
  *         return_list.put(list_file)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
- *         # Erasure code
+ *         #StartProfiler("output.prof")
  */
 
 /* Python wrapper */
@@ -13503,7 +13503,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 352, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 356, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -13511,14 +13511,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 352, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 356, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, 1); __PYX_ERR(0, 352, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, 1); __PYX_ERR(0, 356, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode") < 0)) __PYX_ERR(0, 352, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "encode") < 0)) __PYX_ERR(0, 356, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
@@ -13531,7 +13531,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 352, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("encode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 356, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13589,7 +13589,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("encode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":355
+  /* "teacoder/encodingpack/dna_seq.pyx":361
  * 
  *         # Erasure code
  *         with Timer("Erasure Coding"):             # <<<<<<<<<<<<<<
@@ -13597,7 +13597,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
  * 
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 355, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 361, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -13617,13 +13617,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Erasure_Coding};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 355, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 361, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 355, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 361, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 355, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 361, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -13643,7 +13643,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 355, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 361, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -13659,16 +13659,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":356
+          /* "teacoder/encodingpack/dna_seq.pyx":362
  *         # Erasure code
  *         with Timer("Erasure Coding"):
  *             dataEC = self.ec.encode(binaryData)             # <<<<<<<<<<<<<<
  * 
  *         list_file = []
  */
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 356, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 362, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 356, __pyx_L7_error)
+          __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 362, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __pyx_t_2 = NULL;
@@ -13689,14 +13689,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
             PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_binaryData};
             __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 356, __pyx_L7_error)
+            if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 362, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
           }
           __pyx_v_dataEC = __pyx_t_1;
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":355
+          /* "teacoder/encodingpack/dna_seq.pyx":361
  * 
  *         # Erasure code
  *         with Timer("Erasure Coding"):             # <<<<<<<<<<<<<<
@@ -13715,20 +13715,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.encode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 355, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 361, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_2);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 355, __pyx_L9_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 361, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 355, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 361, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_11 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_11 < 0) __PYX_ERR(0, 355, __pyx_L9_except_error)
+          if (__pyx_t_11 < 0) __PYX_ERR(0, 361, __pyx_L9_except_error)
           __pyx_t_12 = (!__pyx_t_11);
           if (unlikely(__pyx_t_12)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -13736,7 +13736,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
             __Pyx_XGIVEREF(__pyx_t_2);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_3, __pyx_t_2);
             __pyx_t_1 = 0; __pyx_t_3 = 0; __pyx_t_2 = 0; 
-            __PYX_ERR(0, 355, __pyx_L9_except_error)
+            __PYX_ERR(0, 361, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -13762,7 +13762,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 355, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 361, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -13777,19 +13777,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
     __pyx_L16:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":358
+  /* "teacoder/encodingpack/dna_seq.pyx":364
  *             dataEC = self.ec.encode(binaryData)
  * 
  *         list_file = []             # <<<<<<<<<<<<<<
  * 
  *         with Timer("DNA Generation"):
  */
-  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 358, __pyx_L1_error)
+  __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 364, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_list_file = ((PyObject*)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":360
+  /* "teacoder/encodingpack/dna_seq.pyx":366
  *         list_file = []
  * 
  *         with Timer("DNA Generation"):             # <<<<<<<<<<<<<<
@@ -13797,7 +13797,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
  *             my_process = []
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_Timer); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 360, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_Timer); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -13817,13 +13817,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_DNA_Generation};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 360, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 366, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 360, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 366, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 360, __pyx_L17_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 366, __pyx_L17_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -13843,7 +13843,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 360, __pyx_L17_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L17_error)
       __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -13859,288 +13859,36 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":361
+          /* "teacoder/encodingpack/dna_seq.pyx":367
  * 
  *         with Timer("DNA Generation"):
  *             my_argv = []             # <<<<<<<<<<<<<<
  *             my_process = []
  *             for i in range(num_workers):
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 361, __pyx_L21_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 367, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_argv = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":362
+          /* "teacoder/encodingpack/dna_seq.pyx":368
  *         with Timer("DNA Generation"):
  *             my_argv = []
  *             my_process = []             # <<<<<<<<<<<<<<
  *             for i in range(num_workers):
  *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 362, __pyx_L21_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 368, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_process = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":363
- *             my_argv = []
- *             my_process = []
- *             for i in range(num_workers):             # <<<<<<<<<<<<<<
- *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
- *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
- */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 363, __pyx_L21_error)
-          __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 363, __pyx_L21_error)
-          __Pyx_GOTREF(__pyx_t_3);
-          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
-            __pyx_t_2 = __pyx_t_3; __Pyx_INCREF(__pyx_t_2);
-            __pyx_t_13 = 0;
-            __pyx_t_14 = NULL;
-          } else {
-            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 363, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 363, __pyx_L21_error)
-          }
-          __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          for (;;) {
-            if (likely(!__pyx_t_14)) {
-              if (likely(PyList_CheckExact(__pyx_t_2))) {
-                {
-                  Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
-                  #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 363, __pyx_L21_error)
-                  #endif
-                  if (__pyx_t_13 >= __pyx_temp) break;
-                }
-                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 363, __pyx_L21_error)
-                #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 363, __pyx_L21_error)
-                __Pyx_GOTREF(__pyx_t_3);
-                #endif
-              } else {
-                {
-                  Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
-                  #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 363, __pyx_L21_error)
-                  #endif
-                  if (__pyx_t_13 >= __pyx_temp) break;
-                }
-                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 363, __pyx_L21_error)
-                #else
-                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 363, __pyx_L21_error)
-                __Pyx_GOTREF(__pyx_t_3);
-                #endif
-              }
-            } else {
-              __pyx_t_3 = __pyx_t_14(__pyx_t_2);
-              if (unlikely(!__pyx_t_3)) {
-                PyObject* exc_type = PyErr_Occurred();
-                if (exc_type) {
-                  if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 363, __pyx_L21_error)
-                }
-                break;
-              }
-              __Pyx_GOTREF(__pyx_t_3);
-            }
-            __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_3);
-            __pyx_t_3 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":364
- *             my_process = []
- *             for i in range(num_workers):
- *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])             # <<<<<<<<<<<<<<
- *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
- *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
- */
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_6);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_v_dataEC)) { __Pyx_RaiseUnboundLocalError("dataEC"); __PYX_ERR(0, 364, __pyx_L21_error) }
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_15 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_t_15); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_15 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (unlikely(PyMethod_Check(__pyx_t_6))) {
-              __pyx_t_15 = PyMethod_GET_SELF(__pyx_t_6);
-              if (likely(__pyx_t_15)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_6);
-                __Pyx_INCREF(__pyx_t_15);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_6, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_15, __pyx_t_1};
-              __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-              __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 364, __pyx_L21_error)
-              __Pyx_GOTREF(__pyx_t_3);
-              __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            }
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Queue); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (unlikely(PyMethod_Check(__pyx_t_15))) {
-              __pyx_t_1 = PyMethod_GET_SELF(__pyx_t_15);
-              if (likely(__pyx_t_1)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_15);
-                __Pyx_INCREF(__pyx_t_1);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_15, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
-              __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_15, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 364, __pyx_L21_error)
-              __Pyx_GOTREF(__pyx_t_6);
-              __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            }
-            __pyx_t_15 = PyList_New(3); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __Pyx_GIVEREF(__pyx_t_3);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 0, __pyx_t_3)) __PYX_ERR(0, 364, __pyx_L21_error);
-            __Pyx_GIVEREF(__pyx_t_6);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 1, __pyx_t_6)) __PYX_ERR(0, 364, __pyx_L21_error);
-            __Pyx_INCREF(__pyx_v_i);
-            __Pyx_GIVEREF(__pyx_v_i);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 2, __pyx_v_i)) __PYX_ERR(0, 364, __pyx_L21_error);
-            __pyx_t_3 = 0;
-            __pyx_t_6 = 0;
-            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_15); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 364, __pyx_L21_error)
-            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":366
- *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
- *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
- *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )             # <<<<<<<<<<<<<<
- *                 my_process[i].start()
- * 
- */
-            __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_Process); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_6);
-            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_15 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_target, __pyx_t_3) < 0) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_17 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_17);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_18 = __Pyx_GetItemInt(__pyx_t_3, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_18);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = PyTuple_New(3); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_GIVEREF(__pyx_t_1);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(0, 366, __pyx_L21_error);
-            __Pyx_GIVEREF(__pyx_t_17);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_17)) __PYX_ERR(0, 366, __pyx_L21_error);
-            __Pyx_GIVEREF(__pyx_t_18);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 2, __pyx_t_18)) __PYX_ERR(0, 366, __pyx_L21_error);
-            __pyx_t_1 = 0;
-            __pyx_t_17 = 0;
-            __pyx_t_18 = 0;
-            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_args, __pyx_t_3) < 0) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_empty_tuple, __pyx_t_15); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 366, __pyx_L21_error)
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":367
- *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
- *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
- *                 my_process[i].start()             # <<<<<<<<<<<<<<
- * 
- *             for i in range(num_workers):
- */
-            __pyx_t_15 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 367, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_15);
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 367, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_6);
-            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
-            __pyx_t_15 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (likely(PyMethod_Check(__pyx_t_6))) {
-              __pyx_t_15 = PyMethod_GET_SELF(__pyx_t_6);
-              if (likely(__pyx_t_15)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_6);
-                __Pyx_INCREF(__pyx_t_15);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_6, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
-              __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 367, __pyx_L21_error)
-              __Pyx_GOTREF(__pyx_t_3);
-              __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            }
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":363
- *             my_argv = []
- *             my_process = []
- *             for i in range(num_workers):             # <<<<<<<<<<<<<<
- *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
- *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
- */
-          }
-          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-
           /* "teacoder/encodingpack/dna_seq.pyx":369
- *                 my_process[i].start()
- * 
+ *             my_argv = []
+ *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
- *                 list_file.extend(my_argv[i][1].get())
- *                 # print("getok")
+ *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
+ *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
  */
           __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 369, __pyx_L21_error)
           __Pyx_GOTREF(__pyx_t_2);
@@ -14204,18 +13952,153 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
             __pyx_t_3 = 0;
 
             /* "teacoder/encodingpack/dna_seq.pyx":370
+ *             my_process = []
+ *             for i in range(num_workers):
+ *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])             # <<<<<<<<<<<<<<
+ *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+ *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
+ */
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_6);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            if (unlikely(!__pyx_v_dataEC)) { __Pyx_RaiseUnboundLocalError("dataEC"); __PYX_ERR(0, 370, __pyx_L21_error) }
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __pyx_t_15 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_dataEC, __pyx_t_15); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+            __pyx_t_15 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (unlikely(PyMethod_Check(__pyx_t_6))) {
+              __pyx_t_15 = PyMethod_GET_SELF(__pyx_t_6);
+              if (likely(__pyx_t_15)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_6);
+                __Pyx_INCREF(__pyx_t_15);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_6, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_15, __pyx_t_1};
+              __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
+              __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 370, __pyx_L21_error)
+              __Pyx_GOTREF(__pyx_t_3);
+              __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+            }
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_Queue); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __pyx_t_1 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (unlikely(PyMethod_Check(__pyx_t_15))) {
+              __pyx_t_1 = PyMethod_GET_SELF(__pyx_t_15);
+              if (likely(__pyx_t_1)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_15);
+                __Pyx_INCREF(__pyx_t_1);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_15, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_1, NULL};
+              __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_15, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
+              if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 370, __pyx_L21_error)
+              __Pyx_GOTREF(__pyx_t_6);
+              __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+            }
+            __pyx_t_15 = PyList_New(3); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __Pyx_GIVEREF(__pyx_t_3);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 0, __pyx_t_3)) __PYX_ERR(0, 370, __pyx_L21_error);
+            __Pyx_GIVEREF(__pyx_t_6);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 1, __pyx_t_6)) __PYX_ERR(0, 370, __pyx_L21_error);
+            __Pyx_INCREF(__pyx_v_i);
+            __Pyx_GIVEREF(__pyx_v_i);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_15, 2, __pyx_v_i)) __PYX_ERR(0, 370, __pyx_L21_error);
+            __pyx_t_3 = 0;
+            __pyx_t_6 = 0;
+            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_15); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 370, __pyx_L21_error)
+            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":372
+ *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
+ *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+ *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )             # <<<<<<<<<<<<<<
+ *                 my_process[i].start()
+ * 
+ */
+            __Pyx_GetModuleGlobalName(__pyx_t_15, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_Process); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_6);
+            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+            __pyx_t_15 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_encode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_target, __pyx_t_3) < 0) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_17 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_17)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_17);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_18 = __Pyx_GetItemInt(__pyx_t_3, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_18);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = PyTuple_New(3); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_GIVEREF(__pyx_t_1);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(0, 372, __pyx_L21_error);
+            __Pyx_GIVEREF(__pyx_t_17);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_17)) __PYX_ERR(0, 372, __pyx_L21_error);
+            __Pyx_GIVEREF(__pyx_t_18);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 2, __pyx_t_18)) __PYX_ERR(0, 372, __pyx_L21_error);
+            __pyx_t_1 = 0;
+            __pyx_t_17 = 0;
+            __pyx_t_18 = 0;
+            if (PyDict_SetItem(__pyx_t_15, __pyx_n_s_args, __pyx_t_3) < 0) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_6, __pyx_empty_tuple, __pyx_t_15); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+            __pyx_t_16 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 372, __pyx_L21_error)
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":373
+ *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+ *                 my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1], my_argv[i][2]) ) )
+ *                 my_process[i].start()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(num_workers):
- *                 list_file.extend(my_argv[i][1].get())             # <<<<<<<<<<<<<<
- *                 # print("getok")
- *                 my_process[i].join()
  */
-            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 370, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_15 = __Pyx_GetItemInt(__pyx_t_6, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 373, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
-            __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 370, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 373, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             __pyx_t_15 = NULL;
@@ -14236,23 +14119,140 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 370, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 373, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             }
-            __pyx_t_16 = __Pyx_PyList_Extend(__pyx_v_list_file, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 370, __pyx_L21_error)
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":372
+            /* "teacoder/encodingpack/dna_seq.pyx":369
+ *             my_argv = []
+ *             my_process = []
+ *             for i in range(num_workers):             # <<<<<<<<<<<<<<
+ *                 my_argv.append([ np.array(dataEC[i::num_workers]), multiprocessing.Queue(), i ])
+ *                 # my_argv.append([ np.array(dataEC[i::num_workers]), [], i ])
+ */
+          }
+          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
+          /* "teacoder/encodingpack/dna_seq.pyx":375
+ *                 my_process[i].start()
+ * 
+ *             for i in range(num_workers):             # <<<<<<<<<<<<<<
+ *                 list_file.extend(my_argv[i][1].get())
+ *                 # print("getok")
+ */
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 375, __pyx_L21_error)
+          __Pyx_GOTREF(__pyx_t_2);
+          __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 375, __pyx_L21_error)
+          __Pyx_GOTREF(__pyx_t_3);
+          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+          if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
+            __pyx_t_2 = __pyx_t_3; __Pyx_INCREF(__pyx_t_2);
+            __pyx_t_13 = 0;
+            __pyx_t_14 = NULL;
+          } else {
+            __pyx_t_13 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 375, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_2);
+            __pyx_t_14 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 375, __pyx_L21_error)
+          }
+          __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+          for (;;) {
+            if (likely(!__pyx_t_14)) {
+              if (likely(PyList_CheckExact(__pyx_t_2))) {
+                {
+                  Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
+                  #if !CYTHON_ASSUME_SAFE_MACROS
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 375, __pyx_L21_error)
+                  #endif
+                  if (__pyx_t_13 >= __pyx_temp) break;
+                }
+                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                __pyx_t_3 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 375, __pyx_L21_error)
+                #else
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 375, __pyx_L21_error)
+                __Pyx_GOTREF(__pyx_t_3);
+                #endif
+              } else {
+                {
+                  Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
+                  #if !CYTHON_ASSUME_SAFE_MACROS
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 375, __pyx_L21_error)
+                  #endif
+                  if (__pyx_t_13 >= __pyx_temp) break;
+                }
+                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_13); __Pyx_INCREF(__pyx_t_3); __pyx_t_13++; if (unlikely((0 < 0))) __PYX_ERR(0, 375, __pyx_L21_error)
+                #else
+                __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_13); __pyx_t_13++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 375, __pyx_L21_error)
+                __Pyx_GOTREF(__pyx_t_3);
+                #endif
+              }
+            } else {
+              __pyx_t_3 = __pyx_t_14(__pyx_t_2);
+              if (unlikely(!__pyx_t_3)) {
+                PyObject* exc_type = PyErr_Occurred();
+                if (exc_type) {
+                  if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
+                  else __PYX_ERR(0, 375, __pyx_L21_error)
+                }
+                break;
+              }
+              __Pyx_GOTREF(__pyx_t_3);
+            }
+            __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_3);
+            __pyx_t_3 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":376
+ * 
+ *             for i in range(num_workers):
+ *                 list_file.extend(my_argv[i][1].get())             # <<<<<<<<<<<<<<
+ *                 # print("getok")
+ *                 my_process[i].join()
+ */
+            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 376, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_6);
+            __pyx_t_15 = __Pyx_GetItemInt(__pyx_t_6, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 376, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_15);
+            __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_15, __pyx_n_s_get); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 376, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_6);
+            __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+            __pyx_t_15 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (likely(PyMethod_Check(__pyx_t_6))) {
+              __pyx_t_15 = PyMethod_GET_SELF(__pyx_t_6);
+              if (likely(__pyx_t_15)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_6);
+                __Pyx_INCREF(__pyx_t_15);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_6, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_15, NULL};
+              __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_15); __pyx_t_15 = 0;
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 376, __pyx_L21_error)
+              __Pyx_GOTREF(__pyx_t_3);
+              __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
+            }
+            __pyx_t_16 = __Pyx_PyList_Extend(__pyx_v_list_file, __pyx_t_3); if (unlikely(__pyx_t_16 == ((int)-1))) __PYX_ERR(0, 376, __pyx_L21_error)
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":378
  *                 list_file.extend(my_argv[i][1].get())
  *                 # print("getok")
  *                 my_process[i].join()             # <<<<<<<<<<<<<<
  * 
- *         return list_file
+ *         #StopProfiler()
  */
-            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 378, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_join); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 372, __pyx_L21_error)
+            __pyx_t_15 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_join); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 378, __pyx_L21_error)
             __Pyx_GOTREF(__pyx_t_15);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __pyx_t_6 = NULL;
@@ -14273,13 +14273,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_15, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 372, __pyx_L21_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 378, __pyx_L21_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
             }
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":369
+            /* "teacoder/encodingpack/dna_seq.pyx":375
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -14289,7 +14289,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":360
+          /* "teacoder/encodingpack/dna_seq.pyx":366
  *         list_file = []
  * 
  *         with Timer("DNA Generation"):             # <<<<<<<<<<<<<<
@@ -14311,20 +14311,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.encode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_3, &__pyx_t_15) < 0) __PYX_ERR(0, 360, __pyx_L23_except_error)
+          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_3, &__pyx_t_15) < 0) __PYX_ERR(0, 366, __pyx_L23_except_error)
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_15);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_3, __pyx_t_15); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 360, __pyx_L23_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_3, __pyx_t_15); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 366, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 360, __pyx_L23_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 366, __pyx_L23_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_12 < 0) __PYX_ERR(0, 360, __pyx_L23_except_error)
+          if (__pyx_t_12 < 0) __PYX_ERR(0, 366, __pyx_L23_except_error)
           __pyx_t_11 = (!__pyx_t_12);
           if (unlikely(__pyx_t_11)) {
             __Pyx_GIVEREF(__pyx_t_2);
@@ -14332,7 +14332,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
             __Pyx_XGIVEREF(__pyx_t_15);
             __Pyx_ErrRestoreWithState(__pyx_t_2, __pyx_t_3, __pyx_t_15);
             __pyx_t_2 = 0; __pyx_t_3 = 0; __pyx_t_15 = 0; 
-            __PYX_ERR(0, 360, __pyx_L23_except_error)
+            __PYX_ERR(0, 366, __pyx_L23_except_error)
           }
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -14358,7 +14358,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 360, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 366, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -14373,8 +14373,8 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
     __pyx_L36:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":374
- *                 my_process[i].join()
+  /* "teacoder/encodingpack/dna_seq.pyx":382
+ *         #StopProfiler()
  * 
  *         return list_file             # <<<<<<<<<<<<<<
  * 
@@ -14385,12 +14385,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
   __pyx_r = __pyx_v_list_file;
   goto __pyx_L0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":352
+  /* "teacoder/encodingpack/dna_seq.pyx":356
  *         return_list.put(list_file)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
- *         # Erasure code
+ *         #StartProfiler("output.prof")
  */
 
   /* function exit code */
@@ -14415,7 +14415,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_8encode(CYT
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":376
+/* "teacoder/encodingpack/dna_seq.pyx":384
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
@@ -14488,33 +14488,33 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 376, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 384, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_filename);
           if (value) { values[1] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 376, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 384, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dnafilename);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 376, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 384, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_redun);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 376, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 384, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode_file") < 0)) __PYX_ERR(0, 376, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode_file") < 0)) __PYX_ERR(0, 384, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -14536,7 +14536,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("decode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 376, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("decode_file", 0, 1, 4, __pyx_nargs); __PYX_ERR(0, 384, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -14596,7 +14596,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("decode_file", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":379
+  /* "teacoder/encodingpack/dna_seq.pyx":387
  *                     dnafilename="data/dna.json",
  *                     redun=9999):
  *         with Timer("Read DNA"):             # <<<<<<<<<<<<<<
@@ -14604,7 +14604,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
  *                 list_file = json.load(f)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 379, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 387, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -14624,13 +14624,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_Read_DNA};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 379, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 387, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 379, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 387, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 379, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 387, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -14650,7 +14650,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 379, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 387, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -14666,7 +14666,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":380
+          /* "teacoder/encodingpack/dna_seq.pyx":388
  *                     redun=9999):
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:             # <<<<<<<<<<<<<<
@@ -14674,11 +14674,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
  *         # data = self.decode(list_file)
  */
           /*with:*/ {
-            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_dnafilename); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 380, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_open, __pyx_v_dnafilename); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 388, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 380, __pyx_L7_error)
+            __pyx_t_10 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 388, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_10);
-            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 380, __pyx_L13_error)
+            __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 388, __pyx_L13_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_6 = NULL;
             __pyx_t_4 = 0;
@@ -14698,7 +14698,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 380, __pyx_L13_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 388, __pyx_L13_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
@@ -14717,16 +14717,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                   __pyx_v_f = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":381
+                  /* "teacoder/encodingpack/dna_seq.pyx":389
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:
  *                 list_file = json.load(f)             # <<<<<<<<<<<<<<
  *         # data = self.decode(list_file)
  *         data = self.erasure_decode(list_file, redundancy=redun)
  */
-                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 381, __pyx_L17_error)
+                  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_json); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 389, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_1);
-                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 381, __pyx_L17_error)
+                  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_load); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 389, __pyx_L17_error)
                   __Pyx_GOTREF(__pyx_t_2);
                   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
                   __pyx_t_1 = NULL;
@@ -14747,14 +14747,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_f};
                     __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
                     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 381, __pyx_L17_error)
+                    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 389, __pyx_L17_error)
                     __Pyx_GOTREF(__pyx_t_3);
                     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
                   }
                   __pyx_v_list_file = __pyx_t_3;
                   __pyx_t_3 = 0;
 
-                  /* "teacoder/encodingpack/dna_seq.pyx":380
+                  /* "teacoder/encodingpack/dna_seq.pyx":388
  *                     redun=9999):
  *         with Timer("Read DNA"):
  *             with open(dnafilename) as f:             # <<<<<<<<<<<<<<
@@ -14773,20 +14773,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                 __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
                 /*except:*/ {
                   __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 380, __pyx_L19_except_error)
+                  if (__Pyx_GetException(&__pyx_t_3, &__pyx_t_2, &__pyx_t_1) < 0) __PYX_ERR(0, 388, __pyx_L19_except_error)
                   __Pyx_XGOTREF(__pyx_t_3);
                   __Pyx_XGOTREF(__pyx_t_2);
                   __Pyx_XGOTREF(__pyx_t_1);
-                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 380, __pyx_L19_except_error)
+                  __pyx_t_6 = PyTuple_Pack(3, __pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 388, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_6);
                   __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_t_6, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
                   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 380, __pyx_L19_except_error)
+                  if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 388, __pyx_L19_except_error)
                   __Pyx_GOTREF(__pyx_t_14);
                   __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_14);
                   __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-                  if (__pyx_t_15 < 0) __PYX_ERR(0, 380, __pyx_L19_except_error)
+                  if (__pyx_t_15 < 0) __PYX_ERR(0, 388, __pyx_L19_except_error)
                   __pyx_t_16 = (!__pyx_t_15);
                   if (unlikely(__pyx_t_16)) {
                     __Pyx_GIVEREF(__pyx_t_3);
@@ -14794,7 +14794,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                     __Pyx_XGIVEREF(__pyx_t_1);
                     __Pyx_ErrRestoreWithState(__pyx_t_3, __pyx_t_2, __pyx_t_1);
                     __pyx_t_3 = 0; __pyx_t_2 = 0; __pyx_t_1 = 0; 
-                    __PYX_ERR(0, 380, __pyx_L19_except_error)
+                    __PYX_ERR(0, 388, __pyx_L19_except_error)
                   }
                   __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
                   __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -14820,7 +14820,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                 if (__pyx_t_10) {
                   __pyx_t_13 = __Pyx_PyObject_Call(__pyx_t_10, __pyx_tuple_, NULL);
                   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 380, __pyx_L7_error)
+                  if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 388, __pyx_L7_error)
                   __Pyx_GOTREF(__pyx_t_13);
                   __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
                 }
@@ -14835,7 +14835,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __pyx_L26:;
           }
 
-          /* "teacoder/encodingpack/dna_seq.pyx":379
+          /* "teacoder/encodingpack/dna_seq.pyx":387
  *                     dnafilename="data/dna.json",
  *                     redun=9999):
  *         with Timer("Read DNA"):             # <<<<<<<<<<<<<<
@@ -14854,20 +14854,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_3) < 0) __PYX_ERR(0, 379, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_3) < 0) __PYX_ERR(0, 387, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_3);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 379, __pyx_L9_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 387, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 379, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 387, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_16 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_16 < 0) __PYX_ERR(0, 379, __pyx_L9_except_error)
+          if (__pyx_t_16 < 0) __PYX_ERR(0, 387, __pyx_L9_except_error)
           __pyx_t_15 = (!__pyx_t_16);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -14875,7 +14875,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __Pyx_XGIVEREF(__pyx_t_3);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_2, __pyx_t_3);
             __pyx_t_1 = 0; __pyx_t_2 = 0; __pyx_t_3 = 0; 
-            __PYX_ERR(0, 379, __pyx_L9_except_error)
+            __PYX_ERR(0, 387, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -14901,7 +14901,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 379, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 387, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -14916,25 +14916,25 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
     __pyx_L30:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":383
+  /* "teacoder/encodingpack/dna_seq.pyx":391
  *                 list_file = json.load(f)
  *         # data = self.decode(list_file)
  *         data = self.erasure_decode(list_file, redundancy=redun)             # <<<<<<<<<<<<<<
  * 
  *         with Timer("Output File"):
  */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_erasure_decode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 383, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_erasure_decode); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  if (unlikely(!__pyx_v_list_file)) { __Pyx_RaiseUnboundLocalError("list_file"); __PYX_ERR(0, 383, __pyx_L1_error) }
-  __pyx_t_2 = PyTuple_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 383, __pyx_L1_error)
+  if (unlikely(!__pyx_v_list_file)) { __Pyx_RaiseUnboundLocalError("list_file"); __PYX_ERR(0, 391, __pyx_L1_error) }
+  __pyx_t_2 = PyTuple_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(__pyx_v_list_file);
   __Pyx_GIVEREF(__pyx_v_list_file);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_v_list_file)) __PYX_ERR(0, 383, __pyx_L1_error);
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 383, __pyx_L1_error)
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_v_list_file)) __PYX_ERR(0, 391, __pyx_L1_error);
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_redundancy, __pyx_v_redun) < 0) __PYX_ERR(0, 383, __pyx_L1_error)
-  __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 383, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_redundancy, __pyx_v_redun) < 0) __PYX_ERR(0, 391, __pyx_L1_error)
+  __pyx_t_6 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_6);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -14942,7 +14942,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
   __pyx_v_data = __pyx_t_6;
   __pyx_t_6 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":385
+  /* "teacoder/encodingpack/dna_seq.pyx":393
  *         data = self.erasure_decode(list_file, redundancy=redun)
  * 
  *         with Timer("Output File"):             # <<<<<<<<<<<<<<
@@ -14950,7 +14950,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
  *             for i in range(data.shape[0]):
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Timer); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 385, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Timer); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 393, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_2 = NULL;
     __pyx_t_4 = 0;
@@ -14970,13 +14970,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_kp_s_Output_File};
       __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 385, __pyx_L1_error)
+      if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 393, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 385, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 393, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_2 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 385, __pyx_L31_error)
+    __pyx_t_2 = __Pyx_PyObject_LookupSpecial(__pyx_t_6, __pyx_n_s_enter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 393, __pyx_L31_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -14996,7 +14996,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 385, __pyx_L31_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 393, __pyx_L31_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
@@ -15012,16 +15012,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":386
+          /* "teacoder/encodingpack/dna_seq.pyx":394
  * 
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)             # <<<<<<<<<<<<<<
  *             for i in range(data.shape[0]):
  *                 # print(bytes(map_file[i]).decode(),end="")
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Write01fromBytes); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 386, __pyx_L35_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Write01fromBytes); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 394, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 386, __pyx_L35_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 394, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_3 = NULL;
           __pyx_t_4 = 0;
@@ -15042,26 +15042,26 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 2+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 386, __pyx_L35_error)
+            if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 394, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           }
           __pyx_v_writer = __pyx_t_6;
           __pyx_t_6 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":387
+          /* "teacoder/encodingpack/dna_seq.pyx":395
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)
  *             for i in range(data.shape[0]):             # <<<<<<<<<<<<<<
  *                 # print(bytes(map_file[i]).decode(),end="")
  *                 # print(data[i])
  */
-          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_data, __pyx_n_s_shape); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 387, __pyx_L35_error)
+          __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_data, __pyx_n_s_shape); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 395, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_6);
-          __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_6, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 387, __pyx_L35_error)
+          __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_6, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 395, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 387, __pyx_L35_error)
+          __pyx_t_6 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 395, __pyx_L35_error)
           __Pyx_GOTREF(__pyx_t_6);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_6)) || PyTuple_CheckExact(__pyx_t_6)) {
@@ -15069,9 +15069,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __pyx_t_17 = 0;
             __pyx_t_18 = NULL;
           } else {
-            __pyx_t_17 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 387, __pyx_L35_error)
+            __pyx_t_17 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_6); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 395, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 387, __pyx_L35_error)
+            __pyx_t_18 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_18)) __PYX_ERR(0, 395, __pyx_L35_error)
           }
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           for (;;) {
@@ -15080,28 +15080,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 387, __pyx_L35_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 395, __pyx_L35_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_6 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 387, __pyx_L35_error)
+                __pyx_t_6 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 395, __pyx_L35_error)
                 #else
-                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 387, __pyx_L35_error)
+                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 395, __pyx_L35_error)
                 __Pyx_GOTREF(__pyx_t_6);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 387, __pyx_L35_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 395, __pyx_L35_error)
                   #endif
                   if (__pyx_t_17 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_6 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 387, __pyx_L35_error)
+                __pyx_t_6 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_17); __Pyx_INCREF(__pyx_t_6); __pyx_t_17++; if (unlikely((0 < 0))) __PYX_ERR(0, 395, __pyx_L35_error)
                 #else
-                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 387, __pyx_L35_error)
+                __pyx_t_6 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_17); __pyx_t_17++; if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 395, __pyx_L35_error)
                 __Pyx_GOTREF(__pyx_t_6);
                 #endif
               }
@@ -15111,7 +15111,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 387, __pyx_L35_error)
+                  else __PYX_ERR(0, 395, __pyx_L35_error)
                 }
                 break;
               }
@@ -15120,52 +15120,52 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_6);
             __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":390
+            /* "teacoder/encodingpack/dna_seq.pyx":398
  *                 # print(bytes(map_file[i]).decode(),end="")
  *                 # print(data[i])
  *                 datai = data[i]             # <<<<<<<<<<<<<<
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]
  */
-            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 390, __pyx_L35_error)
+            __pyx_t_6 = __Pyx_PyObject_GetItem(__pyx_v_data, __pyx_v_i); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 398, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_XDECREF_SET(__pyx_v_datai, __pyx_t_6);
             __pyx_t_6 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":392
+            /* "teacoder/encodingpack/dna_seq.pyx":400
  *                 datai = data[i]
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]             # <<<<<<<<<<<<<<
  *                 writer.writeBytes(bytes(datai))
  * 
  */
-            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 392, __pyx_L35_error)
+            __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_file_length); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 400, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 392, __pyx_L35_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 400, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_3 = PyNumber_Multiply(__pyx_v_i, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 392, __pyx_L35_error)
+            __pyx_t_3 = PyNumber_Multiply(__pyx_v_i, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 400, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = PyNumber_Subtract(__pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 392, __pyx_L35_error)
+            __pyx_t_2 = PyNumber_Subtract(__pyx_t_6, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 400, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetSlice(__pyx_v_datai, 0, 0, NULL, &__pyx_t_2, NULL, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 392, __pyx_L35_error)
+            __pyx_t_3 = __Pyx_PyObject_GetSlice(__pyx_v_datai, 0, 0, NULL, &__pyx_t_2, NULL, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 400, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
             __Pyx_DECREF_SET(__pyx_v_datai, __pyx_t_3);
             __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":393
+            /* "teacoder/encodingpack/dna_seq.pyx":401
  *                 # datai = datai[datai != 0]
  *                 datai = datai[: self.file_length - i * self.block_len]
  *                 writer.writeBytes(bytes(datai))             # <<<<<<<<<<<<<<
  * 
  *     def sub_decode(self, list_file, returnQueue):
  */
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_writer, __pyx_n_s_writeBytes); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 393, __pyx_L35_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_writer, __pyx_n_s_writeBytes); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 401, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_6 = __Pyx_PyObject_CallOneArg(((PyObject *)(&PyBytes_Type)), __pyx_v_datai); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 393, __pyx_L35_error)
+            __pyx_t_6 = __Pyx_PyObject_CallOneArg(((PyObject *)(&PyBytes_Type)), __pyx_v_datai); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 401, __pyx_L35_error)
             __Pyx_GOTREF(__pyx_t_6);
             __pyx_t_19 = NULL;
             __pyx_t_4 = 0;
@@ -15186,13 +15186,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_19); __pyx_t_19 = 0;
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 393, __pyx_L35_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 401, __pyx_L35_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
             }
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":387
+            /* "teacoder/encodingpack/dna_seq.pyx":395
  *         with Timer("Output File"):
  *             writer = Write01fromBytes(filename, self.block_len)
  *             for i in range(data.shape[0]):             # <<<<<<<<<<<<<<
@@ -15202,7 +15202,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":385
+          /* "teacoder/encodingpack/dna_seq.pyx":393
  *         data = self.erasure_decode(list_file, redundancy=redun)
  * 
  *         with Timer("Output File"):             # <<<<<<<<<<<<<<
@@ -15222,20 +15222,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.decode_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 385, __pyx_L37_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_3, &__pyx_t_2) < 0) __PYX_ERR(0, 393, __pyx_L37_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_3);
           __Pyx_XGOTREF(__pyx_t_2);
-          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 385, __pyx_L37_except_error)
+          __pyx_t_6 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_3, __pyx_t_2); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 393, __pyx_L37_except_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_10 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_6, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 385, __pyx_L37_except_error)
+          if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 393, __pyx_L37_except_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_10);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (__pyx_t_15 < 0) __PYX_ERR(0, 385, __pyx_L37_except_error)
+          if (__pyx_t_15 < 0) __PYX_ERR(0, 393, __pyx_L37_except_error)
           __pyx_t_16 = (!__pyx_t_15);
           if (unlikely(__pyx_t_16)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -15243,7 +15243,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
             __Pyx_XGIVEREF(__pyx_t_2);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_3, __pyx_t_2);
             __pyx_t_1 = 0; __pyx_t_3 = 0; __pyx_t_2 = 0; 
-            __PYX_ERR(0, 385, __pyx_L37_except_error)
+            __PYX_ERR(0, 393, __pyx_L37_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
@@ -15269,7 +15269,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 385, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 393, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -15284,7 +15284,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
     __pyx_L47:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":376
+  /* "teacoder/encodingpack/dna_seq.pyx":384
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
@@ -15315,7 +15315,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_10decode_fi
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":395
+/* "teacoder/encodingpack/dna_seq.pyx":403
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -15382,7 +15382,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 395, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 403, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -15390,9 +15390,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 395, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 403, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 1); __PYX_ERR(0, 395, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 1); __PYX_ERR(0, 403, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -15400,14 +15400,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 395, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 403, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 2); __PYX_ERR(0, 395, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, 2); __PYX_ERR(0, 403, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_decode") < 0)) __PYX_ERR(0, 395, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_decode") < 0)) __PYX_ERR(0, 403, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -15422,7 +15422,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 395, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("sub_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 403, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -15486,91 +15486,91 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("sub_decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":396
+  /* "teacoder/encodingpack/dna_seq.pyx":404
  * 
  *     def sub_decode(self, list_file, returnQueue):
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 396, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 404, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":397
+  /* "teacoder/encodingpack/dna_seq.pyx":405
  *     def sub_decode(self, list_file, returnQueue):
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 397, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 405, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":398
+  /* "teacoder/encodingpack/dna_seq.pyx":406
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  * 
  *         t = self.trie
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 398, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 406, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":400
+  /* "teacoder/encodingpack/dna_seq.pyx":408
  *         Index_length = self.index_length
  * 
  *         t = self.trie             # <<<<<<<<<<<<<<
  * 
  *         map_file = {}
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 400, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 408, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":402
+  /* "teacoder/encodingpack/dna_seq.pyx":410
  *         t = self.trie
  * 
  *         map_file = {}             # <<<<<<<<<<<<<<
  *         for i in range(len(list_file)):
  *             # Reproduce data
  */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 402, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 410, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_map_file = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":403
+  /* "teacoder/encodingpack/dna_seq.pyx":411
  * 
  *         map_file = {}
  *         for i in range(len(list_file)):             # <<<<<<<<<<<<<<
  *             # Reproduce data
  *             DNA = list_file[i]
  */
-  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 403, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 411, __pyx_L1_error)
   __pyx_t_3 = __pyx_t_2;
   for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
     __pyx_v_i = __pyx_t_4;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":405
+    /* "teacoder/encodingpack/dna_seq.pyx":413
  *         for i in range(len(list_file)):
  *             # Reproduce data
  *             DNA = list_file[i]             # <<<<<<<<<<<<<<
  *             if DNA is None:
  *                 continue
  */
-    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 405, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 413, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_DNA, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":406
+    /* "teacoder/encodingpack/dna_seq.pyx":414
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -15580,7 +15580,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
     __pyx_t_5 = (__pyx_v_DNA == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":407
+      /* "teacoder/encodingpack/dna_seq.pyx":415
  *             DNA = list_file[i]
  *             if DNA is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -15589,7 +15589,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":406
+      /* "teacoder/encodingpack/dna_seq.pyx":414
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -15598,55 +15598,55 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":411
+    /* "teacoder/encodingpack/dna_seq.pyx":419
  *             # To binary from DNA
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             NumWithSig = t.get_index(             # <<<<<<<<<<<<<<
  *                 DNA[len(self.trie.primer_l):
  *                     len(DNA)-len(self.trie.primer_r)])
  */
-    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 411, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 419, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
 
-    /* "teacoder/encodingpack/dna_seq.pyx":412
+    /* "teacoder/encodingpack/dna_seq.pyx":420
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             NumWithSig = t.get_index(
  *                 DNA[len(self.trie.primer_l):             # <<<<<<<<<<<<<<
  *                     len(DNA)-len(self.trie.primer_r)])
  *             if NumWithSig is None:
  */
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 412, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 420, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 412, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 420, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-    __pyx_t_9 = PyObject_Length(__pyx_t_8); if (unlikely(__pyx_t_9 == ((Py_ssize_t)-1))) __PYX_ERR(0, 412, __pyx_L1_error)
+    __pyx_t_9 = PyObject_Length(__pyx_t_8); if (unlikely(__pyx_t_9 == ((Py_ssize_t)-1))) __PYX_ERR(0, 420, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":413
+    /* "teacoder/encodingpack/dna_seq.pyx":421
  *             NumWithSig = t.get_index(
  *                 DNA[len(self.trie.primer_l):
  *                     len(DNA)-len(self.trie.primer_r)])             # <<<<<<<<<<<<<<
  *             if NumWithSig is None:
  *                 continue
  */
-    __pyx_t_10 = PyObject_Length(__pyx_v_DNA); if (unlikely(__pyx_t_10 == ((Py_ssize_t)-1))) __PYX_ERR(0, 413, __pyx_L1_error)
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 413, __pyx_L1_error)
+    __pyx_t_10 = PyObject_Length(__pyx_v_DNA); if (unlikely(__pyx_t_10 == ((Py_ssize_t)-1))) __PYX_ERR(0, 421, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 421, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 413, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_8, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 421, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_11 = PyObject_Length(__pyx_t_7); if (unlikely(__pyx_t_11 == ((Py_ssize_t)-1))) __PYX_ERR(0, 413, __pyx_L1_error)
+    __pyx_t_11 = PyObject_Length(__pyx_t_7); if (unlikely(__pyx_t_11 == ((Py_ssize_t)-1))) __PYX_ERR(0, 421, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":412
+    /* "teacoder/encodingpack/dna_seq.pyx":420
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             NumWithSig = t.get_index(
  *                 DNA[len(self.trie.primer_l):             # <<<<<<<<<<<<<<
  *                     len(DNA)-len(self.trie.primer_r)])
  *             if NumWithSig is None:
  */
-    __pyx_t_7 = __Pyx_PyObject_GetSlice(__pyx_v_DNA, __pyx_t_9, (__pyx_t_10 - __pyx_t_11), NULL, NULL, NULL, 1, 1, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 412, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetSlice(__pyx_v_DNA, __pyx_t_9, (__pyx_t_10 - __pyx_t_11), NULL, NULL, NULL, 1, 1, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 420, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __pyx_t_8 = NULL;
     __pyx_t_12 = 0;
@@ -15667,14 +15667,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_6, __pyx_callargs+1-__pyx_t_12, 1+__pyx_t_12);
       __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 411, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 419, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_NumWithSig, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":414
+    /* "teacoder/encodingpack/dna_seq.pyx":422
  *                 DNA[len(self.trie.primer_l):
  *                     len(DNA)-len(self.trie.primer_r)])
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -15684,7 +15684,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
     __pyx_t_5 = (__pyx_v_NumWithSig == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":415
+      /* "teacoder/encodingpack/dna_seq.pyx":423
  *                     len(DNA)-len(self.trie.primer_r)])
  *             if NumWithSig is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -15693,7 +15693,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":414
+      /* "teacoder/encodingpack/dna_seq.pyx":422
  *                 DNA[len(self.trie.primer_l):
  *                     len(DNA)-len(self.trie.primer_r)])
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -15702,7 +15702,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":416
+    /* "teacoder/encodingpack/dna_seq.pyx":424
  *             if NumWithSig is None:
  *                 continue
  *             NumWithSig = NumWithSig             # <<<<<<<<<<<<<<
@@ -15712,7 +15712,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
     __Pyx_INCREF(__pyx_v_NumWithSig);
     __Pyx_DECREF_SET(__pyx_v_NumWithSig, __pyx_v_NumWithSig);
 
-    /* "teacoder/encodingpack/dna_seq.pyx":417
+    /* "teacoder/encodingpack/dna_seq.pyx":425
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -15728,29 +15728,29 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __Pyx_XGOTREF(__pyx_t_15);
       /*try:*/ {
 
-        /* "teacoder/encodingpack/dna_seq.pyx":418
+        /* "teacoder/encodingpack/dna_seq.pyx":426
  *             NumWithSig = NumWithSig
  *             try:
  *                 DataWithSig = unit.int_to_list(             # <<<<<<<<<<<<<<
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  */
-        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_unit); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 418, __pyx_L7_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_unit); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 426, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_6);
-        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 418, __pyx_L7_error)
+        __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 426, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_7);
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":419
+        /* "teacoder/encodingpack/dna_seq.pyx":427
  *             try:
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)             # <<<<<<<<<<<<<<
  *             except OverflowError:
  *                 continue
  */
-        __pyx_t_6 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 419, __pyx_L7_error)
+        __pyx_t_6 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 427, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_6);
-        __pyx_t_8 = PyNumber_Add(__pyx_t_6, __pyx_v_Index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 419, __pyx_L7_error)
+        __pyx_t_8 = PyNumber_Add(__pyx_t_6, __pyx_v_Index_length); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 427, __pyx_L7_error)
         __Pyx_GOTREF(__pyx_t_8);
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
         __pyx_t_6 = NULL;
@@ -15772,14 +15772,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
           __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_12, 2+__pyx_t_12);
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 418, __pyx_L7_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 426, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
         __Pyx_XDECREF_SET(__pyx_v_DataWithSig, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":417
+        /* "teacoder/encodingpack/dna_seq.pyx":425
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -15797,7 +15797,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
       __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":420
+      /* "teacoder/encodingpack/dna_seq.pyx":428
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:             # <<<<<<<<<<<<<<
@@ -15807,12 +15807,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __pyx_t_12 = __Pyx_PyErr_ExceptionMatches(__pyx_builtin_OverflowError);
       if (__pyx_t_12) {
         __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.sub_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_7, &__pyx_t_8) < 0) __PYX_ERR(0, 420, __pyx_L9_except_error)
+        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_7, &__pyx_t_8) < 0) __PYX_ERR(0, 428, __pyx_L9_except_error)
         __Pyx_XGOTREF(__pyx_t_1);
         __Pyx_XGOTREF(__pyx_t_7);
         __Pyx_XGOTREF(__pyx_t_8);
 
-        /* "teacoder/encodingpack/dna_seq.pyx":421
+        /* "teacoder/encodingpack/dna_seq.pyx":429
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  *                 continue             # <<<<<<<<<<<<<<
@@ -15828,7 +15828,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       }
       goto __pyx_L9_except_error;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":417
+      /* "teacoder/encodingpack/dna_seq.pyx":425
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -15850,20 +15850,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __pyx_L14_try_end:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":423
+    /* "teacoder/encodingpack/dna_seq.pyx":431
  *                 continue
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(             # <<<<<<<<<<<<<<
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 423, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 431, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 423, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 431, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":424
+    /* "teacoder/encodingpack/dna_seq.pyx":432
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)             # <<<<<<<<<<<<<<
@@ -15888,27 +15888,27 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_7, __pyx_v_DataWithSig, __pyx_v_HashLength};
       __pyx_t_8 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_12, 2+__pyx_t_12);
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 423, __pyx_L1_error)
+      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 431, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithIndex, __pyx_t_8);
     __pyx_t_8 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":425
+    /* "teacoder/encodingpack/dna_seq.pyx":433
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 425, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 433, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 425, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 433, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":426
+    /* "teacoder/encodingpack/dna_seq.pyx":434
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)             # <<<<<<<<<<<<<<
@@ -15933,35 +15933,35 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_1, __pyx_v_DataWithIndex, __pyx_v_HashLength};
       __pyx_t_8 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_12, 2+__pyx_t_12);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 425, __pyx_L1_error)
+      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 433, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithSig2, __pyx_t_8);
     __pyx_t_8 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":427
+    /* "teacoder/encodingpack/dna_seq.pyx":435
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
  *                 list_file[i] = None
  *                 continue
  */
-    __pyx_t_8 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_8); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 427, __pyx_L1_error)
-    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_8); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 427, __pyx_L1_error)
+    __pyx_t_8 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_8); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 435, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_8); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 435, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":428
+      /* "teacoder/encodingpack/dna_seq.pyx":436
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None             # <<<<<<<<<<<<<<
  *                 continue
  * 
  */
-      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 428, __pyx_L1_error)
+      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 436, __pyx_L1_error)
 
-      /* "teacoder/encodingpack/dna_seq.pyx":429
+      /* "teacoder/encodingpack/dna_seq.pyx":437
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None
  *                 continue             # <<<<<<<<<<<<<<
@@ -15970,7 +15970,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":427
+      /* "teacoder/encodingpack/dna_seq.pyx":435
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
@@ -15979,20 +15979,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":432
+    /* "teacoder/encodingpack/dna_seq.pyx":440
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, Index_length)
  * 
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 432, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_7, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 440, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 432, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_7, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 440, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":433
+    /* "teacoder/encodingpack/dna_seq.pyx":441
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(
  *                 DataWithIndex, Index_length)             # <<<<<<<<<<<<<<
@@ -16017,7 +16017,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       PyObject *__pyx_callargs[3] = {__pyx_t_7, __pyx_v_DataWithIndex, __pyx_v_Index_length};
       __pyx_t_8 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_12, 2+__pyx_t_12);
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 432, __pyx_L1_error)
+      if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 440, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -16027,7 +16027,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       if (unlikely(size != 2)) {
         if (size > 2) __Pyx_RaiseTooManyValuesError(2);
         else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-        __PYX_ERR(0, 432, __pyx_L1_error)
+        __PYX_ERR(0, 440, __pyx_L1_error)
       }
       #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
       if (likely(PyTuple_CheckExact(sequence))) {
@@ -16040,15 +16040,15 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __Pyx_INCREF(__pyx_t_1);
       __Pyx_INCREF(__pyx_t_7);
       #else
-      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 432, __pyx_L1_error)
+      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 440, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_7 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 432, __pyx_L1_error)
+      __pyx_t_7 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 440, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
       #endif
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
     } else {
       Py_ssize_t index = -1;
-      __pyx_t_6 = PyObject_GetIter(__pyx_t_8); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 432, __pyx_L1_error)
+      __pyx_t_6 = PyObject_GetIter(__pyx_t_8); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 440, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_6);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
       __pyx_t_16 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_6);
@@ -16056,7 +16056,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __Pyx_GOTREF(__pyx_t_1);
       index = 1; __pyx_t_7 = __pyx_t_16(__pyx_t_6); if (unlikely(!__pyx_t_7)) goto __pyx_L18_unpacking_failed;
       __Pyx_GOTREF(__pyx_t_7);
-      if (__Pyx_IternextUnpackEndCheck(__pyx_t_16(__pyx_t_6), 2) < 0) __PYX_ERR(0, 432, __pyx_L1_error)
+      if (__Pyx_IternextUnpackEndCheck(__pyx_t_16(__pyx_t_6), 2) < 0) __PYX_ERR(0, 440, __pyx_L1_error)
       __pyx_t_16 = NULL;
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       goto __pyx_L19_unpacking_done;
@@ -16064,11 +16064,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
       __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
       __pyx_t_16 = NULL;
       if (__Pyx_IterFinish() == 0) __Pyx_RaiseNeedMoreValuesError(index);
-      __PYX_ERR(0, 432, __pyx_L1_error)
+      __PYX_ERR(0, 440, __pyx_L1_error)
       __pyx_L19_unpacking_done:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":432
+    /* "teacoder/encodingpack/dna_seq.pyx":440
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
@@ -16080,25 +16080,25 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
     __Pyx_XDECREF_SET(__pyx_v_Data, __pyx_t_7);
     __pyx_t_7 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":440
+    /* "teacoder/encodingpack/dna_seq.pyx":448
  *             # print(index, Data)
  *             # print()
  *             map_file[index] = Data             # <<<<<<<<<<<<<<
  *         returnQueue.put(map_file)
  * 
  */
-    if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 440, __pyx_L1_error)
+    if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 448, __pyx_L1_error)
     __pyx_L3_continue:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":441
+  /* "teacoder/encodingpack/dna_seq.pyx":449
  *             # print()
  *             map_file[index] = Data
  *         returnQueue.put(map_file)             # <<<<<<<<<<<<<<
  * 
  *     def decode(self, list_file):
  */
-  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 441, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 449, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   __pyx_t_1 = NULL;
   __pyx_t_12 = 0;
@@ -16118,13 +16118,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_map_file};
     __pyx_t_8 = __Pyx_PyObject_FastCall(__pyx_t_7, __pyx_callargs+1-__pyx_t_12, 1+__pyx_t_12);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 441, __pyx_L1_error)
+    if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 449, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   }
   __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":395
+  /* "teacoder/encodingpack/dna_seq.pyx":403
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -16160,7 +16160,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_12sub_decod
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":443
+/* "teacoder/encodingpack/dna_seq.pyx":451
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
@@ -16224,7 +16224,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 443, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 451, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -16232,14 +16232,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 443, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 451, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, 1); __PYX_ERR(0, 443, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, 1); __PYX_ERR(0, 451, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode") < 0)) __PYX_ERR(0, 443, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "decode") < 0)) __PYX_ERR(0, 451, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
@@ -16252,7 +16252,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 443, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("decode", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 451, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -16316,67 +16316,67 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":444
+  /* "teacoder/encodingpack/dna_seq.pyx":452
  * 
  *     def decode(self, list_file):
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 444, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 452, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":445
+  /* "teacoder/encodingpack/dna_seq.pyx":453
  *     def decode(self, list_file):
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 445, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 453, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":446
+  /* "teacoder/encodingpack/dna_seq.pyx":454
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  * 
  *         t = self.trie
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 446, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 454, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":448
+  /* "teacoder/encodingpack/dna_seq.pyx":456
  *         Index_length = self.index_length
  * 
  *         t = self.trie             # <<<<<<<<<<<<<<
  * 
  *         #map_file = [None]*self.strand_number
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 448, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 456, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":451
+  /* "teacoder/encodingpack/dna_seq.pyx":459
  * 
  *         #map_file = [None]*self.strand_number
  *         map_file = {}             # <<<<<<<<<<<<<<
  *         with Timer("DNA Degeneration"):
  *             my_argv = []
  */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 451, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 459, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_map_file = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":452
+  /* "teacoder/encodingpack/dna_seq.pyx":460
  *         #map_file = [None]*self.strand_number
  *         map_file = {}
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -16384,7 +16384,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
  *             my_process = []
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 452, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 460, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -16404,13 +16404,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_DNA_Degeneration};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 452, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 460, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 452, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 460, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 452, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 460, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -16430,7 +16430,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 452, __pyx_L3_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 460, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -16446,40 +16446,40 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":453
+          /* "teacoder/encodingpack/dna_seq.pyx":461
  *         map_file = {}
  *         with Timer("DNA Degeneration"):
  *             my_argv = []             # <<<<<<<<<<<<<<
  *             my_process = []
  *             for i in range(num_workers):
  */
-          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 453, __pyx_L7_error)
+          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 461, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_v_my_argv = ((PyObject*)__pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":454
+          /* "teacoder/encodingpack/dna_seq.pyx":462
  *         with Timer("DNA Degeneration"):
  *             my_argv = []
  *             my_process = []             # <<<<<<<<<<<<<<
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  */
-          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 454, __pyx_L7_error)
+          __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 462, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __pyx_v_my_process = ((PyObject*)__pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":455
+          /* "teacoder/encodingpack/dna_seq.pyx":463
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 455, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 463, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 455, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 463, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -16487,9 +16487,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 455, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 463, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 455, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 463, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -16498,28 +16498,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 455, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 463, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 455, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 463, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 455, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 463, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 455, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 463, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 455, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 463, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 455, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 463, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -16529,7 +16529,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 455, __pyx_L7_error)
+                  else __PYX_ERR(0, 463, __pyx_L7_error)
                 }
                 break;
               }
@@ -16538,24 +16538,24 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":456
+            /* "teacoder/encodingpack/dna_seq.pyx":464
  *             my_process = []
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])             # <<<<<<<<<<<<<<
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __pyx_t_6 = NULL;
@@ -16576,76 +16576,76 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 456, __pyx_L7_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 464, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
-            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 456, __pyx_L7_error)
+            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_GIVEREF(__pyx_t_2);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_2)) __PYX_ERR(0, 456, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_2)) __PYX_ERR(0, 464, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_3);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 456, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 464, __pyx_L7_error);
             __pyx_t_2 = 0;
             __pyx_t_3 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 456, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 464, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":457
+            /* "teacoder/encodingpack/dna_seq.pyx":465
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )             # <<<<<<<<<<<<<<
  *                 my_process[i].start()
  * 
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_2) < 0) __PYX_ERR(0, 457, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_2) < 0) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_2, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_2, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_2, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_2, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_14);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_2 = PyTuple_New(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_GIVEREF(__pyx_t_6);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_6)) __PYX_ERR(0, 457, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_6)) __PYX_ERR(0, 465, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_14);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_14)) __PYX_ERR(0, 457, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_14)) __PYX_ERR(0, 465, __pyx_L7_error);
             __pyx_t_6 = 0;
             __pyx_t_14 = 0;
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_2) < 0) __PYX_ERR(0, 457, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_2) < 0) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-            __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_2 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_2); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 457, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_2); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 465, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":458
+            /* "teacoder/encodingpack/dna_seq.pyx":466
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(num_workers):
  */
-            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 458, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 466, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 458, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 466, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             __pyx_t_12 = NULL;
@@ -16666,13 +16666,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 458, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 466, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":455
+            /* "teacoder/encodingpack/dna_seq.pyx":463
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -16682,16 +16682,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":460
+          /* "teacoder/encodingpack/dna_seq.pyx":468
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 tmp = my_argv[i][1].get()
  *                 # print(tmp)
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 460, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 468, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 460, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 468, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -16699,9 +16699,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 460, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 468, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 460, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 468, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -16710,28 +16710,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 460, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 468, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 460, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 468, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 460, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 468, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 460, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 468, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 460, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 468, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 460, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 468, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -16741,7 +16741,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 460, __pyx_L7_error)
+                  else __PYX_ERR(0, 468, __pyx_L7_error)
                 }
                 break;
               }
@@ -16750,19 +16750,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":461
+            /* "teacoder/encodingpack/dna_seq.pyx":469
  * 
  *             for i in range(num_workers):
  *                 tmp = my_argv[i][1].get()             # <<<<<<<<<<<<<<
  *                 # print(tmp)
  *                 map_file.update(tmp)
  */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 461, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 469, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 461, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 469, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 461, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 469, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             __pyx_t_12 = NULL;
@@ -16783,21 +16783,21 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 461, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 469, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_XDECREF_SET(__pyx_v_tmp, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":463
+            /* "teacoder/encodingpack/dna_seq.pyx":471
  *                 tmp = my_argv[i][1].get()
  *                 # print(tmp)
  *                 map_file.update(tmp)             # <<<<<<<<<<<<<<
  *                 my_process[i].join()
  * 
  */
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 463, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 471, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __pyx_t_12 = NULL;
             __pyx_t_4 = 0;
@@ -16817,22 +16817,22 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_12, __pyx_v_tmp};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 463, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 471, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":464
+            /* "teacoder/encodingpack/dna_seq.pyx":472
  *                 # print(tmp)
  *                 map_file.update(tmp)
  *                 my_process[i].join()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(self.strand_number):
  */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 464, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 472, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 464, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 472, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __pyx_t_3 = NULL;
@@ -16853,13 +16853,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
               __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 464, __pyx_L7_error)
+              if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":460
+            /* "teacoder/encodingpack/dna_seq.pyx":468
  *                 my_process[i].start()
  * 
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -16869,16 +16869,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":466
+          /* "teacoder/encodingpack/dna_seq.pyx":474
  *                 my_process[i].join()
  * 
  *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 466, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 474, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 466, __pyx_L7_error)
+          __pyx_t_2 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 474, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           if (likely(PyList_CheckExact(__pyx_t_2)) || PyTuple_CheckExact(__pyx_t_2)) {
@@ -16886,9 +16886,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 466, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 474, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 466, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 474, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           for (;;) {
@@ -16897,28 +16897,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 466, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 474, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 466, __pyx_L7_error)
+                __pyx_t_2 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 474, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 466, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 474, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 466, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 474, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 466, __pyx_L7_error)
+                __pyx_t_2 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_2); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 474, __pyx_L7_error)
                 #else
-                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 466, __pyx_L7_error)
+                __pyx_t_2 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 474, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_2);
                 #endif
               }
@@ -16928,7 +16928,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 466, __pyx_L7_error)
+                  else __PYX_ERR(0, 474, __pyx_L7_error)
                 }
                 break;
               }
@@ -16937,37 +16937,37 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_2);
             __pyx_t_2 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":467
+            /* "teacoder/encodingpack/dna_seq.pyx":475
  * 
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
  *                     map_file[i] = [0] * block_len
  * 
  */
-            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 467, __pyx_L7_error)
+            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 475, __pyx_L7_error)
             if (__pyx_t_15) {
 
-              /* "teacoder/encodingpack/dna_seq.pyx":468
+              /* "teacoder/encodingpack/dna_seq.pyx":476
  *             for i in range(self.strand_number):
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len             # <<<<<<<<<<<<<<
  * 
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  */
-              __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 468, __pyx_L7_error)
+              __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 476, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_2);
               __Pyx_INCREF(__pyx_int_0);
               __Pyx_GIVEREF(__pyx_int_0);
-              if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_int_0)) __PYX_ERR(0, 468, __pyx_L7_error);
-              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 468, __pyx_L7_error)
+              if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_int_0)) __PYX_ERR(0, 476, __pyx_L7_error);
+              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 476, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_temp);
                 __Pyx_DECREF(__pyx_t_2);
                 __pyx_t_2 = __pyx_temp;
               }
-              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_2) < 0))) __PYX_ERR(0, 468, __pyx_L7_error)
+              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_2) < 0))) __PYX_ERR(0, 476, __pyx_L7_error)
               __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-              /* "teacoder/encodingpack/dna_seq.pyx":467
+              /* "teacoder/encodingpack/dna_seq.pyx":475
  * 
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
@@ -16976,7 +16976,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
  */
             }
 
-            /* "teacoder/encodingpack/dna_seq.pyx":466
+            /* "teacoder/encodingpack/dna_seq.pyx":474
  *                 my_process[i].join()
  * 
  *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
@@ -16986,7 +16986,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":470
+          /* "teacoder/encodingpack/dna_seq.pyx":478
  *                     map_file[i] = [0] * block_len
  * 
  *             map_file = [map_file[i] for i in range(self.strand_number)]             # <<<<<<<<<<<<<<
@@ -16994,11 +16994,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
  *         with Timer("Erasure Coding Checks"):
  */
           { /* enter inner scope */
-            __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 470, __pyx_L25_error)
+            __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 478, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 470, __pyx_L25_error)
+            __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 478, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_12 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 470, __pyx_L25_error)
+            __pyx_t_12 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 478, __pyx_L25_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
             if (likely(PyList_CheckExact(__pyx_t_12)) || PyTuple_CheckExact(__pyx_t_12)) {
@@ -17006,9 +17006,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               __pyx_t_10 = 0;
               __pyx_t_11 = NULL;
             } else {
-              __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 470, __pyx_L25_error)
+              __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_12); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 478, __pyx_L25_error)
               __Pyx_GOTREF(__pyx_t_2);
-              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 470, __pyx_L25_error)
+              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 478, __pyx_L25_error)
             }
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             for (;;) {
@@ -17017,28 +17017,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 470, __pyx_L25_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 478, __pyx_L25_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_12 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 470, __pyx_L25_error)
+                  __pyx_t_12 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 478, __pyx_L25_error)
                   #else
-                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 470, __pyx_L25_error)
+                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 478, __pyx_L25_error)
                   __Pyx_GOTREF(__pyx_t_12);
                   #endif
                 } else {
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 470, __pyx_L25_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 478, __pyx_L25_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_12 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 470, __pyx_L25_error)
+                  __pyx_t_12 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_12); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 478, __pyx_L25_error)
                   #else
-                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 470, __pyx_L25_error)
+                  __pyx_t_12 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 478, __pyx_L25_error)
                   __Pyx_GOTREF(__pyx_t_12);
                   #endif
                 }
@@ -17048,7 +17048,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
                   PyObject* exc_type = PyErr_Occurred();
                   if (exc_type) {
                     if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                    else __PYX_ERR(0, 470, __pyx_L25_error)
+                    else __PYX_ERR(0, 478, __pyx_L25_error)
                   }
                   break;
                 }
@@ -17056,9 +17056,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
               }
               __Pyx_XDECREF_SET(__pyx_8genexpr1__pyx_v_i, __pyx_t_12);
               __pyx_t_12 = 0;
-              __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_8genexpr1__pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 470, __pyx_L25_error)
+              __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_8genexpr1__pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 478, __pyx_L25_error)
               __Pyx_GOTREF(__pyx_t_12);
-              if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_12))) __PYX_ERR(0, 470, __pyx_L25_error)
+              if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_12))) __PYX_ERR(0, 478, __pyx_L25_error)
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
             __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -17072,7 +17072,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
           __Pyx_DECREF_SET(__pyx_v_map_file, __pyx_t_1);
           __pyx_t_1 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":452
+          /* "teacoder/encodingpack/dna_seq.pyx":460
  *         #map_file = [None]*self.strand_number
  *         map_file = {}
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -17093,20 +17093,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_12) < 0) __PYX_ERR(0, 452, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_2, &__pyx_t_12) < 0) __PYX_ERR(0, 460, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_12);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_12); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 452, __pyx_L9_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_1, __pyx_t_2, __pyx_t_12); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 460, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 452, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 460, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_15 < 0) __PYX_ERR(0, 452, __pyx_L9_except_error)
+          if (__pyx_t_15 < 0) __PYX_ERR(0, 460, __pyx_L9_except_error)
           __pyx_t_17 = (!__pyx_t_15);
           if (unlikely(__pyx_t_17)) {
             __Pyx_GIVEREF(__pyx_t_1);
@@ -17114,7 +17114,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __Pyx_XGIVEREF(__pyx_t_12);
             __Pyx_ErrRestoreWithState(__pyx_t_1, __pyx_t_2, __pyx_t_12);
             __pyx_t_1 = 0; __pyx_t_2 = 0; __pyx_t_12 = 0; 
-            __PYX_ERR(0, 452, __pyx_L9_except_error)
+            __PYX_ERR(0, 460, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -17140,7 +17140,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 452, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 460, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -17155,7 +17155,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
     __pyx_L33:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":472
+  /* "teacoder/encodingpack/dna_seq.pyx":480
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -17163,7 +17163,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
  *             data = self.ec.decode(dataEC)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_Timer); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 480, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_1 = NULL;
     __pyx_t_4 = 0;
@@ -17183,13 +17183,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_kp_s_Erasure_Coding_Checks};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 472, __pyx_L1_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 480, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 472, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 480, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 472, __pyx_L34_error)
+    __pyx_t_1 = __Pyx_PyObject_LookupSpecial(__pyx_t_12, __pyx_n_s_enter); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 480, __pyx_L34_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -17209,7 +17209,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L34_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 480, __pyx_L34_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -17225,33 +17225,33 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":473
+          /* "teacoder/encodingpack/dna_seq.pyx":481
  * 
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)             # <<<<<<<<<<<<<<
  *             data = self.ec.decode(dataEC)
  * 
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_np); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_np); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_array); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_array); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-          __pyx_t_12 = PyTuple_New(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __pyx_t_12 = PyTuple_New(1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_INCREF(__pyx_v_map_file);
           __Pyx_GIVEREF(__pyx_v_map_file);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_12, 0, __pyx_v_map_file)) __PYX_ERR(0, 473, __pyx_L38_error);
-          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 473, __pyx_L38_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_12, 0, __pyx_v_map_file)) __PYX_ERR(0, 481, __pyx_L38_error);
+          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_3);
-          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 473, __pyx_L38_error)
+          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 473, __pyx_L38_error)
+          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 481, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -17259,16 +17259,16 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
           __pyx_v_dataEC = __pyx_t_14;
           __pyx_t_14 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":474
+          /* "teacoder/encodingpack/dna_seq.pyx":482
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)
  *             data = self.ec.decode(dataEC)             # <<<<<<<<<<<<<<
  * 
  *         # print(data)
  */
-          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 474, __pyx_L38_error)
+          __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 482, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_decode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 474, __pyx_L38_error)
+          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_decode); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 482, __pyx_L38_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           __pyx_t_1 = NULL;
@@ -17289,14 +17289,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_dataEC};
             __pyx_t_14 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
             __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 474, __pyx_L38_error)
+            if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 482, __pyx_L38_error)
             __Pyx_GOTREF(__pyx_t_14);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
           }
           __pyx_v_data = __pyx_t_14;
           __pyx_t_14 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":472
+          /* "teacoder/encodingpack/dna_seq.pyx":480
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -17317,20 +17317,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_14, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 472, __pyx_L40_except_error)
+          if (__Pyx_GetException(&__pyx_t_14, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 480, __pyx_L40_except_error)
           __Pyx_XGOTREF(__pyx_t_14);
           __Pyx_XGOTREF(__pyx_t_12);
           __Pyx_XGOTREF(__pyx_t_1);
-          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_14, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 472, __pyx_L40_except_error)
+          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_14, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 480, __pyx_L40_except_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_2, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 472, __pyx_L40_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 480, __pyx_L40_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_17 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_17 < 0) __PYX_ERR(0, 472, __pyx_L40_except_error)
+          if (__pyx_t_17 < 0) __PYX_ERR(0, 480, __pyx_L40_except_error)
           __pyx_t_15 = (!__pyx_t_17);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_14);
@@ -17338,7 +17338,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
             __Pyx_XGIVEREF(__pyx_t_1);
             __Pyx_ErrRestoreWithState(__pyx_t_14, __pyx_t_12, __pyx_t_1);
             __pyx_t_14 = 0; __pyx_t_12 = 0; __pyx_t_1 = 0; 
-            __PYX_ERR(0, 472, __pyx_L40_except_error)
+            __PYX_ERR(0, 480, __pyx_L40_except_error)
           }
           __Pyx_XDECREF(__pyx_t_14); __pyx_t_14 = 0;
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -17364,7 +17364,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 472, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 480, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -17379,7 +17379,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
     __pyx_L47:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":477
+  /* "teacoder/encodingpack/dna_seq.pyx":485
  * 
  *         # print(data)
  *         return data             # <<<<<<<<<<<<<<
@@ -17387,12 +17387,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
  *     def sub_erasure_decode(self, list_file, returnQueue):
  */
   __Pyx_XDECREF(__pyx_r);
-  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 477, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 485, __pyx_L1_error) }
   __Pyx_INCREF(__pyx_v_data);
   __pyx_r = __pyx_v_data;
   goto __pyx_L0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":443
+  /* "teacoder/encodingpack/dna_seq.pyx":451
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
@@ -17428,7 +17428,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_14decode(CY
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":479
+/* "teacoder/encodingpack/dna_seq.pyx":487
  *         return data
  * 
  *     def sub_erasure_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -17495,7 +17495,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 479, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 487, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -17503,9 +17503,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 479, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 487, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, 1); __PYX_ERR(0, 479, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, 1); __PYX_ERR(0, 487, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -17513,14 +17513,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 479, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 487, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, 2); __PYX_ERR(0, 479, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, 2); __PYX_ERR(0, 487, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_erasure_decode") < 0)) __PYX_ERR(0, 479, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "sub_erasure_decode") < 0)) __PYX_ERR(0, 487, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -17535,7 +17535,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 479, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("sub_erasure_decode", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 487, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -17605,103 +17605,103 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("sub_erasure_decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":480
+  /* "teacoder/encodingpack/dna_seq.pyx":488
  * 
  *     def sub_erasure_decode(self, list_file, returnQueue):
  *         map_file = {}             # <<<<<<<<<<<<<<
  * 
  *         block_len = self.block_len
  */
-  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 480, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 488, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_map_file = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":482
+  /* "teacoder/encodingpack/dna_seq.pyx":490
  *         map_file = {}
  * 
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 482, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 490, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":483
+  /* "teacoder/encodingpack/dna_seq.pyx":491
  * 
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  *         redundancy =  self.redundancy
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 483, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 491, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":484
+  /* "teacoder/encodingpack/dna_seq.pyx":492
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  *         redundancy =  self.redundancy
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 484, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 492, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":485
+  /* "teacoder/encodingpack/dna_seq.pyx":493
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  *         redundancy =  self.redundancy             # <<<<<<<<<<<<<<
  * 
  *         t = self.trie
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_redundancy); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 485, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_redundancy); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 493, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_redundancy = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":487
+  /* "teacoder/encodingpack/dna_seq.pyx":495
  *         redundancy =  self.redundancy
  * 
  *         t = self.trie             # <<<<<<<<<<<<<<
  * 
  *         for i in range(len(list_file)):
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 487, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 495, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":489
+  /* "teacoder/encodingpack/dna_seq.pyx":497
  *         t = self.trie
  * 
  *         for i in range(len(list_file)):             # <<<<<<<<<<<<<<
  *             # Reproduce data
  *             DNA = list_file[i]
  */
-  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 489, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_v_list_file); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 497, __pyx_L1_error)
   __pyx_t_3 = __pyx_t_2;
   for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
     __pyx_v_i = __pyx_t_4;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":491
+    /* "teacoder/encodingpack/dna_seq.pyx":499
  *         for i in range(len(list_file)):
  *             # Reproduce data
  *             DNA = list_file[i]             # <<<<<<<<<<<<<<
  *             if DNA is None:
  *                 continue
  */
-    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 491, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_list_file, __pyx_v_i, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 499, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_DNA, __pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":492
+    /* "teacoder/encodingpack/dna_seq.pyx":500
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -17711,7 +17711,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     __pyx_t_5 = (__pyx_v_DNA == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":493
+      /* "teacoder/encodingpack/dna_seq.pyx":501
  *             DNA = list_file[i]
  *             if DNA is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -17720,7 +17720,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":492
+      /* "teacoder/encodingpack/dna_seq.pyx":500
  *             # Reproduce data
  *             DNA = list_file[i]
  *             if DNA is None:             # <<<<<<<<<<<<<<
@@ -17729,7 +17729,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":497
+    /* "teacoder/encodingpack/dna_seq.pyx":505
  *             # To binary from DNA
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             try:             # <<<<<<<<<<<<<<
@@ -17745,55 +17745,55 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_XGOTREF(__pyx_t_8);
       /*try:*/ {
 
-        /* "teacoder/encodingpack/dna_seq.pyx":498
+        /* "teacoder/encodingpack/dna_seq.pyx":506
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             try:
  *                 NumWithSig = t.get_index(             # <<<<<<<<<<<<<<
  *                     DNA[len(self.trie.primer_l):
  *                         len(DNA)-len(self.trie.primer_r)])
  */
-        __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 498, __pyx_L6_error)
+        __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_v_t, __pyx_n_s_get_index); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 506, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_9);
 
-        /* "teacoder/encodingpack/dna_seq.pyx":499
+        /* "teacoder/encodingpack/dna_seq.pyx":507
  *             try:
  *                 NumWithSig = t.get_index(
  *                     DNA[len(self.trie.primer_l):             # <<<<<<<<<<<<<<
  *                         len(DNA)-len(self.trie.primer_r)])
  *             except ptrie.InvalidStrandException:
  */
-        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 499, __pyx_L6_error)
+        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 507, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_10);
-        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 499, __pyx_L6_error)
+        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_primer_l); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 507, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_11);
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        __pyx_t_12 = PyObject_Length(__pyx_t_11); if (unlikely(__pyx_t_12 == ((Py_ssize_t)-1))) __PYX_ERR(0, 499, __pyx_L6_error)
+        __pyx_t_12 = PyObject_Length(__pyx_t_11); if (unlikely(__pyx_t_12 == ((Py_ssize_t)-1))) __PYX_ERR(0, 507, __pyx_L6_error)
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":500
+        /* "teacoder/encodingpack/dna_seq.pyx":508
  *                 NumWithSig = t.get_index(
  *                     DNA[len(self.trie.primer_l):
  *                         len(DNA)-len(self.trie.primer_r)])             # <<<<<<<<<<<<<<
  *             except ptrie.InvalidStrandException:
  *                 continue
  */
-        __pyx_t_13 = PyObject_Length(__pyx_v_DNA); if (unlikely(__pyx_t_13 == ((Py_ssize_t)-1))) __PYX_ERR(0, 500, __pyx_L6_error)
-        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 500, __pyx_L6_error)
+        __pyx_t_13 = PyObject_Length(__pyx_v_DNA); if (unlikely(__pyx_t_13 == ((Py_ssize_t)-1))) __PYX_ERR(0, 508, __pyx_L6_error)
+        __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 508, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_11);
-        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 500, __pyx_L6_error)
+        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_n_s_primer_r); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 508, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_10);
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
-        __pyx_t_14 = PyObject_Length(__pyx_t_10); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 500, __pyx_L6_error)
+        __pyx_t_14 = PyObject_Length(__pyx_t_10); if (unlikely(__pyx_t_14 == ((Py_ssize_t)-1))) __PYX_ERR(0, 508, __pyx_L6_error)
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":499
+        /* "teacoder/encodingpack/dna_seq.pyx":507
  *             try:
  *                 NumWithSig = t.get_index(
  *                     DNA[len(self.trie.primer_l):             # <<<<<<<<<<<<<<
  *                         len(DNA)-len(self.trie.primer_r)])
  *             except ptrie.InvalidStrandException:
  */
-        __pyx_t_10 = __Pyx_PyObject_GetSlice(__pyx_v_DNA, __pyx_t_12, (__pyx_t_13 - __pyx_t_14), NULL, NULL, NULL, 1, 1, 1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 499, __pyx_L6_error)
+        __pyx_t_10 = __Pyx_PyObject_GetSlice(__pyx_v_DNA, __pyx_t_12, (__pyx_t_13 - __pyx_t_14), NULL, NULL, NULL, 1, 1, 1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 507, __pyx_L6_error)
         __Pyx_GOTREF(__pyx_t_10);
         __pyx_t_11 = NULL;
         __pyx_t_15 = 0;
@@ -17814,14 +17814,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
           __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_9, __pyx_callargs+1-__pyx_t_15, 1+__pyx_t_15);
           __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 498, __pyx_L6_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 506, __pyx_L6_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
         __Pyx_XDECREF_SET(__pyx_v_NumWithSig, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":497
+        /* "teacoder/encodingpack/dna_seq.pyx":505
  *             # To binary from DNA
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             try:             # <<<<<<<<<<<<<<
@@ -17839,7 +17839,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
       __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":501
+      /* "teacoder/encodingpack/dna_seq.pyx":509
  *                     DNA[len(self.trie.primer_l):
  *                         len(DNA)-len(self.trie.primer_r)])
  *             except ptrie.InvalidStrandException:             # <<<<<<<<<<<<<<
@@ -17847,9 +17847,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  *             if NumWithSig is None:
  */
       __Pyx_ErrFetch(&__pyx_t_1, &__pyx_t_9, &__pyx_t_10);
-      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 501, __pyx_L8_except_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_11, __pyx_n_s_ptrie); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 509, __pyx_L8_except_error)
       __Pyx_GOTREF(__pyx_t_11);
-      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_n_s_InvalidStrandException); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 501, __pyx_L8_except_error)
+      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_11, __pyx_n_s_InvalidStrandException); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 509, __pyx_L8_except_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
       __pyx_t_15 = __Pyx_PyErr_GivenExceptionMatches(__pyx_t_1, __pyx_t_16);
@@ -17858,12 +17858,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __pyx_t_1 = 0; __pyx_t_9 = 0; __pyx_t_10 = 0;
       if (__pyx_t_15) {
         __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.sub_erasure_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-        if (__Pyx_GetException(&__pyx_t_10, &__pyx_t_9, &__pyx_t_1) < 0) __PYX_ERR(0, 501, __pyx_L8_except_error)
+        if (__Pyx_GetException(&__pyx_t_10, &__pyx_t_9, &__pyx_t_1) < 0) __PYX_ERR(0, 509, __pyx_L8_except_error)
         __Pyx_XGOTREF(__pyx_t_10);
         __Pyx_XGOTREF(__pyx_t_9);
         __Pyx_XGOTREF(__pyx_t_1);
 
-        /* "teacoder/encodingpack/dna_seq.pyx":502
+        /* "teacoder/encodingpack/dna_seq.pyx":510
  *                         len(DNA)-len(self.trie.primer_r)])
  *             except ptrie.InvalidStrandException:
  *                 continue             # <<<<<<<<<<<<<<
@@ -17879,7 +17879,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       }
       goto __pyx_L8_except_error;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":497
+      /* "teacoder/encodingpack/dna_seq.pyx":505
  *             # To binary from DNA
  *             # print(DNA[len(self.trie.primer_l):-len(self.trie.primer_r)])
  *             try:             # <<<<<<<<<<<<<<
@@ -17901,7 +17901,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __pyx_L13_try_end:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":503
+    /* "teacoder/encodingpack/dna_seq.pyx":511
  *             except ptrie.InvalidStrandException:
  *                 continue
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -17911,7 +17911,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     __pyx_t_5 = (__pyx_v_NumWithSig == Py_None);
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":504
+      /* "teacoder/encodingpack/dna_seq.pyx":512
  *                 continue
  *             if NumWithSig is None:
  *                 continue             # <<<<<<<<<<<<<<
@@ -17920,7 +17920,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":503
+      /* "teacoder/encodingpack/dna_seq.pyx":511
  *             except ptrie.InvalidStrandException:
  *                 continue
  *             if NumWithSig is None:             # <<<<<<<<<<<<<<
@@ -17929,7 +17929,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":505
+    /* "teacoder/encodingpack/dna_seq.pyx":513
  *             if NumWithSig is None:
  *                 continue
  *             NumWithSig = NumWithSig             # <<<<<<<<<<<<<<
@@ -17939,7 +17939,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     __Pyx_INCREF(__pyx_v_NumWithSig);
     __Pyx_DECREF_SET(__pyx_v_NumWithSig, __pyx_v_NumWithSig);
 
-    /* "teacoder/encodingpack/dna_seq.pyx":506
+    /* "teacoder/encodingpack/dna_seq.pyx":514
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -17955,29 +17955,29 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_XGOTREF(__pyx_t_6);
       /*try:*/ {
 
-        /* "teacoder/encodingpack/dna_seq.pyx":507
+        /* "teacoder/encodingpack/dna_seq.pyx":515
  *             NumWithSig = NumWithSig
  *             try:
  *                 DataWithSig = unit.int_to_list(             # <<<<<<<<<<<<<<
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  */
-        __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_n_s_unit); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 507, __pyx_L17_error)
+        __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_n_s_unit); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 515, __pyx_L17_error)
         __Pyx_GOTREF(__pyx_t_9);
-        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 507, __pyx_L17_error)
+        __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_9, __pyx_n_s_int_to_list); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 515, __pyx_L17_error)
         __Pyx_GOTREF(__pyx_t_10);
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":508
+        /* "teacoder/encodingpack/dna_seq.pyx":516
  *             try:
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)             # <<<<<<<<<<<<<<
  *             except OverflowError:
  *                 continue
  */
-        __pyx_t_9 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 508, __pyx_L17_error)
+        __pyx_t_9 = PyNumber_Add(__pyx_v_block_len, __pyx_v_HashLength); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 516, __pyx_L17_error)
         __Pyx_GOTREF(__pyx_t_9);
-        __pyx_t_16 = PyNumber_Add(__pyx_t_9, __pyx_v_Index_length); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 508, __pyx_L17_error)
+        __pyx_t_16 = PyNumber_Add(__pyx_t_9, __pyx_v_Index_length); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 516, __pyx_L17_error)
         __Pyx_GOTREF(__pyx_t_16);
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         __pyx_t_9 = NULL;
@@ -17999,14 +17999,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
           __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_10, __pyx_callargs+1-__pyx_t_15, 2+__pyx_t_15);
           __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 507, __pyx_L17_error)
+          if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 515, __pyx_L17_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
         }
         __Pyx_XDECREF_SET(__pyx_v_DataWithSig, __pyx_t_1);
         __pyx_t_1 = 0;
 
-        /* "teacoder/encodingpack/dna_seq.pyx":506
+        /* "teacoder/encodingpack/dna_seq.pyx":514
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -18025,7 +18025,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_XDECREF(__pyx_t_16); __pyx_t_16 = 0;
       __Pyx_XDECREF(__pyx_t_9); __pyx_t_9 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":509
+      /* "teacoder/encodingpack/dna_seq.pyx":517
  *                 DataWithSig = unit.int_to_list(
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:             # <<<<<<<<<<<<<<
@@ -18035,12 +18035,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __pyx_t_15 = __Pyx_PyErr_ExceptionMatches(__pyx_builtin_OverflowError);
       if (__pyx_t_15) {
         __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.sub_erasure_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_10, &__pyx_t_16) < 0) __PYX_ERR(0, 509, __pyx_L19_except_error)
+        if (__Pyx_GetException(&__pyx_t_1, &__pyx_t_10, &__pyx_t_16) < 0) __PYX_ERR(0, 517, __pyx_L19_except_error)
         __Pyx_XGOTREF(__pyx_t_1);
         __Pyx_XGOTREF(__pyx_t_10);
         __Pyx_XGOTREF(__pyx_t_16);
 
-        /* "teacoder/encodingpack/dna_seq.pyx":510
+        /* "teacoder/encodingpack/dna_seq.pyx":518
  *                     NumWithSig, block_len + HashLength + Index_length)
  *             except OverflowError:
  *                 continue             # <<<<<<<<<<<<<<
@@ -18056,7 +18056,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       }
       goto __pyx_L19_except_error;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":506
+      /* "teacoder/encodingpack/dna_seq.pyx":514
  *                 continue
  *             NumWithSig = NumWithSig
  *             try:             # <<<<<<<<<<<<<<
@@ -18078,20 +18078,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __pyx_L24_try_end:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":512
+    /* "teacoder/encodingpack/dna_seq.pyx":520
  *                 continue
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(             # <<<<<<<<<<<<<<
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 512, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 520, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 512, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_hashRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 520, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":513
+    /* "teacoder/encodingpack/dna_seq.pyx":521
  *             # Remove signiture
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)             # <<<<<<<<<<<<<<
@@ -18116,27 +18116,27 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       PyObject *__pyx_callargs[3] = {__pyx_t_10, __pyx_v_DataWithSig, __pyx_v_HashLength};
       __pyx_t_16 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_15, 2+__pyx_t_15);
       __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 512, __pyx_L1_error)
+      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 520, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithIndex, __pyx_t_16);
     __pyx_t_16 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":514
+    /* "teacoder/encodingpack/dna_seq.pyx":522
  *             DataWithIndex = safe_hash_algo.hashRemove(
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 514, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 522, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 514, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_hashPut); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 522, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":515
+    /* "teacoder/encodingpack/dna_seq.pyx":523
  *                 DataWithSig, HashLength)
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)             # <<<<<<<<<<<<<<
@@ -18161,35 +18161,35 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       PyObject *__pyx_callargs[3] = {__pyx_t_1, __pyx_v_DataWithIndex, __pyx_v_HashLength};
       __pyx_t_16 = __Pyx_PyObject_FastCall(__pyx_t_10, __pyx_callargs+1-__pyx_t_15, 2+__pyx_t_15);
       __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 514, __pyx_L1_error)
+      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 522, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     }
     __Pyx_XDECREF_SET(__pyx_v_DataWithSig2, __pyx_t_16);
     __pyx_t_16 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":516
+    /* "teacoder/encodingpack/dna_seq.pyx":524
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
  *                 list_file[i] = None
  *                 continue
  */
-    __pyx_t_16 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_16); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 516, __pyx_L1_error)
-    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_16); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 516, __pyx_L1_error)
+    __pyx_t_16 = PyObject_RichCompare(__pyx_v_DataWithSig, __pyx_v_DataWithSig2, Py_NE); __Pyx_XGOTREF(__pyx_t_16); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 524, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_16); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 524, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":517
+      /* "teacoder/encodingpack/dna_seq.pyx":525
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None             # <<<<<<<<<<<<<<
  *                 continue
  * 
  */
-      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 517, __pyx_L1_error)
+      if (unlikely((__Pyx_SetItemInt(__pyx_v_list_file, __pyx_v_i, Py_None, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1) < 0))) __PYX_ERR(0, 525, __pyx_L1_error)
 
-      /* "teacoder/encodingpack/dna_seq.pyx":518
+      /* "teacoder/encodingpack/dna_seq.pyx":526
  *             if (DataWithSig != DataWithSig2):
  *                 list_file[i] = None
  *                 continue             # <<<<<<<<<<<<<<
@@ -18198,7 +18198,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
       goto __pyx_L3_continue;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":516
+      /* "teacoder/encodingpack/dna_seq.pyx":524
  *             DataWithSig2 = safe_hash_algo.hashPut(
  *                 DataWithIndex, HashLength)
  *             if (DataWithSig != DataWithSig2):             # <<<<<<<<<<<<<<
@@ -18207,20 +18207,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  */
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":521
+    /* "teacoder/encodingpack/dna_seq.pyx":529
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
  *                 DataWithIndex, Index_length)
  * 
  */
-    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 521, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_10, __pyx_n_s_safe_hash_algo); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 529, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 521, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_indexRemove); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 529, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":522
+    /* "teacoder/encodingpack/dna_seq.pyx":530
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(
  *                 DataWithIndex, Index_length)             # <<<<<<<<<<<<<<
@@ -18245,7 +18245,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       PyObject *__pyx_callargs[3] = {__pyx_t_10, __pyx_v_DataWithIndex, __pyx_v_Index_length};
       __pyx_t_16 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_15, 2+__pyx_t_15);
       __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 521, __pyx_L1_error)
+      if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 529, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
@@ -18255,7 +18255,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       if (unlikely(size != 2)) {
         if (size > 2) __Pyx_RaiseTooManyValuesError(2);
         else if (size >= 0) __Pyx_RaiseNeedMoreValuesError(size);
-        __PYX_ERR(0, 521, __pyx_L1_error)
+        __PYX_ERR(0, 529, __pyx_L1_error)
       }
       #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
       if (likely(PyTuple_CheckExact(sequence))) {
@@ -18268,15 +18268,15 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_INCREF(__pyx_t_1);
       __Pyx_INCREF(__pyx_t_10);
       #else
-      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 521, __pyx_L1_error)
+      __pyx_t_1 = PySequence_ITEM(sequence, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 529, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_10 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 521, __pyx_L1_error)
+      __pyx_t_10 = PySequence_ITEM(sequence, 1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 529, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       #endif
       __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
     } else {
       Py_ssize_t index = -1;
-      __pyx_t_9 = PyObject_GetIter(__pyx_t_16); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 521, __pyx_L1_error)
+      __pyx_t_9 = PyObject_GetIter(__pyx_t_16); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 529, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_9);
       __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
       __pyx_t_17 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_9);
@@ -18284,7 +18284,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_GOTREF(__pyx_t_1);
       index = 1; __pyx_t_10 = __pyx_t_17(__pyx_t_9); if (unlikely(!__pyx_t_10)) goto __pyx_L28_unpacking_failed;
       __Pyx_GOTREF(__pyx_t_10);
-      if (__Pyx_IternextUnpackEndCheck(__pyx_t_17(__pyx_t_9), 2) < 0) __PYX_ERR(0, 521, __pyx_L1_error)
+      if (__Pyx_IternextUnpackEndCheck(__pyx_t_17(__pyx_t_9), 2) < 0) __PYX_ERR(0, 529, __pyx_L1_error)
       __pyx_t_17 = NULL;
       __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
       goto __pyx_L29_unpacking_done;
@@ -18292,11 +18292,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
       __pyx_t_17 = NULL;
       if (__Pyx_IterFinish() == 0) __Pyx_RaiseNeedMoreValuesError(index);
-      __PYX_ERR(0, 521, __pyx_L1_error)
+      __PYX_ERR(0, 529, __pyx_L1_error)
       __pyx_L29_unpacking_done:;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":521
+    /* "teacoder/encodingpack/dna_seq.pyx":529
  * 
  *             # Remove index
  *             index, Data = safe_hash_algo.indexRemove(             # <<<<<<<<<<<<<<
@@ -18308,94 +18308,94 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     __Pyx_XDECREF_SET(__pyx_v_Data, __pyx_t_10);
     __pyx_t_10 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":533
+    /* "teacoder/encodingpack/dna_seq.pyx":541
  *             #     map_file[index] = Data
  * 
  *             tmp = (self.strand_number-1) // self.ec.param.n + 1             # <<<<<<<<<<<<<<
  * 
  *             if tmp - 1 == index // self.ec.param.n:
  */
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
-    __pyx_t_10 = __Pyx_PyInt_SubtractObjC(__pyx_t_16, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyInt_SubtractObjC(__pyx_t_16, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_param); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_param); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_n); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_n); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_1 = PyNumber_FloorDivide(__pyx_t_10, __pyx_t_16); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_1 = PyNumber_FloorDivide(__pyx_t_10, __pyx_t_16); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = __Pyx_PyInt_AddObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 533, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyInt_AddObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_XDECREF_SET(__pyx_v_tmp, __pyx_t_16);
     __pyx_t_16 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":535
+    /* "teacoder/encodingpack/dna_seq.pyx":543
  *             tmp = (self.strand_number-1) // self.ec.param.n + 1
  * 
  *             if tmp - 1 == index // self.ec.param.n:             # <<<<<<<<<<<<<<
  *                 size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1
  *             else:
  */
-    __pyx_t_16 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyInt_SubtractObjC(__pyx_v_tmp, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_10 = PyNumber_FloorDivide(__pyx_v_index, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_10 = PyNumber_FloorDivide(__pyx_v_index, __pyx_t_1); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_1 = PyObject_RichCompare(__pyx_t_16, __pyx_t_10, Py_EQ); __Pyx_XGOTREF(__pyx_t_1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_1 = PyObject_RichCompare(__pyx_t_16, __pyx_t_10, Py_EQ); __Pyx_XGOTREF(__pyx_t_1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 535, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_5 < 0))) __PYX_ERR(0, 543, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":536
+      /* "teacoder/encodingpack/dna_seq.pyx":544
  * 
  *             if tmp - 1 == index // self.ec.param.n:
  *                 size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1             # <<<<<<<<<<<<<<
  *             else:
  *                 size_of_this_block = self.ec.param.n
  */
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_10 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_10 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_10);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-      __pyx_t_16 = PyNumber_Remainder(__pyx_t_10, __pyx_t_1); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_16 = PyNumber_Remainder(__pyx_t_10, __pyx_t_1); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_16, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 536, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_16, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 544, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
       __Pyx_XDECREF_SET(__pyx_v_size_of_this_block, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "teacoder/encodingpack/dna_seq.pyx":535
+      /* "teacoder/encodingpack/dna_seq.pyx":543
  *             tmp = (self.strand_number-1) // self.ec.param.n + 1
  * 
  *             if tmp - 1 == index // self.ec.param.n:             # <<<<<<<<<<<<<<
@@ -18405,7 +18405,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
       goto __pyx_L30;
     }
 
-    /* "teacoder/encodingpack/dna_seq.pyx":538
+    /* "teacoder/encodingpack/dna_seq.pyx":546
  *                 size_of_this_block = (self.strand_number - 1) % self.ec.param.n + 1
  *             else:
  *                 size_of_this_block = self.ec.param.n             # <<<<<<<<<<<<<<
@@ -18413,12 +18413,12 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
  * 
  */
     /*else*/ {
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 538, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 546, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 538, __pyx_L1_error)
+      __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 546, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_16);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 538, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 546, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
       __Pyx_XDECREF_SET(__pyx_v_size_of_this_block, __pyx_t_1);
@@ -18426,84 +18426,84 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     }
     __pyx_L30:;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":539
+    /* "teacoder/encodingpack/dna_seq.pyx":547
  *             else:
  *                 size_of_this_block = self.ec.param.n
  *             size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy             # <<<<<<<<<<<<<<
  * 
  *             if index not in map_file and index % self.ec.param.n < size_of_this_block2:
  */
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
-    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_param); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_param); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_k); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_k); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_10 = PyNumber_Subtract(__pyx_t_1, __pyx_t_16); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_10 = PyNumber_Subtract(__pyx_t_1, __pyx_t_16); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = PyNumber_Subtract(__pyx_v_size_of_this_block, __pyx_t_10); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_16 = PyNumber_Subtract(__pyx_v_size_of_this_block, __pyx_t_10); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_10 = PyNumber_Add(__pyx_t_16, __pyx_v_redundancy); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 539, __pyx_L1_error)
+    __pyx_t_10 = PyNumber_Add(__pyx_t_16, __pyx_v_redundancy); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 547, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
     __Pyx_XDECREF_SET(__pyx_v_size_of_this_block2, __pyx_t_10);
     __pyx_t_10 = 0;
 
-    /* "teacoder/encodingpack/dna_seq.pyx":541
+    /* "teacoder/encodingpack/dna_seq.pyx":549
  *             size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy
  * 
  *             if index not in map_file and index % self.ec.param.n < size_of_this_block2:             # <<<<<<<<<<<<<<
  *                 map_file[index] = Data
  *         returnQueue.put(map_file)
  */
-    __pyx_t_18 = (__Pyx_PyDict_ContainsTF(__pyx_v_index, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_18 = (__Pyx_PyDict_ContainsTF(__pyx_v_index, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 549, __pyx_L1_error)
     if (__pyx_t_18) {
     } else {
       __pyx_t_5 = __pyx_t_18;
       goto __pyx_L32_bool_binop_done;
     }
-    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
-    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_param); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_10 = __Pyx_PyObject_GetAttrStr(__pyx_t_16, __pyx_n_s_n); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_16 = PyNumber_Remainder(__pyx_v_index, __pyx_t_10); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_16 = PyNumber_Remainder(__pyx_v_index, __pyx_t_10); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_16);
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-    __pyx_t_10 = PyObject_RichCompare(__pyx_t_16, __pyx_v_size_of_this_block2, Py_LT); __Pyx_XGOTREF(__pyx_t_10); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_10 = PyObject_RichCompare(__pyx_t_16, __pyx_v_size_of_this_block2, Py_LT); __Pyx_XGOTREF(__pyx_t_10); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-    __pyx_t_18 = __Pyx_PyObject_IsTrue(__pyx_t_10); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 541, __pyx_L1_error)
+    __pyx_t_18 = __Pyx_PyObject_IsTrue(__pyx_t_10); if (unlikely((__pyx_t_18 < 0))) __PYX_ERR(0, 549, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
     __pyx_t_5 = __pyx_t_18;
     __pyx_L32_bool_binop_done:;
     if (__pyx_t_5) {
 
-      /* "teacoder/encodingpack/dna_seq.pyx":542
+      /* "teacoder/encodingpack/dna_seq.pyx":550
  * 
  *             if index not in map_file and index % self.ec.param.n < size_of_this_block2:
  *                 map_file[index] = Data             # <<<<<<<<<<<<<<
  *         returnQueue.put(map_file)
  * 
  */
-      if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 542, __pyx_L1_error)
+      if (unlikely((PyDict_SetItem(__pyx_v_map_file, __pyx_v_index, __pyx_v_Data) < 0))) __PYX_ERR(0, 550, __pyx_L1_error)
 
-      /* "teacoder/encodingpack/dna_seq.pyx":541
+      /* "teacoder/encodingpack/dna_seq.pyx":549
  *             size_of_this_block2 = size_of_this_block - (self.ec.param.n - self.ec.param.k) + redundancy
  * 
  *             if index not in map_file and index % self.ec.param.n < size_of_this_block2:             # <<<<<<<<<<<<<<
@@ -18514,14 +18514,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     __pyx_L3_continue:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":543
+  /* "teacoder/encodingpack/dna_seq.pyx":551
  *             if index not in map_file and index % self.ec.param.n < size_of_this_block2:
  *                 map_file[index] = Data
  *         returnQueue.put(map_file)             # <<<<<<<<<<<<<<
  * 
  *     def erasure_decode(self, list_file, redundancy=999):
  */
-  __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 543, __pyx_L1_error)
+  __pyx_t_16 = __Pyx_PyObject_GetAttrStr(__pyx_v_returnQueue, __pyx_n_s_put); if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 551, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_16);
   __pyx_t_1 = NULL;
   __pyx_t_15 = 0;
@@ -18541,13 +18541,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
     PyObject *__pyx_callargs[2] = {__pyx_t_1, __pyx_v_map_file};
     __pyx_t_10 = __Pyx_PyObject_FastCall(__pyx_t_16, __pyx_callargs+1-__pyx_t_15, 1+__pyx_t_15);
     __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
-    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 543, __pyx_L1_error)
+    if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 551, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_10);
     __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
   }
   __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":479
+  /* "teacoder/encodingpack/dna_seq.pyx":487
  *         return data
  * 
  *     def sub_erasure_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
@@ -18588,7 +18588,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_16sub_erasu
   return __pyx_r;
 }
 
-/* "teacoder/encodingpack/dna_seq.pyx":545
+/* "teacoder/encodingpack/dna_seq.pyx":553
  *         returnQueue.put(map_file)
  * 
  *     def erasure_decode(self, list_file, redundancy=999):             # <<<<<<<<<<<<<<
@@ -18656,7 +18656,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 545, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 553, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18664,21 +18664,21 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 545, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 553, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("erasure_decode", 0, 2, 3, 1); __PYX_ERR(0, 545, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("erasure_decode", 0, 2, 3, 1); __PYX_ERR(0, 553, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_redundancy);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 545, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 553, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "erasure_decode") < 0)) __PYX_ERR(0, 545, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "erasure_decode") < 0)) __PYX_ERR(0, 553, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -18696,7 +18696,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("erasure_decode", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 545, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("erasure_decode", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 553, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18762,78 +18762,78 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("erasure_decode", 1);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":546
+  /* "teacoder/encodingpack/dna_seq.pyx":554
  * 
  *     def erasure_decode(self, list_file, redundancy=999):
  *         block_len = self.block_len             # <<<<<<<<<<<<<<
  *         HashLength = self.hash_length
  *         Index_length = self.index_length
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 546, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_block_len); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 554, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_block_len = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":547
+  /* "teacoder/encodingpack/dna_seq.pyx":555
  *     def erasure_decode(self, list_file, redundancy=999):
  *         block_len = self.block_len
  *         HashLength = self.hash_length             # <<<<<<<<<<<<<<
  *         Index_length = self.index_length
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 547, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_hash_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 555, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_HashLength = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":548
+  /* "teacoder/encodingpack/dna_seq.pyx":556
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  *         Index_length = self.index_length             # <<<<<<<<<<<<<<
  * 
  *         self.redundancy = redundancy
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 548, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_index_length); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 556, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_Index_length = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":550
+  /* "teacoder/encodingpack/dna_seq.pyx":558
  *         Index_length = self.index_length
  * 
  *         self.redundancy = redundancy             # <<<<<<<<<<<<<<
  * 
  *         t = self.trie
  */
-  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_redundancy, __pyx_v_redundancy) < 0) __PYX_ERR(0, 550, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(__pyx_v_self, __pyx_n_s_redundancy, __pyx_v_redundancy) < 0) __PYX_ERR(0, 558, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":552
+  /* "teacoder/encodingpack/dna_seq.pyx":560
  *         self.redundancy = redundancy
  * 
  *         t = self.trie             # <<<<<<<<<<<<<<
  * 
  *         map_file = [None]*self.strand_number
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 552, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_trie); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 560, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_t = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":554
+  /* "teacoder/encodingpack/dna_seq.pyx":562
  *         t = self.trie
  * 
  *         map_file = [None]*self.strand_number             # <<<<<<<<<<<<<<
  * 
  *         map_file = {}
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 554, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 562, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 554, __pyx_L1_error)
+  __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 562, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_INCREF(Py_None);
   __Pyx_GIVEREF(Py_None);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, Py_None)) __PYX_ERR(0, 554, __pyx_L1_error);
-  { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 554, __pyx_L1_error)
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, Py_None)) __PYX_ERR(0, 562, __pyx_L1_error);
+  { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_2, __pyx_t_1); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 562, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_temp);
     __Pyx_DECREF(__pyx_t_2);
     __pyx_t_2 = __pyx_temp;
@@ -18842,19 +18842,19 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
   __pyx_v_map_file = __pyx_t_2;
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":556
+  /* "teacoder/encodingpack/dna_seq.pyx":564
  *         map_file = [None]*self.strand_number
  * 
  *         map_file = {}             # <<<<<<<<<<<<<<
  * 
  *         with Timer("DNA Degeneration"):
  */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 556, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 564, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF_SET(__pyx_v_map_file, __pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":558
+  /* "teacoder/encodingpack/dna_seq.pyx":566
  *         map_file = {}
  * 
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -18862,7 +18862,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
  *             my_process = []
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Timer); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 558, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_Timer); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 566, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -18882,13 +18882,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_kp_s_DNA_Degeneration};
       __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 558, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 566, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 558, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 566, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 558, __pyx_L3_error)
+    __pyx_t_3 = __Pyx_PyObject_LookupSpecial(__pyx_t_2, __pyx_n_s_enter); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 566, __pyx_L3_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_t_6 = NULL;
     __pyx_t_4 = 0;
@@ -18908,7 +18908,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
       PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 558, __pyx_L3_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 566, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     }
@@ -18924,40 +18924,40 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         __Pyx_XGOTREF(__pyx_t_9);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":559
+          /* "teacoder/encodingpack/dna_seq.pyx":567
  * 
  *         with Timer("DNA Degeneration"):
  *             my_argv = []             # <<<<<<<<<<<<<<
  *             my_process = []
  *             for i in range(num_workers):
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 559, __pyx_L7_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 567, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_argv = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":560
+          /* "teacoder/encodingpack/dna_seq.pyx":568
  *         with Timer("DNA Degeneration"):
  *             my_argv = []
  *             my_process = []             # <<<<<<<<<<<<<<
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  */
-          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 560, __pyx_L7_error)
+          __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 568, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_v_my_process = ((PyObject*)__pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":561
+          /* "teacoder/encodingpack/dna_seq.pyx":569
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_erasure_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 561, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 569, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 561, __pyx_L7_error)
+          __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 569, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
@@ -18965,9 +18965,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
             __pyx_t_10 = 0;
             __pyx_t_11 = NULL;
           } else {
-            __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 561, __pyx_L7_error)
+            __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 569, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 561, __pyx_L7_error)
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 569, __pyx_L7_error)
           }
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
           for (;;) {
@@ -18976,28 +18976,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 561, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 569, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 561, __pyx_L7_error)
+                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 569, __pyx_L7_error)
                 #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 561, __pyx_L7_error)
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 569, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_1);
                 #endif
               } else {
                 {
                   Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
                   #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 561, __pyx_L7_error)
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 569, __pyx_L7_error)
                   #endif
                   if (__pyx_t_10 >= __pyx_temp) break;
                 }
                 #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 561, __pyx_L7_error)
+                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 569, __pyx_L7_error)
                 #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 561, __pyx_L7_error)
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 569, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_t_1);
                 #endif
               }
@@ -19007,7 +19007,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
                 PyObject* exc_type = PyErr_Occurred();
                 if (exc_type) {
                   if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 561, __pyx_L7_error)
+                  else __PYX_ERR(0, 569, __pyx_L7_error)
                 }
                 break;
               }
@@ -19016,24 +19016,24 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
             __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_1);
             __pyx_t_1 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":562
+            /* "teacoder/encodingpack/dna_seq.pyx":570
  *             my_process = []
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])             # <<<<<<<<<<<<<<
  *                 my_process.append(multiprocessing.Process(target=self.sub_erasure_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __pyx_t_3 = PySlice_New(__pyx_v_i, Py_None, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_list_file, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_6, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_Queue); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
             __pyx_t_6 = NULL;
@@ -19054,76 +19054,76 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
               PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
               __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 562, __pyx_L7_error)
+              if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 570, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             }
-            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 562, __pyx_L7_error)
+            __pyx_t_12 = PyList_New(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
             __Pyx_GIVEREF(__pyx_t_1);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_1)) __PYX_ERR(0, 562, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 0, __pyx_t_1)) __PYX_ERR(0, 570, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_3);
-            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 562, __pyx_L7_error);
+            if (__Pyx_PyList_SET_ITEM(__pyx_t_12, 1, __pyx_t_3)) __PYX_ERR(0, 570, __pyx_L7_error);
             __pyx_t_1 = 0;
             __pyx_t_3 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 562, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_argv, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 570, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":563
+            /* "teacoder/encodingpack/dna_seq.pyx":571
  *             for i in range(num_workers):
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_erasure_decode, args=(my_argv[i][0], my_argv[i][1]) ) )             # <<<<<<<<<<<<<<
  *                 my_process[i].start()
  * 
  */
-            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_multiprocessing); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_Process); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_erasure_decode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_sub_erasure_decode); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_1) < 0) __PYX_ERR(0, 563, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_target, __pyx_t_1) < 0) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_6);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_14 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_14);
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_GIVEREF(__pyx_t_6);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_6)) __PYX_ERR(0, 563, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_6)) __PYX_ERR(0, 571, __pyx_L7_error);
             __Pyx_GIVEREF(__pyx_t_14);
-            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_14)) __PYX_ERR(0, 563, __pyx_L7_error);
+            if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_14)) __PYX_ERR(0, 571, __pyx_L7_error);
             __pyx_t_6 = 0;
             __pyx_t_14 = 0;
-            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_1) < 0) __PYX_ERR(0, 563, __pyx_L7_error)
+            if (PyDict_SetItem(__pyx_t_12, __pyx_n_s_args, __pyx_t_1) < 0) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_1 = __Pyx_PyObject_Call(__pyx_t_3, __pyx_empty_tuple, __pyx_t_12); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_1); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 563, __pyx_L7_error)
+            __pyx_t_13 = __Pyx_PyList_Append(__pyx_v_my_process, __pyx_t_1); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 571, __pyx_L7_error)
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":564
+            /* "teacoder/encodingpack/dna_seq.pyx":572
  *                 my_argv.append([list_file[i::num_workers] , multiprocessing.Queue()])
  *                 my_process.append(multiprocessing.Process(target=self.sub_erasure_decode, args=(my_argv[i][0], my_argv[i][1]) ) )
  *                 my_process[i].start()             # <<<<<<<<<<<<<<
  * 
  *             for i in range(num_workers):
  */
-            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 564, __pyx_L7_error)
+            __pyx_t_12 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 572, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 564, __pyx_L7_error)
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_start); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 572, __pyx_L7_error)
             __Pyx_GOTREF(__pyx_t_3);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             __pyx_t_12 = NULL;
@@ -19144,13 +19144,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
               PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
               __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
               __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 564, __pyx_L7_error)
+              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 572, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
             }
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-            /* "teacoder/encodingpack/dna_seq.pyx":561
+            /* "teacoder/encodingpack/dna_seq.pyx":569
  *             my_argv = []
  *             my_process = []
  *             for i in range(num_workers):             # <<<<<<<<<<<<<<
@@ -19160,305 +19160,14 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":566
- *                 my_process[i].start()
- * 
- *             for i in range(num_workers):             # <<<<<<<<<<<<<<
- *                 tmp = my_argv[i][1].get()
- *                 # print(tmp)
- */
-          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 566, __pyx_L7_error)
-          __Pyx_GOTREF(__pyx_t_2);
-          __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 566, __pyx_L7_error)
-          __Pyx_GOTREF(__pyx_t_1);
-          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
-            __pyx_t_2 = __pyx_t_1; __Pyx_INCREF(__pyx_t_2);
-            __pyx_t_10 = 0;
-            __pyx_t_11 = NULL;
-          } else {
-            __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 566, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 566, __pyx_L7_error)
-          }
-          __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-          for (;;) {
-            if (likely(!__pyx_t_11)) {
-              if (likely(PyList_CheckExact(__pyx_t_2))) {
-                {
-                  Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
-                  #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 566, __pyx_L7_error)
-                  #endif
-                  if (__pyx_t_10 >= __pyx_temp) break;
-                }
-                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 566, __pyx_L7_error)
-                #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 566, __pyx_L7_error)
-                __Pyx_GOTREF(__pyx_t_1);
-                #endif
-              } else {
-                {
-                  Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
-                  #if !CYTHON_ASSUME_SAFE_MACROS
-                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 566, __pyx_L7_error)
-                  #endif
-                  if (__pyx_t_10 >= __pyx_temp) break;
-                }
-                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 566, __pyx_L7_error)
-                #else
-                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 566, __pyx_L7_error)
-                __Pyx_GOTREF(__pyx_t_1);
-                #endif
-              }
-            } else {
-              __pyx_t_1 = __pyx_t_11(__pyx_t_2);
-              if (unlikely(!__pyx_t_1)) {
-                PyObject* exc_type = PyErr_Occurred();
-                if (exc_type) {
-                  if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                  else __PYX_ERR(0, 566, __pyx_L7_error)
-                }
-                break;
-              }
-              __Pyx_GOTREF(__pyx_t_1);
-            }
-            __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_1);
-            __pyx_t_1 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":567
- * 
- *             for i in range(num_workers):
- *                 tmp = my_argv[i][1].get()             # <<<<<<<<<<<<<<
- *                 # print(tmp)
- *                 map_file.update(tmp)
- */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 567, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 567, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_12);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 567, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __pyx_t_12 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (likely(PyMethod_Check(__pyx_t_3))) {
-              __pyx_t_12 = PyMethod_GET_SELF(__pyx_t_3);
-              if (likely(__pyx_t_12)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_3);
-                __Pyx_INCREF(__pyx_t_12);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_3, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
-              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 567, __pyx_L7_error)
-              __Pyx_GOTREF(__pyx_t_1);
-              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            }
-            __Pyx_XDECREF_SET(__pyx_v_tmp, __pyx_t_1);
-            __pyx_t_1 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":569
- *                 tmp = my_argv[i][1].get()
- *                 # print(tmp)
- *                 map_file.update(tmp)             # <<<<<<<<<<<<<<
- *                 my_process[i].join()
- * 
- */
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 569, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (likely(PyMethod_Check(__pyx_t_3))) {
-              __pyx_t_12 = PyMethod_GET_SELF(__pyx_t_3);
-              if (likely(__pyx_t_12)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_3);
-                __Pyx_INCREF(__pyx_t_12);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_3, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_12, __pyx_v_tmp};
-              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
-              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 569, __pyx_L7_error)
-              __Pyx_GOTREF(__pyx_t_1);
-              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            }
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":570
- *                 # print(tmp)
- *                 map_file.update(tmp)
- *                 my_process[i].join()             # <<<<<<<<<<<<<<
- * 
- *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
- */
-            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 570, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 570, __pyx_L7_error)
-            __Pyx_GOTREF(__pyx_t_12);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = NULL;
-            __pyx_t_4 = 0;
-            #if CYTHON_UNPACK_METHODS
-            if (likely(PyMethod_Check(__pyx_t_12))) {
-              __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_12);
-              if (likely(__pyx_t_3)) {
-                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_12);
-                __Pyx_INCREF(__pyx_t_3);
-                __Pyx_INCREF(function);
-                __Pyx_DECREF_SET(__pyx_t_12, function);
-                __pyx_t_4 = 1;
-              }
-            }
-            #endif
-            {
-              PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
-              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
-              __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 570, __pyx_L7_error)
-              __Pyx_GOTREF(__pyx_t_1);
-              __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            }
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-
-            /* "teacoder/encodingpack/dna_seq.pyx":566
- *                 my_process[i].start()
- * 
- *             for i in range(num_workers):             # <<<<<<<<<<<<<<
- *                 tmp = my_argv[i][1].get()
- *                 # print(tmp)
- */
-          }
-          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-
-          /* "teacoder/encodingpack/dna_seq.pyx":573
- * 
- *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
- *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]             # <<<<<<<<<<<<<<
- *             for i in range(self.strand_number):
- *                 if i not in map_file:
- */
-          { /* enter inner scope */
-            __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_12 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_12);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = PyNumber_FloorDivide(__pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_3, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_1);
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-            __Pyx_GOTREF(__pyx_t_3);
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
-              __pyx_t_1 = __pyx_t_3; __Pyx_INCREF(__pyx_t_1);
-              __pyx_t_10 = 0;
-              __pyx_t_11 = NULL;
-            } else {
-              __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 573, __pyx_L21_error)
-              __Pyx_GOTREF(__pyx_t_1);
-              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 573, __pyx_L21_error)
-            }
-            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            for (;;) {
-              if (likely(!__pyx_t_11)) {
-                if (likely(PyList_CheckExact(__pyx_t_1))) {
-                  {
-                    Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
-                    #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 573, __pyx_L21_error)
-                    #endif
-                    if (__pyx_t_10 >= __pyx_temp) break;
-                  }
-                  #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_3 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_3); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 573, __pyx_L21_error)
-                  #else
-                  __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-                  __Pyx_GOTREF(__pyx_t_3);
-                  #endif
-                } else {
-                  {
-                    Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
-                    #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 573, __pyx_L21_error)
-                    #endif
-                    if (__pyx_t_10 >= __pyx_temp) break;
-                  }
-                  #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_3); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 573, __pyx_L21_error)
-                  #else
-                  __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-                  __Pyx_GOTREF(__pyx_t_3);
-                  #endif
-                }
-              } else {
-                __pyx_t_3 = __pyx_t_11(__pyx_t_1);
-                if (unlikely(!__pyx_t_3)) {
-                  PyObject* exc_type = PyErr_Occurred();
-                  if (exc_type) {
-                    if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                    else __PYX_ERR(0, 573, __pyx_L21_error)
-                  }
-                  break;
-                }
-                __Pyx_GOTREF(__pyx_t_3);
-              }
-              __Pyx_XDECREF_SET(__pyx_8genexpr2__pyx_v_i, __pyx_t_3);
-              __pyx_t_3 = 0;
-              __pyx_t_3 = PyList_New(0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 573, __pyx_L21_error)
-              __Pyx_GOTREF(__pyx_t_3);
-              if (unlikely(__Pyx_ListComp_Append(__pyx_t_2, (PyObject*)__pyx_t_3))) __PYX_ERR(0, 573, __pyx_L21_error)
-              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-            }
-            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-            __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_i); __pyx_8genexpr2__pyx_v_i = 0;
-            goto __pyx_L25_exit_scope;
-            __pyx_L21_error:;
-            __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_i); __pyx_8genexpr2__pyx_v_i = 0;
-            goto __pyx_L7_error;
-            __pyx_L25_exit_scope:;
-          } /* exit inner scope */
-          __pyx_v_erasure_pos = ((PyObject*)__pyx_t_2);
-          __pyx_t_2 = 0;
-
           /* "teacoder/encodingpack/dna_seq.pyx":574
- *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
- *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
- *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
- *                 if i not in map_file:
- *                     map_file[i] = [0] * block_len
+ *                 my_process[i].start()
+ * 
+ *             for i in range(num_workers):             # <<<<<<<<<<<<<<
+ *                 tmp = my_argv[i][1].get()
+ *                 # print(tmp)
  */
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 574, __pyx_L7_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_2, __pyx_n_s_num_workers); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 574, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 574, __pyx_L7_error)
           __Pyx_GOTREF(__pyx_t_1);
@@ -19520,72 +19229,363 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
             __pyx_t_1 = 0;
 
             /* "teacoder/encodingpack/dna_seq.pyx":575
+ * 
+ *             for i in range(num_workers):
+ *                 tmp = my_argv[i][1].get()             # <<<<<<<<<<<<<<
+ *                 # print(tmp)
+ *                 map_file.update(tmp)
+ */
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_argv, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 575, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_12 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 575, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_12);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_get); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 575, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+            __pyx_t_12 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (likely(PyMethod_Check(__pyx_t_3))) {
+              __pyx_t_12 = PyMethod_GET_SELF(__pyx_t_3);
+              if (likely(__pyx_t_12)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_3);
+                __Pyx_INCREF(__pyx_t_12);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_3, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_12, NULL};
+              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
+              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 575, __pyx_L7_error)
+              __Pyx_GOTREF(__pyx_t_1);
+              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            }
+            __Pyx_XDECREF_SET(__pyx_v_tmp, __pyx_t_1);
+            __pyx_t_1 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":577
+ *                 tmp = my_argv[i][1].get()
+ *                 # print(tmp)
+ *                 map_file.update(tmp)             # <<<<<<<<<<<<<<
+ *                 my_process[i].join()
+ * 
+ */
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_map_file, __pyx_n_s_update); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 577, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_12 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (likely(PyMethod_Check(__pyx_t_3))) {
+              __pyx_t_12 = PyMethod_GET_SELF(__pyx_t_3);
+              if (likely(__pyx_t_12)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_3);
+                __Pyx_INCREF(__pyx_t_12);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_3, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_12, __pyx_v_tmp};
+              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
+              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __Pyx_GOTREF(__pyx_t_1);
+              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            }
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":578
+ *                 # print(tmp)
+ *                 map_file.update(tmp)
+ *                 my_process[i].join()             # <<<<<<<<<<<<<<
+ * 
+ *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
+ */
+            __pyx_t_3 = __Pyx_PyObject_GetItem(__pyx_v_my_process, __pyx_v_i); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 578, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_join); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 578, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_12);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = NULL;
+            __pyx_t_4 = 0;
+            #if CYTHON_UNPACK_METHODS
+            if (likely(PyMethod_Check(__pyx_t_12))) {
+              __pyx_t_3 = PyMethod_GET_SELF(__pyx_t_12);
+              if (likely(__pyx_t_3)) {
+                PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_12);
+                __Pyx_INCREF(__pyx_t_3);
+                __Pyx_INCREF(function);
+                __Pyx_DECREF_SET(__pyx_t_12, function);
+                __pyx_t_4 = 1;
+              }
+            }
+            #endif
+            {
+              PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
+              __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
+              __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
+              if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 578, __pyx_L7_error)
+              __Pyx_GOTREF(__pyx_t_1);
+              __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+            }
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":574
+ *                 my_process[i].start()
+ * 
+ *             for i in range(num_workers):             # <<<<<<<<<<<<<<
+ *                 tmp = my_argv[i][1].get()
+ *                 # print(tmp)
+ */
+          }
+          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
+          /* "teacoder/encodingpack/dna_seq.pyx":581
+ * 
+ *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
+ *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]             # <<<<<<<<<<<<<<
+ *             for i in range(self.strand_number):
+ *                 if i not in map_file:
+ */
+          { /* enter inner scope */
+            __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_2);
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __pyx_t_12 = __Pyx_PyInt_SubtractObjC(__pyx_t_1, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_12);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = PyNumber_FloorDivide(__pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __pyx_t_1 = __Pyx_PyInt_AddObjC(__pyx_t_3, __pyx_int_1, 1, 0, 0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_1);
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            __pyx_t_3 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+            __Pyx_GOTREF(__pyx_t_3);
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            if (likely(PyList_CheckExact(__pyx_t_3)) || PyTuple_CheckExact(__pyx_t_3)) {
+              __pyx_t_1 = __pyx_t_3; __Pyx_INCREF(__pyx_t_1);
+              __pyx_t_10 = 0;
+              __pyx_t_11 = NULL;
+            } else {
+              __pyx_t_10 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 581, __pyx_L21_error)
+              __Pyx_GOTREF(__pyx_t_1);
+              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 581, __pyx_L21_error)
+            }
+            __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            for (;;) {
+              if (likely(!__pyx_t_11)) {
+                if (likely(PyList_CheckExact(__pyx_t_1))) {
+                  {
+                    Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
+                    #if !CYTHON_ASSUME_SAFE_MACROS
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 581, __pyx_L21_error)
+                    #endif
+                    if (__pyx_t_10 >= __pyx_temp) break;
+                  }
+                  #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                  __pyx_t_3 = PyList_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_3); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 581, __pyx_L21_error)
+                  #else
+                  __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+                  __Pyx_GOTREF(__pyx_t_3);
+                  #endif
+                } else {
+                  {
+                    Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
+                    #if !CYTHON_ASSUME_SAFE_MACROS
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 581, __pyx_L21_error)
+                    #endif
+                    if (__pyx_t_10 >= __pyx_temp) break;
+                  }
+                  #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                  __pyx_t_3 = PyTuple_GET_ITEM(__pyx_t_1, __pyx_t_10); __Pyx_INCREF(__pyx_t_3); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 581, __pyx_L21_error)
+                  #else
+                  __pyx_t_3 = __Pyx_PySequence_ITEM(__pyx_t_1, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+                  __Pyx_GOTREF(__pyx_t_3);
+                  #endif
+                }
+              } else {
+                __pyx_t_3 = __pyx_t_11(__pyx_t_1);
+                if (unlikely(!__pyx_t_3)) {
+                  PyObject* exc_type = PyErr_Occurred();
+                  if (exc_type) {
+                    if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
+                    else __PYX_ERR(0, 581, __pyx_L21_error)
+                  }
+                  break;
+                }
+                __Pyx_GOTREF(__pyx_t_3);
+              }
+              __Pyx_XDECREF_SET(__pyx_8genexpr2__pyx_v_i, __pyx_t_3);
+              __pyx_t_3 = 0;
+              __pyx_t_3 = PyList_New(0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 581, __pyx_L21_error)
+              __Pyx_GOTREF(__pyx_t_3);
+              if (unlikely(__Pyx_ListComp_Append(__pyx_t_2, (PyObject*)__pyx_t_3))) __PYX_ERR(0, 581, __pyx_L21_error)
+              __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+            }
+            __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+            __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_i); __pyx_8genexpr2__pyx_v_i = 0;
+            goto __pyx_L25_exit_scope;
+            __pyx_L21_error:;
+            __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_i); __pyx_8genexpr2__pyx_v_i = 0;
+            goto __pyx_L7_error;
+            __pyx_L25_exit_scope:;
+          } /* exit inner scope */
+          __pyx_v_erasure_pos = ((PyObject*)__pyx_t_2);
+          __pyx_t_2 = 0;
+
+          /* "teacoder/encodingpack/dna_seq.pyx":582
+ *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
+ *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
+ *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
+ *                 if i not in map_file:
+ *                     map_file[i] = [0] * block_len
+ */
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 582, __pyx_L7_error)
+          __Pyx_GOTREF(__pyx_t_2);
+          __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_2); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 582, __pyx_L7_error)
+          __Pyx_GOTREF(__pyx_t_1);
+          __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+          if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
+            __pyx_t_2 = __pyx_t_1; __Pyx_INCREF(__pyx_t_2);
+            __pyx_t_10 = 0;
+            __pyx_t_11 = NULL;
+          } else {
+            __pyx_t_10 = -1; __pyx_t_2 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 582, __pyx_L7_error)
+            __Pyx_GOTREF(__pyx_t_2);
+            __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 582, __pyx_L7_error)
+          }
+          __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+          for (;;) {
+            if (likely(!__pyx_t_11)) {
+              if (likely(PyList_CheckExact(__pyx_t_2))) {
+                {
+                  Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
+                  #if !CYTHON_ASSUME_SAFE_MACROS
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 582, __pyx_L7_error)
+                  #endif
+                  if (__pyx_t_10 >= __pyx_temp) break;
+                }
+                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                __pyx_t_1 = PyList_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 582, __pyx_L7_error)
+                #else
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 582, __pyx_L7_error)
+                __Pyx_GOTREF(__pyx_t_1);
+                #endif
+              } else {
+                {
+                  Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_2);
+                  #if !CYTHON_ASSUME_SAFE_MACROS
+                  if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 582, __pyx_L7_error)
+                  #endif
+                  if (__pyx_t_10 >= __pyx_temp) break;
+                }
+                #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+                __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_2, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 582, __pyx_L7_error)
+                #else
+                __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_2, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 582, __pyx_L7_error)
+                __Pyx_GOTREF(__pyx_t_1);
+                #endif
+              }
+            } else {
+              __pyx_t_1 = __pyx_t_11(__pyx_t_2);
+              if (unlikely(!__pyx_t_1)) {
+                PyObject* exc_type = PyErr_Occurred();
+                if (exc_type) {
+                  if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
+                  else __PYX_ERR(0, 582, __pyx_L7_error)
+                }
+                break;
+              }
+              __Pyx_GOTREF(__pyx_t_1);
+            }
+            __Pyx_XDECREF_SET(__pyx_v_i, __pyx_t_1);
+            __pyx_t_1 = 0;
+
+            /* "teacoder/encodingpack/dna_seq.pyx":583
  *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
  *                     map_file[i] = [0] * block_len
  *                     erasure_pos[i // self.ec.param.n].append(i % self.ec.param.n)
  */
-            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 575, __pyx_L7_error)
+            __pyx_t_15 = (__Pyx_PySequence_ContainsTF(__pyx_v_i, __pyx_v_map_file, Py_NE)); if (unlikely((__pyx_t_15 < 0))) __PYX_ERR(0, 583, __pyx_L7_error)
             if (__pyx_t_15) {
 
-              /* "teacoder/encodingpack/dna_seq.pyx":576
+              /* "teacoder/encodingpack/dna_seq.pyx":584
  *             for i in range(self.strand_number):
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len             # <<<<<<<<<<<<<<
  *                     erasure_pos[i // self.ec.param.n].append(i % self.ec.param.n)
  *                     # print(i)
  */
-              __pyx_t_1 = PyList_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 576, __pyx_L7_error)
+              __pyx_t_1 = PyList_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 584, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
               __Pyx_INCREF(__pyx_int_0);
               __Pyx_GIVEREF(__pyx_int_0);
-              if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 0, __pyx_int_0)) __PYX_ERR(0, 576, __pyx_L7_error);
-              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_1, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 576, __pyx_L7_error)
+              if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 0, __pyx_int_0)) __PYX_ERR(0, 584, __pyx_L7_error);
+              { PyObject* __pyx_temp = PyNumber_InPlaceMultiply(__pyx_t_1, __pyx_v_block_len); if (unlikely(!__pyx_temp)) __PYX_ERR(0, 584, __pyx_L7_error)
                 __Pyx_GOTREF(__pyx_temp);
                 __Pyx_DECREF(__pyx_t_1);
                 __pyx_t_1 = __pyx_temp;
               }
-              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_1) < 0))) __PYX_ERR(0, 576, __pyx_L7_error)
+              if (unlikely((PyObject_SetItem(__pyx_v_map_file, __pyx_v_i, __pyx_t_1) < 0))) __PYX_ERR(0, 584, __pyx_L7_error)
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-              /* "teacoder/encodingpack/dna_seq.pyx":577
+              /* "teacoder/encodingpack/dna_seq.pyx":585
  *                 if i not in map_file:
  *                     map_file[i] = [0] * block_len
  *                     erasure_pos[i // self.ec.param.n].append(i % self.ec.param.n)             # <<<<<<<<<<<<<<
  *                     # print(i)
  *             # print(erasure_pos)
  */
-              __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
-              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_param); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-              __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_n); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-              __pyx_t_3 = PyNumber_FloorDivide(__pyx_v_i, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_3 = PyNumber_FloorDivide(__pyx_v_i, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-              __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_erasure_pos, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_erasure_pos, __pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_1);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
-              __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_param); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_param); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_12);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_n); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_3 = __Pyx_PyObject_GetAttrStr(__pyx_t_12, __pyx_n_s_n); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_3);
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
-              __pyx_t_12 = PyNumber_Remainder(__pyx_v_i, __pyx_t_3); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_12 = PyNumber_Remainder(__pyx_v_i, __pyx_t_3); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_GOTREF(__pyx_t_12);
               __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-              __pyx_t_13 = __Pyx_PyObject_Append(__pyx_t_1, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 577, __pyx_L7_error)
+              __pyx_t_13 = __Pyx_PyObject_Append(__pyx_t_1, __pyx_t_12); if (unlikely(__pyx_t_13 == ((int)-1))) __PYX_ERR(0, 585, __pyx_L7_error)
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
               __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
 
-              /* "teacoder/encodingpack/dna_seq.pyx":575
+              /* "teacoder/encodingpack/dna_seq.pyx":583
  *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
  *             for i in range(self.strand_number):
  *                 if i not in map_file:             # <<<<<<<<<<<<<<
@@ -19594,7 +19594,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
  */
             }
 
-            /* "teacoder/encodingpack/dna_seq.pyx":574
+            /* "teacoder/encodingpack/dna_seq.pyx":582
  *             # erasure_pos = [[]] * ((self.strand_number - 1) // self.ec.param.n + 1)
  *             erasure_pos = [[] for i in range(((self.strand_number - 1) // self.ec.param.n + 1))]
  *             for i in range(self.strand_number):             # <<<<<<<<<<<<<<
@@ -19604,7 +19604,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
           }
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":580
+          /* "teacoder/encodingpack/dna_seq.pyx":588
  *                     # print(i)
  *             # print(erasure_pos)
  *             map_file = [map_file[i] for i in range(self.strand_number)]             # <<<<<<<<<<<<<<
@@ -19612,11 +19612,11 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
  *         with Timer("Erasure Coding Checks"):
  */
           { /* enter inner scope */
-            __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 580, __pyx_L32_error)
+            __pyx_t_2 = PyList_New(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 588, __pyx_L32_error)
             __Pyx_GOTREF(__pyx_t_2);
-            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 580, __pyx_L32_error)
+            __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_strand_number); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 588, __pyx_L32_error)
             __Pyx_GOTREF(__pyx_t_12);
-            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_12); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 580, __pyx_L32_error)
+            __pyx_t_1 = __Pyx_PyObject_CallOneArg(__pyx_builtin_range, __pyx_t_12); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 588, __pyx_L32_error)
             __Pyx_GOTREF(__pyx_t_1);
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
             if (likely(PyList_CheckExact(__pyx_t_1)) || PyTuple_CheckExact(__pyx_t_1)) {
@@ -19624,9 +19624,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
               __pyx_t_10 = 0;
               __pyx_t_11 = NULL;
             } else {
-              __pyx_t_10 = -1; __pyx_t_12 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 580, __pyx_L32_error)
+              __pyx_t_10 = -1; __pyx_t_12 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 588, __pyx_L32_error)
               __Pyx_GOTREF(__pyx_t_12);
-              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_12); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 580, __pyx_L32_error)
+              __pyx_t_11 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_12); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 588, __pyx_L32_error)
             }
             __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             for (;;) {
@@ -19635,28 +19635,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_12);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 580, __pyx_L32_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 588, __pyx_L32_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_1 = PyList_GET_ITEM(__pyx_t_12, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 580, __pyx_L32_error)
+                  __pyx_t_1 = PyList_GET_ITEM(__pyx_t_12, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 588, __pyx_L32_error)
                   #else
-                  __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_12, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 580, __pyx_L32_error)
+                  __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_12, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 588, __pyx_L32_error)
                   __Pyx_GOTREF(__pyx_t_1);
                   #endif
                 } else {
                   {
                     Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_12);
                     #if !CYTHON_ASSUME_SAFE_MACROS
-                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 580, __pyx_L32_error)
+                    if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 588, __pyx_L32_error)
                     #endif
                     if (__pyx_t_10 >= __pyx_temp) break;
                   }
                   #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-                  __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_12, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 580, __pyx_L32_error)
+                  __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_12, __pyx_t_10); __Pyx_INCREF(__pyx_t_1); __pyx_t_10++; if (unlikely((0 < 0))) __PYX_ERR(0, 588, __pyx_L32_error)
                   #else
-                  __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_12, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 580, __pyx_L32_error)
+                  __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_12, __pyx_t_10); __pyx_t_10++; if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 588, __pyx_L32_error)
                   __Pyx_GOTREF(__pyx_t_1);
                   #endif
                 }
@@ -19666,7 +19666,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
                   PyObject* exc_type = PyErr_Occurred();
                   if (exc_type) {
                     if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-                    else __PYX_ERR(0, 580, __pyx_L32_error)
+                    else __PYX_ERR(0, 588, __pyx_L32_error)
                   }
                   break;
                 }
@@ -19674,9 +19674,9 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
               }
               __Pyx_XDECREF_SET(__pyx_8genexpr3__pyx_v_i, __pyx_t_1);
               __pyx_t_1 = 0;
-              __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_8genexpr3__pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 580, __pyx_L32_error)
+              __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_map_file, __pyx_8genexpr3__pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 588, __pyx_L32_error)
               __Pyx_GOTREF(__pyx_t_1);
-              if (unlikely(__Pyx_ListComp_Append(__pyx_t_2, (PyObject*)__pyx_t_1))) __PYX_ERR(0, 580, __pyx_L32_error)
+              if (unlikely(__Pyx_ListComp_Append(__pyx_t_2, (PyObject*)__pyx_t_1))) __PYX_ERR(0, 588, __pyx_L32_error)
               __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
             }
             __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -19690,7 +19690,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
           __Pyx_DECREF_SET(__pyx_v_map_file, __pyx_t_2);
           __pyx_t_2 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":558
+          /* "teacoder/encodingpack/dna_seq.pyx":566
  *         map_file = {}
  * 
  *         with Timer("DNA Degeneration"):             # <<<<<<<<<<<<<<
@@ -19711,20 +19711,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.erasure_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 558, __pyx_L9_except_error)
+          if (__Pyx_GetException(&__pyx_t_2, &__pyx_t_12, &__pyx_t_1) < 0) __PYX_ERR(0, 566, __pyx_L9_except_error)
           __Pyx_XGOTREF(__pyx_t_2);
           __Pyx_XGOTREF(__pyx_t_12);
           __Pyx_XGOTREF(__pyx_t_1);
-          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 558, __pyx_L9_except_error)
+          __pyx_t_3 = PyTuple_Pack(3, __pyx_t_2, __pyx_t_12, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 566, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_3);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_3, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 558, __pyx_L9_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 566, __pyx_L9_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_15 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_15 < 0) __PYX_ERR(0, 558, __pyx_L9_except_error)
+          if (__pyx_t_15 < 0) __PYX_ERR(0, 566, __pyx_L9_except_error)
           __pyx_t_17 = (!__pyx_t_15);
           if (unlikely(__pyx_t_17)) {
             __Pyx_GIVEREF(__pyx_t_2);
@@ -19732,7 +19732,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
             __Pyx_XGIVEREF(__pyx_t_1);
             __Pyx_ErrRestoreWithState(__pyx_t_2, __pyx_t_12, __pyx_t_1);
             __pyx_t_2 = 0; __pyx_t_12 = 0; __pyx_t_1 = 0; 
-            __PYX_ERR(0, 558, __pyx_L9_except_error)
+            __PYX_ERR(0, 566, __pyx_L9_except_error)
           }
           __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
@@ -19758,7 +19758,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         if (__pyx_t_5) {
           __pyx_t_9 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 558, __pyx_L1_error)
+          if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 566, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_9);
           __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         }
@@ -19773,7 +19773,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
     __pyx_L40:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":582
+  /* "teacoder/encodingpack/dna_seq.pyx":590
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -19781,7 +19781,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
  *             data = self.ec.erasure_decode(dataEC, nonelist=erasure_pos)
  */
   /*with:*/ {
-    __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_Timer); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 582, __pyx_L1_error)
+    __Pyx_GetModuleGlobalName(__pyx_t_12, __pyx_n_s_Timer); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 590, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_12);
     __pyx_t_2 = NULL;
     __pyx_t_4 = 0;
@@ -19801,13 +19801,13 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
       PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_kp_s_Erasure_Coding_Checks};
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_12, __pyx_callargs+1-__pyx_t_4, 1+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 582, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 590, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
     }
-    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 582, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_exit_2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 590, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_5);
-    __pyx_t_2 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 582, __pyx_L41_error)
+    __pyx_t_2 = __Pyx_PyObject_LookupSpecial(__pyx_t_1, __pyx_n_s_enter); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 590, __pyx_L41_error)
     __Pyx_GOTREF(__pyx_t_2);
     __pyx_t_3 = NULL;
     __pyx_t_4 = 0;
@@ -19827,7 +19827,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_12 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+1-__pyx_t_4, 0+__pyx_t_4);
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 582, __pyx_L41_error)
+      if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 590, __pyx_L41_error)
       __Pyx_GOTREF(__pyx_t_12);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     }
@@ -19843,33 +19843,33 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         __Pyx_XGOTREF(__pyx_t_7);
         /*try:*/ {
 
-          /* "teacoder/encodingpack/dna_seq.pyx":583
+          /* "teacoder/encodingpack/dna_seq.pyx":591
  * 
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)             # <<<<<<<<<<<<<<
  *             data = self.ec.erasure_decode(dataEC, nonelist=erasure_pos)
  * 
  */
-          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_np); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_1);
-          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __pyx_t_12 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_array); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-          __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __pyx_t_1 = PyTuple_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_1);
           __Pyx_INCREF(__pyx_v_map_file);
           __Pyx_GIVEREF(__pyx_v_map_file);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_map_file)) __PYX_ERR(0, 583, __pyx_L45_error);
-          __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 583, __pyx_L45_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_v_map_file)) __PYX_ERR(0, 591, __pyx_L45_error);
+          __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_2);
-          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_n_s_np); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_3);
-          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_t_3, __pyx_n_s_uint8); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 583, __pyx_L45_error)
+          if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_dtype, __pyx_t_14) < 0) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_12, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 583, __pyx_L45_error)
+          __pyx_t_14 = __Pyx_PyObject_Call(__pyx_t_12, __pyx_t_1, __pyx_t_2); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 591, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_DECREF(__pyx_t_12); __pyx_t_12 = 0;
           __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -19877,28 +19877,28 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
           __pyx_v_dataEC = __pyx_t_14;
           __pyx_t_14 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":584
+          /* "teacoder/encodingpack/dna_seq.pyx":592
  *         with Timer("Erasure Coding Checks"):
  *             dataEC = np.array(map_file, dtype=np.uint8)
  *             data = self.ec.erasure_decode(dataEC, nonelist=erasure_pos)             # <<<<<<<<<<<<<<
  * 
  *         # print(data)
  */
-          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 584, __pyx_L45_error)
+          __pyx_t_14 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_n_s_ec); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 592, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_14);
-          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_14, __pyx_n_s_erasure_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 584, __pyx_L45_error)
+          __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_14, __pyx_n_s_erasure_decode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 592, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_2);
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
-          __pyx_t_14 = PyTuple_New(1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 584, __pyx_L45_error)
+          __pyx_t_14 = PyTuple_New(1); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 592, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_14);
           __Pyx_INCREF(__pyx_v_dataEC);
           __Pyx_GIVEREF(__pyx_v_dataEC);
-          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_14, 0, __pyx_v_dataEC)) __PYX_ERR(0, 584, __pyx_L45_error);
-          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 584, __pyx_L45_error)
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_14, 0, __pyx_v_dataEC)) __PYX_ERR(0, 592, __pyx_L45_error);
+          __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 592, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_1);
-          if (unlikely(!__pyx_v_erasure_pos)) { __Pyx_RaiseUnboundLocalError("erasure_pos"); __PYX_ERR(0, 584, __pyx_L45_error) }
-          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_nonelist, __pyx_v_erasure_pos) < 0) __PYX_ERR(0, 584, __pyx_L45_error)
-          __pyx_t_12 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_14, __pyx_t_1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 584, __pyx_L45_error)
+          if (unlikely(!__pyx_v_erasure_pos)) { __Pyx_RaiseUnboundLocalError("erasure_pos"); __PYX_ERR(0, 592, __pyx_L45_error) }
+          if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_nonelist, __pyx_v_erasure_pos) < 0) __PYX_ERR(0, 592, __pyx_L45_error)
+          __pyx_t_12 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_t_14, __pyx_t_1); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 592, __pyx_L45_error)
           __Pyx_GOTREF(__pyx_t_12);
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
           __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
@@ -19906,7 +19906,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
           __pyx_v_data = __pyx_t_12;
           __pyx_t_12 = 0;
 
-          /* "teacoder/encodingpack/dna_seq.pyx":582
+          /* "teacoder/encodingpack/dna_seq.pyx":590
  *             map_file = [map_file[i] for i in range(self.strand_number)]
  * 
  *         with Timer("Erasure Coding Checks"):             # <<<<<<<<<<<<<<
@@ -19927,20 +19927,20 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
         /*except:*/ {
           __Pyx_AddTraceback("teacoder.encodingpack.dna_seq.BioSys2.erasure_decode", __pyx_clineno, __pyx_lineno, __pyx_filename);
-          if (__Pyx_GetException(&__pyx_t_12, &__pyx_t_1, &__pyx_t_14) < 0) __PYX_ERR(0, 582, __pyx_L47_except_error)
+          if (__Pyx_GetException(&__pyx_t_12, &__pyx_t_1, &__pyx_t_14) < 0) __PYX_ERR(0, 590, __pyx_L47_except_error)
           __Pyx_XGOTREF(__pyx_t_12);
           __Pyx_XGOTREF(__pyx_t_1);
           __Pyx_XGOTREF(__pyx_t_14);
-          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_12, __pyx_t_1, __pyx_t_14); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 582, __pyx_L47_except_error)
+          __pyx_t_2 = PyTuple_Pack(3, __pyx_t_12, __pyx_t_1, __pyx_t_14); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 590, __pyx_L47_except_error)
           __Pyx_GOTREF(__pyx_t_2);
           __pyx_t_16 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_t_2, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 582, __pyx_L47_except_error)
+          if (unlikely(!__pyx_t_16)) __PYX_ERR(0, 590, __pyx_L47_except_error)
           __Pyx_GOTREF(__pyx_t_16);
           __pyx_t_17 = __Pyx_PyObject_IsTrue(__pyx_t_16);
           __Pyx_DECREF(__pyx_t_16); __pyx_t_16 = 0;
-          if (__pyx_t_17 < 0) __PYX_ERR(0, 582, __pyx_L47_except_error)
+          if (__pyx_t_17 < 0) __PYX_ERR(0, 590, __pyx_L47_except_error)
           __pyx_t_15 = (!__pyx_t_17);
           if (unlikely(__pyx_t_15)) {
             __Pyx_GIVEREF(__pyx_t_12);
@@ -19948,7 +19948,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
             __Pyx_XGIVEREF(__pyx_t_14);
             __Pyx_ErrRestoreWithState(__pyx_t_12, __pyx_t_1, __pyx_t_14);
             __pyx_t_12 = 0; __pyx_t_1 = 0; __pyx_t_14 = 0; 
-            __PYX_ERR(0, 582, __pyx_L47_except_error)
+            __PYX_ERR(0, 590, __pyx_L47_except_error)
           }
           __Pyx_XDECREF(__pyx_t_12); __pyx_t_12 = 0;
           __Pyx_XDECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -19974,7 +19974,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
         if (__pyx_t_5) {
           __pyx_t_7 = __Pyx_PyObject_Call(__pyx_t_5, __pyx_tuple_, NULL);
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 582, __pyx_L1_error)
+          if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 590, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
           __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
         }
@@ -19989,18 +19989,18 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_7dna_seq_7BioSys2_18erasure_d
     __pyx_L54:;
   }
 
-  /* "teacoder/encodingpack/dna_seq.pyx":587
+  /* "teacoder/encodingpack/dna_seq.pyx":595
  * 
  *         # print(data)
  *         return data             # <<<<<<<<<<<<<<
  */
   __Pyx_XDECREF(__pyx_r);
-  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 587, __pyx_L1_error) }
+  if (unlikely(!__pyx_v_data)) { __Pyx_RaiseUnboundLocalError("data"); __PYX_ERR(0, 595, __pyx_L1_error) }
   __Pyx_INCREF(__pyx_v_data);
   __pyx_r = __pyx_v_data;
   goto __pyx_L0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":545
+  /* "teacoder/encodingpack/dna_seq.pyx":553
  *         returnQueue.put(map_file)
  * 
  *     def erasure_decode(self, list_file, redundancy=999):             # <<<<<<<<<<<<<<
@@ -20265,11 +20265,11 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
 }
 /* #### Code section: cached_builtins ### */
 static CYTHON_SMALL_CODE int __Pyx_InitCachedBuiltins(void) {
-  __pyx_builtin_open = __Pyx_GetBuiltinName(__pyx_n_s_open); if (!__pyx_builtin_open) __PYX_ERR(0, 30, __pyx_L1_error)
-  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_n_s_print); if (!__pyx_builtin_print) __PYX_ERR(0, 59, __pyx_L1_error)
-  __pyx_builtin_range = __Pyx_GetBuiltinName(__pyx_n_s_range); if (!__pyx_builtin_range) __PYX_ERR(0, 93, __pyx_L1_error)
-  __pyx_builtin_exit = __Pyx_GetBuiltinName(__pyx_n_s_exit); if (!__pyx_builtin_exit) __PYX_ERR(0, 112, __pyx_L1_error)
-  __pyx_builtin_OverflowError = __Pyx_GetBuiltinName(__pyx_n_s_OverflowError); if (!__pyx_builtin_OverflowError) __PYX_ERR(0, 179, __pyx_L1_error)
+  __pyx_builtin_open = __Pyx_GetBuiltinName(__pyx_n_s_open); if (!__pyx_builtin_open) __PYX_ERR(0, 34, __pyx_L1_error)
+  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_n_s_print); if (!__pyx_builtin_print) __PYX_ERR(0, 63, __pyx_L1_error)
+  __pyx_builtin_range = __Pyx_GetBuiltinName(__pyx_n_s_range); if (!__pyx_builtin_range) __PYX_ERR(0, 97, __pyx_L1_error)
+  __pyx_builtin_exit = __Pyx_GetBuiltinName(__pyx_n_s_exit); if (!__pyx_builtin_exit) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_builtin_OverflowError = __Pyx_GetBuiltinName(__pyx_n_s_OverflowError); if (!__pyx_builtin_OverflowError) __PYX_ERR(0, 183, __pyx_L1_error)
   return 0;
   __pyx_L1_error:;
   return -1;
@@ -20280,250 +20280,250 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":30
+  /* "teacoder/encodingpack/dna_seq.pyx":34
  *         with Timer("init"):
  *             # Read invalid strands
  *             with open(invalid_strand_path) as f:             # <<<<<<<<<<<<<<
  *                 self.invalid = json.load(f)
  *                 # print(self.invalid)
  */
-  __pyx_tuple_ = PyTuple_Pack(3, Py_None, Py_None, Py_None); if (unlikely(!__pyx_tuple_)) __PYX_ERR(0, 30, __pyx_L1_error)
+  __pyx_tuple_ = PyTuple_Pack(3, Py_None, Py_None, Py_None); if (unlikely(!__pyx_tuple_)) __PYX_ERR(0, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple_);
   __Pyx_GIVEREF(__pyx_tuple_);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":287
+  /* "teacoder/encodingpack/dna_seq.pyx":291
  *             now = now.press[item]
  *             if not now.valid:
  *                 print("invalid primer left")             # <<<<<<<<<<<<<<
  * 
  *         all_block_length = self.block_len + self.hash_length +\
  */
-  __pyx_tuple__3 = PyTuple_Pack(1, __pyx_kp_s_invalid_primer_left); if (unlikely(!__pyx_tuple__3)) __PYX_ERR(0, 287, __pyx_L1_error)
+  __pyx_tuple__3 = PyTuple_Pack(1, __pyx_kp_s_invalid_primer_left); if (unlikely(!__pyx_tuple__3)) __PYX_ERR(0, 291, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__3);
   __Pyx_GIVEREF(__pyx_tuple__3);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":16
+  /* "teacoder/encodingpack/dna_seq.pyx":20
  * 
  * class BioSys1:
  *     def __init__(             # <<<<<<<<<<<<<<
  *             self,
  *             invalid_strand_path="data/invalid.json",
  */
-  __pyx_tuple__6 = PyTuple_Pack(13, __pyx_n_s_self, __pyx_n_s_invalid_strand_path, __pyx_n_s_dna_digits, __pyx_n_s_block_len, __pyx_n_s_hash_length, __pyx_n_s_dna_length, __pyx_n_s_index_length, __pyx_n_s_file_length, __pyx_n_s_k, __pyx_n_s_n, __pyx_n_s_f, __pyx_n_s_t, __pyx_n_s_inv); if (unlikely(!__pyx_tuple__6)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_tuple__6 = PyTuple_Pack(13, __pyx_n_s_self, __pyx_n_s_invalid_strand_path, __pyx_n_s_dna_digits, __pyx_n_s_block_len, __pyx_n_s_hash_length, __pyx_n_s_dna_length, __pyx_n_s_index_length, __pyx_n_s_file_length, __pyx_n_s_k, __pyx_n_s_n, __pyx_n_s_f, __pyx_n_s_t, __pyx_n_s_inv); if (unlikely(!__pyx_tuple__6)) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__6);
   __Pyx_GIVEREF(__pyx_tuple__6);
-  __pyx_codeobj__7 = (PyObject*)__Pyx_PyCode_New(10, 0, 0, 13, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__6, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_init_2, 16, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__7)) __PYX_ERR(0, 16, __pyx_L1_error)
-  __pyx_tuple__8 = PyTuple_Pack(9, ((PyObject*)__pyx_kp_s_data_invalid_json), ((PyObject *)__pyx_int_4), ((PyObject *)__pyx_int_50), ((PyObject *)__pyx_int_3), ((PyObject *)__pyx_int_280), ((PyObject *)__pyx_int_2), ((PyObject *)__pyx_int_100000000), ((PyObject *)__pyx_int_10), ((PyObject *)__pyx_int_14)); if (unlikely(!__pyx_tuple__8)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_codeobj__7 = (PyObject*)__Pyx_PyCode_New(10, 0, 0, 13, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__6, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_init_2, 20, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__7)) __PYX_ERR(0, 20, __pyx_L1_error)
+  __pyx_tuple__8 = PyTuple_Pack(9, ((PyObject*)__pyx_kp_s_data_invalid_json), ((PyObject *)__pyx_int_4), ((PyObject *)__pyx_int_50), ((PyObject *)__pyx_int_3), ((PyObject *)__pyx_int_280), ((PyObject *)__pyx_int_2), ((PyObject *)__pyx_int_100000000), ((PyObject *)__pyx_int_10), ((PyObject *)__pyx_int_14)); if (unlikely(!__pyx_tuple__8)) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__8);
   __Pyx_GIVEREF(__pyx_tuple__8);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":52
+  /* "teacoder/encodingpack/dna_seq.pyx":56
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length
  */
-  __pyx_tuple__9 = PyTuple_Pack(5, __pyx_n_s_self, __pyx_n_s_all_block_length, __pyx_n_s_a, __pyx_n_s_new_dna_len, __pyx_n_s_tmp); if (unlikely(!__pyx_tuple__9)) __PYX_ERR(0, 52, __pyx_L1_error)
+  __pyx_tuple__9 = PyTuple_Pack(5, __pyx_n_s_self, __pyx_n_s_all_block_length, __pyx_n_s_a, __pyx_n_s_new_dna_len, __pyx_n_s_tmp); if (unlikely(!__pyx_tuple__9)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__9);
   __Pyx_GIVEREF(__pyx_tuple__9);
-  __pyx_codeobj__10 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__9, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_shrink_dna_length, 52, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__10)) __PYX_ERR(0, 52, __pyx_L1_error)
+  __pyx_codeobj__10 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__9, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_shrink_dna_length, 56, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__10)) __PYX_ERR(0, 56, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":68
+  /* "teacoder/encodingpack/dna_seq.pyx":72
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
  *                     filename="data/hamlet.txt",
  *                     dnafilename="data/dna.json",
  */
-  __pyx_tuple__11 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_indent, __pyx_n_s_data, __pyx_n_s_list_file, __pyx_n_s_f); if (unlikely(!__pyx_tuple__11)) __PYX_ERR(0, 68, __pyx_L1_error)
+  __pyx_tuple__11 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_indent, __pyx_n_s_data, __pyx_n_s_list_file, __pyx_n_s_f); if (unlikely(!__pyx_tuple__11)) __PYX_ERR(0, 72, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__11);
   __Pyx_GIVEREF(__pyx_tuple__11);
-  __pyx_codeobj__12 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__11, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode_file, 68, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__12)) __PYX_ERR(0, 68, __pyx_L1_error)
-  __pyx_tuple__13 = PyTuple_Pack(3, ((PyObject*)__pyx_kp_s_data_hamlet_txt), ((PyObject*)__pyx_kp_s_data_dna_json), ((PyObject *)__pyx_int_0)); if (unlikely(!__pyx_tuple__13)) __PYX_ERR(0, 68, __pyx_L1_error)
+  __pyx_codeobj__12 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__11, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode_file, 72, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__12)) __PYX_ERR(0, 72, __pyx_L1_error)
+  __pyx_tuple__13 = PyTuple_Pack(3, ((PyObject*)__pyx_kp_s_data_hamlet_txt), ((PyObject*)__pyx_kp_s_data_dna_json), ((PyObject *)__pyx_int_0)); if (unlikely(!__pyx_tuple__13)) __PYX_ERR(0, 72, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__13);
   __Pyx_GIVEREF(__pyx_tuple__13);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":91
+  /* "teacoder/encodingpack/dna_seq.pyx":95
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):             # <<<<<<<<<<<<<<
  *         return_list2 = []
  *         for i in range(dataEC.shape[0]):
  */
-  __pyx_tuple__14 = PyTuple_Pack(11, __pyx_n_s_self, __pyx_n_s_dataEC, __pyx_n_s_return_list, __pyx_n_s_j, __pyx_n_s_return_list2, __pyx_n_s_i, __pyx_n_s_Data, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig, __pyx_n_s_NumWithSig, __pyx_n_s_DNA); if (unlikely(!__pyx_tuple__14)) __PYX_ERR(0, 91, __pyx_L1_error)
+  __pyx_tuple__14 = PyTuple_Pack(11, __pyx_n_s_self, __pyx_n_s_dataEC, __pyx_n_s_return_list, __pyx_n_s_j, __pyx_n_s_return_list2, __pyx_n_s_i, __pyx_n_s_Data, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig, __pyx_n_s_NumWithSig, __pyx_n_s_DNA); if (unlikely(!__pyx_tuple__14)) __PYX_ERR(0, 95, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__14);
   __Pyx_GIVEREF(__pyx_tuple__14);
-  __pyx_codeobj__15 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 11, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__14, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_encode, 91, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__15)) __PYX_ERR(0, 91, __pyx_L1_error)
+  __pyx_codeobj__15 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 11, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__14, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_encode, 95, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__15)) __PYX_ERR(0, 95, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":116
+  /* "teacoder/encodingpack/dna_seq.pyx":120
  *         return_list.put(return_list2)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
  *         # Erasure code
  */
-  __pyx_tuple__16 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_binaryData, __pyx_n_s_dataEC, __pyx_n_s_list_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i); if (unlikely(!__pyx_tuple__16)) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_tuple__16 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_binaryData, __pyx_n_s_dataEC, __pyx_n_s_list_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i); if (unlikely(!__pyx_tuple__16)) __PYX_ERR(0, 120, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__16);
   __Pyx_GIVEREF(__pyx_tuple__16);
-  __pyx_codeobj__17 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__16, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode, 116, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__17)) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_codeobj__17 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__16, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode, 120, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__17)) __PYX_ERR(0, 120, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":141
+  /* "teacoder/encodingpack/dna_seq.pyx":145
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):
  */
-  __pyx_tuple__18 = PyTuple_Pack(9, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_f, __pyx_n_s_list_file, __pyx_n_s_data, __pyx_n_s_writer, __pyx_n_s_i, __pyx_n_s_datai); if (unlikely(!__pyx_tuple__18)) __PYX_ERR(0, 141, __pyx_L1_error)
+  __pyx_tuple__18 = PyTuple_Pack(9, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_f, __pyx_n_s_list_file, __pyx_n_s_data, __pyx_n_s_writer, __pyx_n_s_i, __pyx_n_s_datai); if (unlikely(!__pyx_tuple__18)) __PYX_ERR(0, 145, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__18);
   __Pyx_GIVEREF(__pyx_tuple__18);
-  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 9, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__18, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode_file, 141, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(0, 141, __pyx_L1_error)
-  __pyx_tuple__20 = PyTuple_Pack(2, ((PyObject*)__pyx_kp_s_data_hamlet2_txt), ((PyObject*)__pyx_kp_s_data_dna_json)); if (unlikely(!__pyx_tuple__20)) __PYX_ERR(0, 141, __pyx_L1_error)
+  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 9, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__18, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode_file, 145, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(0, 145, __pyx_L1_error)
+  __pyx_tuple__20 = PyTuple_Pack(2, ((PyObject*)__pyx_kp_s_data_hamlet2_txt), ((PyObject*)__pyx_kp_s_data_dna_json)); if (unlikely(!__pyx_tuple__20)) __PYX_ERR(0, 145, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__20);
   __Pyx_GIVEREF(__pyx_tuple__20);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":158
+  /* "teacoder/encodingpack/dna_seq.pyx":162
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         map_file = {}
  * 
  */
-  __pyx_tuple__21 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_map_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data); if (unlikely(!__pyx_tuple__21)) __PYX_ERR(0, 158, __pyx_L1_error)
+  __pyx_tuple__21 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_map_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data); if (unlikely(!__pyx_tuple__21)) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__21);
   __Pyx_GIVEREF(__pyx_tuple__21);
-  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__21, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_decode, 158, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(0, 158, __pyx_L1_error)
+  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__21, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_decode, 162, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(0, 162, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":203
+  /* "teacoder/encodingpack/dna_seq.pyx":207
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_tuple__23 = PyTuple_Pack(14, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i, __pyx_n_s_tmp, __pyx_n_s_dataEC, __pyx_n_s_data, __pyx_n_s_i); if (unlikely(!__pyx_tuple__23)) __PYX_ERR(0, 203, __pyx_L1_error)
+  __pyx_tuple__23 = PyTuple_Pack(14, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i, __pyx_n_s_tmp, __pyx_n_s_dataEC, __pyx_n_s_data, __pyx_n_s_i); if (unlikely(!__pyx_tuple__23)) __PYX_ERR(0, 207, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__23);
   __Pyx_GIVEREF(__pyx_tuple__23);
-  __pyx_codeobj__24 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 14, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__23, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode, 203, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__24)) __PYX_ERR(0, 203, __pyx_L1_error)
+  __pyx_codeobj__24 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 14, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__23, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode, 207, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__24)) __PYX_ERR(0, 207, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":243
+  /* "teacoder/encodingpack/dna_seq.pyx":247
  * 
  * class BioSys2:
  *     def __init__(             # <<<<<<<<<<<<<<
  *             self,
  *             invalid_strand_path="data/invalid_primer.json",
  */
-  __pyx_tuple__25 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_invalid_strand_path, __pyx_n_s_dna_digits, __pyx_n_s_block_len, __pyx_n_s_hash_length, __pyx_n_s_dna_length, __pyx_n_s_index_length, __pyx_n_s_file_length, __pyx_n_s_k, __pyx_n_s_n, __pyx_n_s_primer_l, __pyx_n_s_primer_r, __pyx_n_s_primer_lib, __pyx_n_s_f, __pyx_n_s_t, __pyx_n_s_inv); if (unlikely(!__pyx_tuple__25)) __PYX_ERR(0, 243, __pyx_L1_error)
+  __pyx_tuple__25 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_invalid_strand_path, __pyx_n_s_dna_digits, __pyx_n_s_block_len, __pyx_n_s_hash_length, __pyx_n_s_dna_length, __pyx_n_s_index_length, __pyx_n_s_file_length, __pyx_n_s_k, __pyx_n_s_n, __pyx_n_s_primer_l, __pyx_n_s_primer_r, __pyx_n_s_primer_lib, __pyx_n_s_f, __pyx_n_s_t, __pyx_n_s_inv); if (unlikely(!__pyx_tuple__25)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__25);
   __Pyx_GIVEREF(__pyx_tuple__25);
-  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(13, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__25, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_init_2, 243, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(0, 243, __pyx_L1_error)
-  __pyx_tuple__27 = PyTuple_Pack(12, ((PyObject*)__pyx_kp_s_data_invalid_primer_json), ((PyObject *)__pyx_int_4), ((PyObject *)__pyx_int_50), ((PyObject *)__pyx_int_3), ((PyObject *)__pyx_int_280), ((PyObject *)__pyx_int_2), ((PyObject *)__pyx_int_100000000), ((PyObject *)__pyx_int_10), ((PyObject *)__pyx_int_14), ((PyObject*)__pyx_kp_s__2), ((PyObject*)__pyx_kp_s__2), ((PyObject*)__pyx_kp_s_data_primer_json)); if (unlikely(!__pyx_tuple__27)) __PYX_ERR(0, 243, __pyx_L1_error)
+  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(13, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__25, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_init_2, 247, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(0, 247, __pyx_L1_error)
+  __pyx_tuple__27 = PyTuple_Pack(12, ((PyObject*)__pyx_kp_s_data_invalid_primer_json), ((PyObject *)__pyx_int_4), ((PyObject *)__pyx_int_50), ((PyObject *)__pyx_int_3), ((PyObject *)__pyx_int_280), ((PyObject *)__pyx_int_2), ((PyObject *)__pyx_int_100000000), ((PyObject *)__pyx_int_10), ((PyObject *)__pyx_int_14), ((PyObject*)__pyx_kp_s__2), ((PyObject*)__pyx_kp_s__2), ((PyObject*)__pyx_kp_s_data_primer_json)); if (unlikely(!__pyx_tuple__27)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__27);
   __Pyx_GIVEREF(__pyx_tuple__27);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":282
+  /* "teacoder/encodingpack/dna_seq.pyx":286
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
  *         now = self.trie.root
  *         for item in self.trie.primer_l_list:
  */
-  __pyx_tuple__28 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_now, __pyx_n_s_item, __pyx_n_s_all_block_length, __pyx_n_s_a, __pyx_n_s_new_dna_len, __pyx_n_s_tmp); if (unlikely(!__pyx_tuple__28)) __PYX_ERR(0, 282, __pyx_L1_error)
+  __pyx_tuple__28 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_now, __pyx_n_s_item, __pyx_n_s_all_block_length, __pyx_n_s_a, __pyx_n_s_new_dna_len, __pyx_n_s_tmp); if (unlikely(!__pyx_tuple__28)) __PYX_ERR(0, 286, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__28);
   __Pyx_GIVEREF(__pyx_tuple__28);
-  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_shrink_dna_length, 282, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(0, 282, __pyx_L1_error)
+  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_shrink_dna_length, 286, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(0, 286, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":305
+  /* "teacoder/encodingpack/dna_seq.pyx":309
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
  *                     filename="data/hamlet.txt",
  *                     dnafilename="data/dna.json",
  */
-  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__11, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode_file, 305, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(0, 305, __pyx_L1_error)
+  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__11, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode_file, 309, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(0, 309, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":328
+  /* "teacoder/encodingpack/dna_seq.pyx":332
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC, return_list, j):             # <<<<<<<<<<<<<<
  *         list_file = []
  *         for i in range(dataEC.shape[0]):
  */
-  __pyx_tuple__31 = PyTuple_Pack(11, __pyx_n_s_self, __pyx_n_s_dataEC, __pyx_n_s_return_list, __pyx_n_s_j, __pyx_n_s_list_file, __pyx_n_s_i, __pyx_n_s_Data, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig, __pyx_n_s_NumWithSig, __pyx_n_s_DNA); if (unlikely(!__pyx_tuple__31)) __PYX_ERR(0, 328, __pyx_L1_error)
+  __pyx_tuple__31 = PyTuple_Pack(11, __pyx_n_s_self, __pyx_n_s_dataEC, __pyx_n_s_return_list, __pyx_n_s_j, __pyx_n_s_list_file, __pyx_n_s_i, __pyx_n_s_Data, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig, __pyx_n_s_NumWithSig, __pyx_n_s_DNA); if (unlikely(!__pyx_tuple__31)) __PYX_ERR(0, 332, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__31);
   __Pyx_GIVEREF(__pyx_tuple__31);
-  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 11, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__31, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_encode, 328, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(0, 328, __pyx_L1_error)
+  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 11, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__31, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_encode, 332, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(0, 332, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":352
+  /* "teacoder/encodingpack/dna_seq.pyx":356
  *         return_list.put(list_file)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
- *         # Erasure code
+ *         #StartProfiler("output.prof")
  */
-  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__16, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode, 352, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(0, 352, __pyx_L1_error)
+  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__16, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_encode, 356, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(0, 356, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":376
+  /* "teacoder/encodingpack/dna_seq.pyx":384
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
  *                     dnafilename="data/dna.json",
  *                     redun=9999):
  */
-  __pyx_tuple__34 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_redun, __pyx_n_s_f, __pyx_n_s_list_file, __pyx_n_s_data, __pyx_n_s_writer, __pyx_n_s_i, __pyx_n_s_datai); if (unlikely(!__pyx_tuple__34)) __PYX_ERR(0, 376, __pyx_L1_error)
+  __pyx_tuple__34 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_dnafilename, __pyx_n_s_redun, __pyx_n_s_f, __pyx_n_s_list_file, __pyx_n_s_data, __pyx_n_s_writer, __pyx_n_s_i, __pyx_n_s_datai); if (unlikely(!__pyx_tuple__34)) __PYX_ERR(0, 384, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__34);
   __Pyx_GIVEREF(__pyx_tuple__34);
-  __pyx_codeobj__35 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__34, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode_file, 376, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__35)) __PYX_ERR(0, 376, __pyx_L1_error)
-  __pyx_tuple__36 = PyTuple_Pack(3, ((PyObject*)__pyx_kp_s_data_hamlet2_txt), ((PyObject*)__pyx_kp_s_data_dna_json), ((PyObject *)__pyx_int_9999)); if (unlikely(!__pyx_tuple__36)) __PYX_ERR(0, 376, __pyx_L1_error)
+  __pyx_codeobj__35 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__34, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode_file, 384, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__35)) __PYX_ERR(0, 384, __pyx_L1_error)
+  __pyx_tuple__36 = PyTuple_Pack(3, ((PyObject*)__pyx_kp_s_data_hamlet2_txt), ((PyObject*)__pyx_kp_s_data_dna_json), ((PyObject *)__pyx_int_9999)); if (unlikely(!__pyx_tuple__36)) __PYX_ERR(0, 384, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__36);
   __Pyx_GIVEREF(__pyx_tuple__36);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":395
+  /* "teacoder/encodingpack/dna_seq.pyx":403
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_tuple__37 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data); if (unlikely(!__pyx_tuple__37)) __PYX_ERR(0, 395, __pyx_L1_error)
+  __pyx_tuple__37 = PyTuple_Pack(16, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data); if (unlikely(!__pyx_tuple__37)) __PYX_ERR(0, 403, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__37);
   __Pyx_GIVEREF(__pyx_tuple__37);
-  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__37, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_decode, 395, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(0, 395, __pyx_L1_error)
+  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 16, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__37, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_decode, 403, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(0, 403, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":443
+  /* "teacoder/encodingpack/dna_seq.pyx":451
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 14, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__23, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode, 443, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 14, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__23, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_decode, 451, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(0, 451, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":479
+  /* "teacoder/encodingpack/dna_seq.pyx":487
  *         return data
  * 
  *     def sub_erasure_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         map_file = {}
  * 
  */
-  __pyx_tuple__40 = PyTuple_Pack(20, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_map_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_redundancy, __pyx_n_s_t, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data, __pyx_n_s_tmp, __pyx_n_s_size_of_this_block, __pyx_n_s_size_of_this_block2); if (unlikely(!__pyx_tuple__40)) __PYX_ERR(0, 479, __pyx_L1_error)
+  __pyx_tuple__40 = PyTuple_Pack(20, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_returnQueue, __pyx_n_s_map_file, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_redundancy, __pyx_n_s_t, __pyx_n_s_i, __pyx_n_s_DNA, __pyx_n_s_NumWithSig, __pyx_n_s_DataWithSig, __pyx_n_s_DataWithIndex, __pyx_n_s_DataWithSig2, __pyx_n_s_index, __pyx_n_s_Data, __pyx_n_s_tmp, __pyx_n_s_size_of_this_block, __pyx_n_s_size_of_this_block2); if (unlikely(!__pyx_tuple__40)) __PYX_ERR(0, 487, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__40);
   __Pyx_GIVEREF(__pyx_tuple__40);
-  __pyx_codeobj__41 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 20, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__40, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_erasure_decode, 479, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__41)) __PYX_ERR(0, 479, __pyx_L1_error)
+  __pyx_codeobj__41 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 20, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__40, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_sub_erasure_decode, 487, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__41)) __PYX_ERR(0, 487, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":545
+  /* "teacoder/encodingpack/dna_seq.pyx":553
  *         returnQueue.put(map_file)
  * 
  *     def erasure_decode(self, list_file, redundancy=999):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_tuple__42 = PyTuple_Pack(17, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_redundancy, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i, __pyx_n_s_tmp, __pyx_n_s_erasure_pos, __pyx_n_s_dataEC, __pyx_n_s_data, __pyx_n_s_i, __pyx_n_s_i); if (unlikely(!__pyx_tuple__42)) __PYX_ERR(0, 545, __pyx_L1_error)
+  __pyx_tuple__42 = PyTuple_Pack(17, __pyx_n_s_self, __pyx_n_s_list_file, __pyx_n_s_redundancy, __pyx_n_s_block_len, __pyx_n_s_HashLength, __pyx_n_s_Index_length, __pyx_n_s_t, __pyx_n_s_map_file, __pyx_n_s_my_argv, __pyx_n_s_my_process, __pyx_n_s_i, __pyx_n_s_tmp, __pyx_n_s_erasure_pos, __pyx_n_s_dataEC, __pyx_n_s_data, __pyx_n_s_i, __pyx_n_s_i); if (unlikely(!__pyx_tuple__42)) __PYX_ERR(0, 553, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__42);
   __Pyx_GIVEREF(__pyx_tuple__42);
-  __pyx_codeobj__43 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 17, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__42, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_erasure_decode, 545, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__43)) __PYX_ERR(0, 545, __pyx_L1_error)
-  __pyx_tuple__44 = PyTuple_Pack(1, ((PyObject *)__pyx_int_999)); if (unlikely(!__pyx_tuple__44)) __PYX_ERR(0, 545, __pyx_L1_error)
+  __pyx_codeobj__43 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 17, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__42, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_teacoder_encodingpack_dna_seq_py, __pyx_n_s_erasure_decode, 553, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__43)) __PYX_ERR(0, 553, __pyx_L1_error)
+  __pyx_tuple__44 = PyTuple_Pack(1, ((PyObject *)__pyx_int_999)); if (unlikely(!__pyx_tuple__44)) __PYX_ERR(0, 553, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__44);
   __Pyx_GIVEREF(__pyx_tuple__44);
   __Pyx_RefNannyFinishContext();
@@ -21090,7 +21090,7 @@ if (!__Pyx_RefNanny) {
  * import multiprocessing
  * from multiprocessing import Pipe             # <<<<<<<<<<<<<<
  * 
- * num_workers:int = 8
+ * #from google_perftools_wrapped import StartProfiler, StopProfiler
  */
   __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 11, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
@@ -21106,297 +21106,297 @@ if (!__Pyx_RefNanny) {
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":13
- * from multiprocessing import Pipe
+  /* "teacoder/encodingpack/dna_seq.pyx":17
+ * 
  * 
  * num_workers:int = 8             # <<<<<<<<<<<<<<
  * 
  * class BioSys1:
  */
-  if (PyDict_SetItem(__pyx_d, __pyx_n_s_num_workers, __pyx_int_8) < 0) __PYX_ERR(0, 13, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_d, __pyx_n_s_num_workers, __pyx_int_8) < 0) __PYX_ERR(0, 17, __pyx_L1_error)
 
-  /* "teacoder/encodingpack/dna_seq.pyx":15
+  /* "teacoder/encodingpack/dna_seq.pyx":19
  * num_workers:int = 8
  * 
  * class BioSys1:             # <<<<<<<<<<<<<<
  *     def __init__(
  *             self,
  */
-  __pyx_t_3 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_empty_tuple, __pyx_n_s_BioSys1, __pyx_n_s_BioSys1, (PyObject *) NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, (PyObject *) NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 15, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_empty_tuple, __pyx_n_s_BioSys1, __pyx_n_s_BioSys1, (PyObject *) NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, (PyObject *) NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 19, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":16
+  /* "teacoder/encodingpack/dna_seq.pyx":20
  * 
  * class BioSys1:
  *     def __init__(             # <<<<<<<<<<<<<<
  *             self,
  *             invalid_strand_path="data/invalid.json",
  */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_return, __pyx_n_s_None) < 0) __PYX_ERR(0, 16, __pyx_L1_error)
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_1__init__, 0, __pyx_n_s_BioSys1___init, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__7)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_return, __pyx_n_s_None) < 0) __PYX_ERR(0, 20, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_1__init__, 0, __pyx_n_s_BioSys1___init, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__7)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__8);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_4, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_init_2, __pyx_t_4) < 0) __PYX_ERR(0, 16, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_init_2, __pyx_t_4) < 0) __PYX_ERR(0, 20, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":52
+  /* "teacoder/encodingpack/dna_seq.pyx":56
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
  *         all_block_length = self.block_len + self.hash_length +\
  *             self.index_length
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_3shrink_dna_length, 0, __pyx_n_s_BioSys1_shrink_dna_length, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__10)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 52, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_3shrink_dna_length, 0, __pyx_n_s_BioSys1_shrink_dna_length, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__10)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_shrink_dna_length, __pyx_t_4) < 0) __PYX_ERR(0, 52, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_shrink_dna_length, __pyx_t_4) < 0) __PYX_ERR(0, 56, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":68
+  /* "teacoder/encodingpack/dna_seq.pyx":72
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
  *                     filename="data/hamlet.txt",
  *                     dnafilename="data/dna.json",
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_5encode_file, 0, __pyx_n_s_BioSys1_encode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__12)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 68, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_5encode_file, 0, __pyx_n_s_BioSys1_encode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__12)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 72, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__13);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode_file, __pyx_t_4) < 0) __PYX_ERR(0, 68, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode_file, __pyx_t_4) < 0) __PYX_ERR(0, 72, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":91
+  /* "teacoder/encodingpack/dna_seq.pyx":95
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC:np.ndarray, return_list, j: int):             # <<<<<<<<<<<<<<
  *         return_list2 = []
  *         for i in range(dataEC.shape[0]):
  */
-  __pyx_t_4 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 91, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 95, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_t_4, __pyx_n_s_dataEC, __pyx_kp_s_np_ndarray) < 0) __PYX_ERR(0, 91, __pyx_L1_error)
-  if (PyDict_SetItem(__pyx_t_4, __pyx_n_s_j, __pyx_n_s_int) < 0) __PYX_ERR(0, 91, __pyx_L1_error)
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_7sub_encode, 0, __pyx_n_s_BioSys1_sub_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 91, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_n_s_dataEC, __pyx_kp_s_np_ndarray) < 0) __PYX_ERR(0, 95, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_4, __pyx_n_s_j, __pyx_n_s_int) < 0) __PYX_ERR(0, 95, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_7sub_encode, 0, __pyx_n_s_BioSys1_sub_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 95, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_2, __pyx_t_4);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_encode, __pyx_t_2) < 0) __PYX_ERR(0, 91, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_encode, __pyx_t_2) < 0) __PYX_ERR(0, 95, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":116
+  /* "teacoder/encodingpack/dna_seq.pyx":120
  *         return_list.put(return_list2)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
  *         # Erasure code
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_9encode, 0, __pyx_n_s_BioSys1_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_9encode, 0, __pyx_n_s_BioSys1_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 120, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode, __pyx_t_2) < 0) __PYX_ERR(0, 116, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode, __pyx_t_2) < 0) __PYX_ERR(0, 120, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":141
+  /* "teacoder/encodingpack/dna_seq.pyx":145
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
  *                     dnafilename="data/dna.json"):
  *         with Timer("Read DNA"):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_11decode_file, 0, __pyx_n_s_BioSys1_decode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 141, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_11decode_file, 0, __pyx_n_s_BioSys1_decode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 145, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_tuple__20);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode_file, __pyx_t_2) < 0) __PYX_ERR(0, 141, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode_file, __pyx_t_2) < 0) __PYX_ERR(0, 145, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":158
+  /* "teacoder/encodingpack/dna_seq.pyx":162
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         map_file = {}
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_13sub_decode, 0, __pyx_n_s_BioSys1_sub_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 158, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_13sub_decode, 0, __pyx_n_s_BioSys1_sub_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_decode, __pyx_t_2) < 0) __PYX_ERR(0, 158, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_decode, __pyx_t_2) < 0) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":203
+  /* "teacoder/encodingpack/dna_seq.pyx":207
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_15decode, 0, __pyx_n_s_BioSys1_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 203, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys1_15decode, 0, __pyx_n_s_BioSys1_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 207, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode, __pyx_t_2) < 0) __PYX_ERR(0, 203, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode, __pyx_t_2) < 0) __PYX_ERR(0, 207, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":15
+  /* "teacoder/encodingpack/dna_seq.pyx":19
  * num_workers:int = 8
  * 
  * class BioSys1:             # <<<<<<<<<<<<<<
  *     def __init__(
  *             self,
  */
-  __pyx_t_2 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_n_s_BioSys1, __pyx_empty_tuple, __pyx_t_3, NULL, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 15, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_n_s_BioSys1, __pyx_empty_tuple, __pyx_t_3, NULL, 0, 0); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 19, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_d, __pyx_n_s_BioSys1, __pyx_t_2) < 0) __PYX_ERR(0, 15, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_d, __pyx_n_s_BioSys1, __pyx_t_2) < 0) __PYX_ERR(0, 19, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":242
+  /* "teacoder/encodingpack/dna_seq.pyx":246
  * 
  * 
  * class BioSys2:             # <<<<<<<<<<<<<<
  *     def __init__(
  *             self,
  */
-  __pyx_t_3 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_empty_tuple, __pyx_n_s_BioSys2, __pyx_n_s_BioSys2, (PyObject *) NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, (PyObject *) NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 242, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_Py3MetaclassPrepare((PyObject *) NULL, __pyx_empty_tuple, __pyx_n_s_BioSys2, __pyx_n_s_BioSys2, (PyObject *) NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, (PyObject *) NULL); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 246, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
 
-  /* "teacoder/encodingpack/dna_seq.pyx":243
+  /* "teacoder/encodingpack/dna_seq.pyx":247
  * 
  * class BioSys2:
  *     def __init__(             # <<<<<<<<<<<<<<
  *             self,
  *             invalid_strand_path="data/invalid_primer.json",
  */
-  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 243, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_return, __pyx_n_s_None) < 0) __PYX_ERR(0, 243, __pyx_L1_error)
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_1__init__, 0, __pyx_n_s_BioSys2___init, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 243, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_return, __pyx_n_s_None) < 0) __PYX_ERR(0, 247, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_1__init__, 0, __pyx_n_s_BioSys2___init, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__27);
   __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_4, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_init_2, __pyx_t_4) < 0) __PYX_ERR(0, 243, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_init_2, __pyx_t_4) < 0) __PYX_ERR(0, 247, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":282
+  /* "teacoder/encodingpack/dna_seq.pyx":286
  *             self.file_length = file_length
  * 
  *     def shrink_dna_length(self):             # <<<<<<<<<<<<<<
  *         now = self.trie.root
  *         for item in self.trie.primer_l_list:
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_3shrink_dna_length, 0, __pyx_n_s_BioSys2_shrink_dna_length, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 282, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_3shrink_dna_length, 0, __pyx_n_s_BioSys2_shrink_dna_length, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 286, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_shrink_dna_length, __pyx_t_4) < 0) __PYX_ERR(0, 282, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_shrink_dna_length, __pyx_t_4) < 0) __PYX_ERR(0, 286, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":305
+  /* "teacoder/encodingpack/dna_seq.pyx":309
  *         )
  * 
  *     def encode_file(self,             # <<<<<<<<<<<<<<
  *                     filename="data/hamlet.txt",
  *                     dnafilename="data/dna.json",
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_5encode_file, 0, __pyx_n_s_BioSys2_encode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 305, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_5encode_file, 0, __pyx_n_s_BioSys2_encode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 309, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__13);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode_file, __pyx_t_4) < 0) __PYX_ERR(0, 305, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode_file, __pyx_t_4) < 0) __PYX_ERR(0, 309, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":328
+  /* "teacoder/encodingpack/dna_seq.pyx":332
  *                 json.dump(list_file, f, indent=indent)
  * 
  *     def sub_encode(self, dataEC, return_list, j):             # <<<<<<<<<<<<<<
  *         list_file = []
  *         for i in range(dataEC.shape[0]):
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_7sub_encode, 0, __pyx_n_s_BioSys2_sub_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 328, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_7sub_encode, 0, __pyx_n_s_BioSys2_sub_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 332, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_encode, __pyx_t_4) < 0) __PYX_ERR(0, 328, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_encode, __pyx_t_4) < 0) __PYX_ERR(0, 332, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":352
+  /* "teacoder/encodingpack/dna_seq.pyx":356
  *         return_list.put(list_file)
  * 
  *     def encode(self, binaryData):             # <<<<<<<<<<<<<<
  * 
- *         # Erasure code
+ *         #StartProfiler("output.prof")
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_9encode, 0, __pyx_n_s_BioSys2_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 352, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_9encode, 0, __pyx_n_s_BioSys2_encode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 356, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode, __pyx_t_4) < 0) __PYX_ERR(0, 352, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_encode, __pyx_t_4) < 0) __PYX_ERR(0, 356, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":376
+  /* "teacoder/encodingpack/dna_seq.pyx":384
  *         return list_file
  * 
  *     def decode_file(self, filename="data/hamlet2.txt",             # <<<<<<<<<<<<<<
  *                     dnafilename="data/dna.json",
  *                     redun=9999):
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_11decode_file, 0, __pyx_n_s_BioSys2_decode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__35)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 376, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_11decode_file, 0, __pyx_n_s_BioSys2_decode_file, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__35)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 384, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__36);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode_file, __pyx_t_4) < 0) __PYX_ERR(0, 376, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode_file, __pyx_t_4) < 0) __PYX_ERR(0, 384, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":395
+  /* "teacoder/encodingpack/dna_seq.pyx":403
  *                 writer.writeBytes(bytes(datai))
  * 
  *     def sub_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_13sub_decode, 0, __pyx_n_s_BioSys2_sub_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 395, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_13sub_decode, 0, __pyx_n_s_BioSys2_sub_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 403, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_decode, __pyx_t_4) < 0) __PYX_ERR(0, 395, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_decode, __pyx_t_4) < 0) __PYX_ERR(0, 403, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":443
+  /* "teacoder/encodingpack/dna_seq.pyx":451
  *         returnQueue.put(map_file)
  * 
  *     def decode(self, list_file):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_15decode, 0, __pyx_n_s_BioSys2_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 443, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_15decode, 0, __pyx_n_s_BioSys2_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 451, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode, __pyx_t_4) < 0) __PYX_ERR(0, 443, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_decode, __pyx_t_4) < 0) __PYX_ERR(0, 451, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":479
+  /* "teacoder/encodingpack/dna_seq.pyx":487
  *         return data
  * 
  *     def sub_erasure_decode(self, list_file, returnQueue):             # <<<<<<<<<<<<<<
  *         map_file = {}
  * 
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_17sub_erasure_decode, 0, __pyx_n_s_BioSys2_sub_erasure_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__41)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 479, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_17sub_erasure_decode, 0, __pyx_n_s_BioSys2_sub_erasure_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__41)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 487, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_erasure_decode, __pyx_t_4) < 0) __PYX_ERR(0, 479, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_sub_erasure_decode, __pyx_t_4) < 0) __PYX_ERR(0, 487, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":545
+  /* "teacoder/encodingpack/dna_seq.pyx":553
  *         returnQueue.put(map_file)
  * 
  *     def erasure_decode(self, list_file, redundancy=999):             # <<<<<<<<<<<<<<
  *         block_len = self.block_len
  *         HashLength = self.hash_length
  */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_19erasure_decode, 0, __pyx_n_s_BioSys2_erasure_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__43)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 545, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_7dna_seq_7BioSys2_19erasure_decode, 0, __pyx_n_s_BioSys2_erasure_decode, NULL, __pyx_n_s_teacoder_encodingpack_dna_seq, __pyx_d, ((PyObject *)__pyx_codeobj__43)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 553, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_tuple__44);
-  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_erasure_decode, __pyx_t_4) < 0) __PYX_ERR(0, 545, __pyx_L1_error)
+  if (__Pyx_SetNameInClass(__pyx_t_3, __pyx_n_s_erasure_decode, __pyx_t_4) < 0) __PYX_ERR(0, 553, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "teacoder/encodingpack/dna_seq.pyx":242
+  /* "teacoder/encodingpack/dna_seq.pyx":246
  * 
  * 
  * class BioSys2:             # <<<<<<<<<<<<<<
  *     def __init__(
  *             self,
  */
-  __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_n_s_BioSys2, __pyx_empty_tuple, __pyx_t_3, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 242, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_n_s_BioSys2, __pyx_empty_tuple, __pyx_t_3, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 246, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_d, __pyx_n_s_BioSys2, __pyx_t_4) < 0) __PYX_ERR(0, 242, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_d, __pyx_n_s_BioSys2, __pyx_t_4) < 0) __PYX_ERR(0, 246, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
