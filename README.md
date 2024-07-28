@@ -33,9 +33,13 @@ pytest # run test
 - `teacoder`: the main package
   <!-- - `compressionpack`: a Huffman coding is implemented -->
   - `encodingpack`: the main implementation of teacoder
-  - `simulator`: a simulation from [MESA - MOSLA Error Simulator](https://github.com/umr-ds/mesa_dna_sim)
+  - `simulator`: a simulation modified from [MESA - MOSLA Error Simulator](https://github.com/umr-ds/mesa_dna_sim)
+    
+    The previous MESA simulates the error rate of a single strand. Our modified version estimates the error rate of multiple strands decoding correctly based on the single strand error rate. 
 - `tests`: where all test files stay
 - `webui`: a web interface to use the encoder/decoder
+
+Some example programs are put directly under the main package
 
 **NOTE: the simulator is publicly available but without any LICENSE! As a result, we can only use the project internally without redistribution. We'd like to contact the simulator authors for the license issue.**
 
@@ -51,3 +55,73 @@ pytest # run test
 - Haibing Guan <hbguan@sjtu.edu.cn> 
   
   See [webpage](https://www.cs.sjtu.edu.cn/~hbguan/index.html)
+
+
+## Tutorial of fast reproduction
+
+You can make a simple reproduction of the result following the guides in the tutorial.
+
+*Note that you should get the source code of previous methods from their own repos*
+
+### Installation
+
+The first step is to install the requirements of our program. Setting up is to compile the Cython part of our Siyuan Code. In order to be fair when comparing the running speed, an implementation of our Siyuan Code algorithm is not in the form of c/c++. 
+
+```bash
+pip install -r requirements.txt # install the packages listed in 'requirements.txt'
+# Note that some default packages from anaconda is not listed here
+python setup.py build_ext --inplace # set up the Cython code
+```
+
+### In silico experiments
+
+In-silico experiments refer to the simulations based on the simulator. Our simulator gives the error rate of successful decoding. The error rate is directly outputted in the terminal. In fact, you can replace the parameters with any number you want. 
+
+```bash
+# Siyuan Code
+python simple_tester5.py # Siyuan Code with molecular copy number exactly 1
+python simple_tester5_tea_dup.py # Siyuan Code with molecular copies set as 5
+python simple_tester5_tea_dup2_multicompete.py # Multi-core Siyuan Code with primer as a condition
+# Fountain Code
+python simple_tester4.py # Fountain Code with molecular copy number exactly 1
+python simple_tester4_fountain_dup.py # Fountain Code with molecular copies set as 5
+# Yin-yang Code
+python simple_tester4_yyc.py # YYC-RS Code with molecular copy number exactly 1
+python simple_tester4_yyc_dup_rs.py # YYC-RS Code with molecular copies set as 5
+```
+
+### In vitro experiments
+
+The encoded file can be downloaded [here](https://poland.sjtu-edu.top/data_1415424598/samples3.7z). You can encode it with the following command. 
+
+```bash
+python tea_bio_06.py # encode the compressed file
+```
+
+You can then synthesize the generated `samples37z.json` file. You can contact companies like GenScript to synthesize the DNA strands with a chip. You can set the molecular copy number as 6 to reproduce our experiments. 
+
+You can sequence the DNA and get sequenced results (See https://git.sjtu-edu.top/JiasenLi/SiyuanCodeSequencing)
+You can download our result files in the form of `fastq` and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/). 
+
+You can get decode the merged result with the following command.
+```bash
+python fastq_to_json.py # convert fastq file to json file
+python tea_bio_06_dec.py # decode the compressed file
+# Note that the implementation of our method given in this repo needs the file size known. Our program directly gets the file size from the meta data of the compressed original file. Our decoding program does not depend on the data in the compressed original file. 
+```
+You can see `Check Correct!` when the decoded file is the same as the original file. 
+
+The in-vitro data file is chosen casually. It is not specially selected for a good performance. You can see the description of the data in the paper. 
+
+### Speedtest
+
+In order to test the speed, the data should be large enough, so that the running time is not negligibly short. 
+```bash
+python tea_bio_07_speedtest02.py # Siyuan Code
+python tea_bio_07_speedtest03.py # Siyuan Code
+```
+Note that the speed can be affected by many factors like the CPU workload, the CPU version and the RAM capacity. The speed comparison between our method and previous methods is all based on our machine with controlled variables. 
+
+### Other reproduction questions
+
+All the source codes are in this repo. If you can not quickly get/find the part of the program you want from this repo, you can ask us in the [issue](https://git.sjtu-edu.top/JiasenLi/SiyuanCode/issues) anonymously. Also, you can email the corresponding author or the first author for help. 

@@ -1,3 +1,11 @@
 numpy
 reedsolo
 regex
+Cython
+editdistance
+Levenshtein
+matplotlib
+pandas
+pillow
+scipy
+scikit-learn
