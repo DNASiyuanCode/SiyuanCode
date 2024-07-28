@@ -3,3 +3,12 @@ test.py
 __pycache__
 .pyc
 tmp*
+*.so
+*.log
+*.prof
+*副本*
+build/
+.vscode/
+index.html
+tests/samples/SJTU_intro.mp4
+pbsim_res/
