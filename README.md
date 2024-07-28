@@ -59,9 +59,11 @@ Some example programs are put directly under the main package
 
 ## Tutorial of fast reproduction
 
-You can make a simple reproduction of the result following the guides in the tutorial.
+If you are too busy to check our program line-by-line, you can make a simple reproduction of the result following the guides in the tutorial. 
 
-*Note that you should get the source code of previous methods from their own repos*
+*Note that you should get the source code of previous methods from their own repos.*
+
+*If you have the time, we invite you to feel the mental amusement of the smart design given in the `encodingpack` by reading the code.*
 
 ### Installation
 
