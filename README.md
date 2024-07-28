@@ -63,7 +63,7 @@ If you are too busy to check our program line-by-line, you can make a simple rep
 
 *Note that you should get the source code of previous methods from their own repos.*
 
-*If you have the time, we invite you to feel the mental amusement of the smart design given in the `encodingpack` by reading the code.*
+*If you have the time, we invite you to feel the mental amusement of reading the code of the smart design given in the `encodingpack`.*
 
 ### Installation
 
