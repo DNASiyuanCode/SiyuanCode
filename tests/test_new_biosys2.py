@@ -49,6 +49,38 @@ def sub_test_biosys1_encode(
     # with open(filename1, "rb") as f:
     #     f1=f.read()
 
+def sub_count_available(
+    dna_length_bound=600,
+    invalid_strand_path="data/invalid_with_primer.json",
+    primer_l="",
+    primer_r="",
+):
+
+    bs = BioSys2(
+        invalid_strand_path=invalid_strand_path,
+        # file_length=None,
+        dna_length=dna_length_bound,
+        block_len=100,
+        # hash_length=None,
+        # k=None,
+        # index_length=None,
+        # n=None,
+        primer_l=primer_l,
+        primer_r=primer_r,
+    )
+    bs.shrink_dna_length()
+    
+    now = bs.trie.root
+    for item in bs.trie.primer_l_list:
+        now = now.press[item]
+        if not now.valid:
+            print("invalid primer left")
+    left_primer = now
+    ans = []
+    for i in range(bs.dna_length):
+        ans.append([i, bs.trie.dp[(i,left_primer)]])
+    return ans
+
 
 def sub_test_biosys1_decode(
     filename1="tests/samples/dna-fountain-input-files.tar.gz",
