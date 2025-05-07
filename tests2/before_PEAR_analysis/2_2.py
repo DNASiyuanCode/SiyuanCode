@@ -1,3 +1,4 @@
+# This code is a simple clustering for the sequenced result (not used)
 from leven import levenshtein
 import Levenshtein
 import editdistance

@@ -1,5 +1,6 @@
-from leven import levenshtein
-import Levenshtein
+# This code is to analysis the property of sequenced results (not used)
+# from leven import levenshtein
+# import Levenshtein
 import editdistance
 import numpy as np
 from sklearn.cluster import dbscan, OPTICS
@@ -21,7 +22,6 @@ with open("tests/scratch/dna-sjtu-logo4_Oligo-Lixin_tru_R2.fastq", "r") as f:
         i, j = int(x[0]), int(y[0])     # extract indices
         return editdistance.eval(strands[i], strands[j])
         # return Levenshtein.distance(strands[i], strands[j])
-
 
     X = np.arange(len(strands)).reshape(-1, 1)
     d = dbscan(X, metric=lev_metric, eps=40,
