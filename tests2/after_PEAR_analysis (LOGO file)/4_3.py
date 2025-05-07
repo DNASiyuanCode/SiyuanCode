@@ -1,3 +1,5 @@
+# The filtered strands after simple classifier clustering.
+
 import json
 import numpy as np
 import random

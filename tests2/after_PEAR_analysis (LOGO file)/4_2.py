@@ -1,5 +1,7 @@
-from leven import levenshtein
-import Levenshtein
+# This code is to simply classify the strands into clusters (faster than DBScan)
+# This is only for data analysis, not necessary for decoding
+# from leven import levenshtein
+# import Levenshtein
 import editdistance
 import numpy as np
 from sklearn.cluster import dbscan, OPTICS
@@ -24,6 +26,7 @@ with open("./tests/scratch/dna-sjtu-logo4_Oligo-Lixin_tru_R_All.fastq.assembled.
     print(strands[:10])
     print(len(strands))
     a = strands
+    
     def lev_metric(x, y):
         i, j = int(x[0]), int(y[0])     # extract indices
         return editdistance.eval(strands[i], strands[j])

@@ -1,3 +1,4 @@
+# This code is to count how many strands are not successfully sequenced.
 import json
 import editdistance
 def inv(s):
