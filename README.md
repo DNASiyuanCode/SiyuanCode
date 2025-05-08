@@ -128,8 +128,15 @@ python tea_bio_06.py # encode the compressed file
 
 You can then synthesize the generated `samples37z.json` file. You can contact companies like GenScript to synthesize the DNA strands with a chip. You can set the molecular copy number as 6 to reproduce our experiments. 
 
-You can sequence the DNA and get sequenced results (See https://git.sjtu-edu.top/JiasenLi/SiyuanCodeSequencing)
-You can download our result files in the form of `fastq` and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/). 
+You can sequence the DNA and get sequenced results. 
+
+You can download our result files in the form of `fastq` and our encoded file:
+
+    https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R1.fastq
+    https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R2.fastq
+    https://poland.sjtu-edu.top/data_1415424598/samples3.7z
+
+and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/). 
 
 You can get decode the merged result with the following command.
 ```bash
