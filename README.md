@@ -8,14 +8,28 @@ Advantage:
 - Low error rate (Examined with mesa simulator)
 - Customized requirements in error avoidance
 - High in-vitro density 41 EB/gram (Examined with real-world in-vitro experiments) 
-- Theoretical optimal information density (No waste in valid codewords)
+- Theoretical optimal information density (No waste in suitable codewords)
+- Working with strict constraints
+- Stable and robust (No randomness)
 
 ## Preparation and Requirements
 
 - Anaconda
 - Linux (WSL or VM is also okay)
-- Python 3.10 install with conda
-
+- Python 3.10 install with conda (Newer version is okay)
+- Python Packages (You can use conda's auto installation)
+  - numpy
+  - reedsolo
+  - regex
+  - Cython
+  - editdistance
+  - Levenshtein
+  - matplotlib
+  - pandas
+  - pillow
+  - scipy
+  - scikit-learn
+  - flake8
 
 
 <!-- ## Test and development
@@ -30,19 +44,25 @@ pytest # run test
 
 ## Project structure
 
-- `teacoder`: the main package
+- `teacoder`: the main package (Siyuan Code System using TriE Automaton (TEA) and DP Coder Algorithm)
   <!-- - `compressionpack`: a Huffman coding is implemented -->
   - `encodingpack`: the main implementation of teacoder
   - `simulator`: a simulation modified from [MESA - MOSLA Error Simulator](https://github.com/umr-ds/mesa_dna_sim)
     
     The previous MESA simulates the error rate of a single strand. Our modified version estimates the error rate of multiple strands decoding correctly based on the single strand error rate. 
-- `tests`: where all test files stay
+- `tests`: where the test utils stay
+    
+    Siyuan Code Core's Interface Encapsulation
+
+    It is a library that helps you quickly and easily form a Siyuan Code program. You can use this library to deal with the interface of Siyuan Code Core in `teacoder` folder.  
+- `testcases`: where the tests stay
 - `webui`: a web interface to use the encoder/decoder
 
-Some example programs are put directly under the main package
+<!-- Some example programs are put directly under the main package -->
 
-**NOTE: the simulator is publicly available but without any LICENSE! As a result, we can only use the project internally without redistribution. We'd like to contact the simulator authors for the license issue.**
+**NOTE1: the simulator is publicly available but without any LICENSE! As a result, we can only use the project internally without redistribution. We'd like to contact the simulator authors for the license issue.**
 
+**NOTE2: our Siyuan Code is independent of the MESA simulator. The modified version of MESA is just the Benchmarking Metrics. Our Code can encode and decode without the MESA error rate simulator.**
 
 ## Contribution Authors
 
@@ -72,6 +92,8 @@ The first step is to install the requirements of our program. Setting up is to c
 ```bash
 pip install -r requirements.txt # install the packages listed in 'requirements.txt'
 # Note that some default packages from anaconda is not listed here
+# You should copy the corresponding code (testcases/setup.py) from the directory to the root directory
+cp testcases/setup.py setup.py
 python setup.py build_ext --inplace # set up the Cython code
 ```
 
