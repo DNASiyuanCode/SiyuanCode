@@ -138,7 +138,7 @@ You can download our result files in the form of `fastq` and our encoded file an
 - [C077V805GO_shenhongkang_tru_R2.fastq](https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R2.fastq)
 - [samples3.7z](https://poland.sjtu-edu.top/data_1415424598/samples3.7z)
 
-and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/) and output `./tests/scratch/sample7z/true.fastq.assembled.fastq`. 
+and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/) and get `./tests/scratch/sample7z/true.fastq.assembled.fastq`. 
 
 You can get decode the merged result with the following command.
 ```bash
