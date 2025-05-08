@@ -130,16 +130,18 @@ You can then synthesize the generated `samples37z.json` file. You can contact co
 
 You can sequence the DNA and get sequenced results. 
 
-You can download our result files in the form of `fastq` and our encoded file:
+You can download our result files in the form of `fastq` and our encoded file and put them in `./tests/scratch/sample7z/`:
 
-    https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R1.fastq
-    https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R2.fastq
-    https://poland.sjtu-edu.top/data_1415424598/samples3.7z
+- [C077V805GO_shenhongkang_tru_R1.fastq](https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R1.fastq)
+- [C077V805GO_shenhongkang_tru_R2.fastq](https://poland.sjtu-edu.top/data_1415424598/C077V805GO_shenhongkang_tru_R2.fastq)
+- [samples3.7z](https://poland.sjtu-edu.top/data_1415424598/samples3.7z)
 
 and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/). 
 
 You can get decode the merged result with the following command.
 ```bash
+# You should copy the corresponding code from the directory (testcases/file_convert_json_fasta_q) to the root directory (./)
+cp -r testcases/file_convert_json_fasta_q/* ./
 python fastq_to_json.py # convert fastq file to json file
 python tea_bio_06_dec.py # decode the compressed file
 # Note that the implementation of our method given in this repo needs the file size known. Our program directly gets the file size from the meta data of the compressed original file. Our decoding program does not depend on the data in the compressed original file. 
@@ -159,4 +161,4 @@ Note that the speed can be affected by many factors like the CPU workload, the C
 
 ### Other reproduction questions
 
-All the source codes are in this repo. If you can not quickly get/find the part of the program you want from this repo, you can ask us in the [issue](https://git.sjtu-edu.top/JiasenLi/SiyuanCode/issues) anonymously. Also, you can email the corresponding author or the first author for help. 
+All the source codes are in this repo. If you can not quickly get/find the part of the program you want from this repo, you can ask us in the [issue](https://github.com/DNASiyuanCode/SiyuanCode/issues) anonymously. Also, you can email the corresponding author or the first author for help. 
