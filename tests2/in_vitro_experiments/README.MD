@@ -1,0 +1,1 @@
+This folder is only the encoding and decoding part of the in-vitro experiments. The data analysis is shared with the in-silico experiments. 

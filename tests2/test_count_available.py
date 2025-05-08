@@ -1,3 +1,4 @@
+# This code is to count the number of available suitable strands.
 import tests.test_new_biosys2
 import numpy as np
 import pandas as pd
