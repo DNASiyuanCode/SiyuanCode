@@ -1,0 +1,1 @@
+This folder is a testcase for the correctness of trie automaton and other utils. If you want to check trie automaton, you can see it. If you just want to encode or decode, ignore this folder. 

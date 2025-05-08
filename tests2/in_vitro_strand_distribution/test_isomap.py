@@ -1,3 +1,4 @@
+#This code is to draw the isomap of strand distribution
 import sklearn
 import random
 import numpy as np

@@ -1,0 +1,1 @@
+This folder is to draw the strand distribution. Strands are regarded as high-dimensional points and then they are projected to low-dimensional space. We would like to visualize the results. 
