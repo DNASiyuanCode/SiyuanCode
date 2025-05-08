@@ -140,7 +140,9 @@ You can download our result files in the form of `fastq` and our encoded file an
 
 and merge it with [PEAR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933873/) and get `./tests/scratch/sample7z/true.fastq.assembled.fastq`. 
 
-You can get decode the merged result with the following command.
+Or you can download [true.fastq.assembled.fastq](https://poland.sjtu-edu.top/data_1415424598/true.fastq.assembled.fastq)
+
+You can decode the merged result with the following command.
 ```bash
 # You should copy the corresponding code from the directory (testcases/file_convert_json_fasta_q) to the root directory (./)
 cp -r testcases/file_convert_json_fasta_q/* ./
