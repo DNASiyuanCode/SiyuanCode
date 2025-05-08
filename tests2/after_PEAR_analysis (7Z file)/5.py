@@ -1,4 +1,5 @@
 # This file is to compare the new data with the origin strands
+# Compare the error rates (in-silico vs in-vitro)
 import teacoder
 import json
 import numpy as np

@@ -1,3 +1,4 @@
+# Statistics for strand error (strand count vs edit distance)
 import teacoder
 import json
 import editdistance

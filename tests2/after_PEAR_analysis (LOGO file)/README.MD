@@ -1,0 +1,1 @@
+The files in this folder is to analyze the property of in-vitro error rate. For example, what is the error rate and how much redundancy is needed. 

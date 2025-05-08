@@ -1,0 +1,2 @@
+The code in this folder is to calculate the pair-wise edit distance between each 2 strands and generate a square table (seen as a heatmap). 
+If the heatmap is more uniform, the code is better in decoding robustness.

@@ -1,3 +1,4 @@
+# Preprocessing for 6_1 and 6_2
 import teacoder
 import json
 import editdistance

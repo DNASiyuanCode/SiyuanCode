@@ -1,3 +1,5 @@
+# Heatmap of editdistance: It is to give the editdistance of each 2 strands, and the result is stored in a heatmap. 
+# It is to analyze the YYC strands.
 # 实现一个 heatmap 是每个的 editdistance
 import json
 import numpy as np
