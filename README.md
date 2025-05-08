@@ -102,6 +102,8 @@ python setup.py build_ext --inplace # set up the Cython code
 In-silico experiments refer to the simulations based on the simulator. Our simulator gives the error rate of successful decoding. The error rate is directly outputted in the terminal. In fact, you can replace the parameters with any number you want. 
 
 ```bash
+# You should copy the corresponding code from the directory (testcases/in_silico_experiments) to the root directory (./)
+cp -r testcases/in_silico_experiments/* ./
 # Siyuan Code
 python simple_tester5.py # Siyuan Code with molecular copy number exactly 1
 python simple_tester5_tea_dup.py # Siyuan Code with molecular copies set as 5
@@ -119,6 +121,8 @@ python simple_tester4_yyc_dup_rs.py # YYC-RS Code with molecular copies set as 5
 The encoded file can be downloaded [here](https://poland.sjtu-edu.top/data_1415424598/samples3.7z). You can encode it with the following command. 
 
 ```bash
+# You should copy the corresponding code from the directory (testcases/in_vitro_experiments) to the root directory (./)
+cp -r testcases/in_vitro_experiments/* ./
 python tea_bio_06.py # encode the compressed file
 ```
 
