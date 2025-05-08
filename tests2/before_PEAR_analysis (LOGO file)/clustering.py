@@ -1,3 +1,4 @@
+# This code is an example of how to use dbscan and OPTICS in sklearn to cluster DNA strands.
 from leven import levenshtein
 import numpy as np
 from sklearn.cluster import dbscan, OPTICS
