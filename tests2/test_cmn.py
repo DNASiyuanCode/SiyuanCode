@@ -1,3 +1,4 @@
+# Ignore this file.
 fac = [1.]
 for i in range(2000000):
     fac.append(fac[-1]*(i+1))

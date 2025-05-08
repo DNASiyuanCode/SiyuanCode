@@ -1,3 +1,4 @@
+# PEAR-ed fastq file (after sequencing) -> json file
 import json
 import teacoder.encodingpack.utils as utils
 with open("./tests/scratch/sample7z/true.fastq.assembled.fastq", "r") as f1:

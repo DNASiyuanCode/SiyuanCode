@@ -1,8 +1,12 @@
+# This code is to give statistic on gc content.
+# You can comment some parts to run it in the case of [Siyuan Code / YYC / Fountain]
+# Make sure you know the meaning before running the code here
+
 import json
 import numpy as np
 
 # file_name = "tests/scratch/dna_sjtu_logo4.json"
-file_name = "tests/scratch/dna.json"
+# file_name = "tests/scratch/dna.json"
 
 
 # if True:

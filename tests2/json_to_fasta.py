@@ -1,3 +1,4 @@
+# json file -> fasta file (before synthesis)
 import json
 with open("tests/scratch/samples37z.json","r") as f1:
     ans = ""
