@@ -17,8 +17,10 @@ Advantage:
 - Anaconda
 - Linux (WSL or VM is also okay)
 - Python 3.10 install with conda (Newer version is okay)
-- Python Packages (You can use conda's auto installation)
-  - numpy
+<!-- - Python Packages (You can use conda's or pip's auto installation) -->
+
+
+  <!-- - numpy
   - reedsolo
   - regex
   - Cython
@@ -29,7 +31,7 @@ Advantage:
   - pillow
   - scipy
   - scikit-learn
-  - flake8
+  - flake8 -->
 
 
 <!-- ## Test and development
