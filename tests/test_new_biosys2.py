@@ -50,12 +50,15 @@ def sub_test_biosys1_encode(
     #     f1=f.read()
 
 def sub_count_available(
-    dna_length_bound=600,
+    dna_length_bound=200,
     invalid_strand_path="data/invalid_with_primer.json",
     primer_l="",
     primer_r="",
+    change_trie=False,
 ):
-
+    if change_trie:
+        pass
+    
     bs = BioSys2(
         invalid_strand_path=invalid_strand_path,
         # file_length=None,
@@ -68,7 +71,7 @@ def sub_count_available(
         primer_l=primer_l,
         primer_r=primer_r,
     )
-    bs.shrink_dna_length()
+    # bs.shrink_dna_length()
     
     now = bs.trie.root
     for item in bs.trie.primer_l_list:
