@@ -1,0 +1,700 @@
+1 5.0 5
+Size of file is 2145290 bytes
+init Time: 1.776434 s
+- dna length:  149
+Read Data Time: 0.219560 s
+Erasure Coding Time: 0.245757 s
+DNA Generation Time: 1.850278 s
+# strands:  69903
+69903
+Store DNA Time: 0.189071 s
+Size of file is 2145290 bytes
+init Time: 1.677650 s
+- dna length:  149
+Infomation: 69203 strands
+Number of blocks: 700
+Dna length 149 with primer
+Used Strand: 69203 / 69903
+redundancy: 0.00 %
+ssDNA Physics density: 58.62 EByte / g
+dsDNA Physics density: 29.31 EByte / g
+Read DNA Time: 0.040500 s
+DNA Degeneration Time: 1.599176 s
+Erasure Coding Checks Time: 0.432642 s
+Output File Time: 0.117014 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.718400 s
+- dna length:  200
+Read Data Time: 0.105240 s
+Erasure Coding Time: 0.238540 s
+DNA Generation Time: 1.990701 s
+# strands:  51595
+51595
+Store DNA Time: 0.200966 s
+Size of file is 2145290 bytes
+init Time: 1.780809 s
+- dna length:  200
+Infomation: 51079 strands
+Number of blocks: 516
+Dna length 200 with primer
+Used Strand: 51079 / 51595
+redundancy: 0.00 %
+ssDNA Physics density: 59.17 EByte / g
+dsDNA Physics density: 29.58 EByte / g
+Read DNA Time: 0.033696 s
+DNA Degeneration Time: 1.525134 s
+Erasure Coding Checks Time: 0.438908 s
+Output File Time: 0.111679 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.705177 s
+- dna length:  250
+Read Data Time: 0.100207 s
+Erasure Coding Time: 0.250718 s
+DNA Generation Time: 1.997161 s
+# strands:  40130
+40130
+Store DNA Time: 0.163338 s
+Size of file is 2145290 bytes
+init Time: 1.703019 s
+- dna length:  250
+Infomation: 39728 strands
+Number of blocks: 402
+Dna length 250 with primer
+Used Strand: 39728 / 40130
+redundancy: 0.00 %
+ssDNA Physics density: 60.86 EByte / g
+dsDNA Physics density: 30.43 EByte / g
+Read DNA Time: 0.033606 s
+DNA Degeneration Time: 1.624156 s
+Erasure Coding Checks Time: 0.424771 s
+Output File Time: 0.101026 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.746316 s
+- dna length:  300
+Read Data Time: 0.095458 s
+Erasure Coding Time: 0.262372 s
+DNA Generation Time: 2.046287 s
+# strands:  32834
+32834
+Store DNA Time: 0.182138 s
+Size of file is 2145290 bytes
+init Time: 1.743134 s
+- dna length:  300
+Infomation: 32505 strands
+Number of blocks: 329
+Dna length 300 with primer
+Used Strand: 32505 / 32834
+redundancy: 0.00 %
+ssDNA Physics density: 61.98 EByte / g
+dsDNA Physics density: 30.99 EByte / g
+Read DNA Time: 0.034120 s
+DNA Degeneration Time: 1.623044 s
+Erasure Coding Checks Time: 0.430087 s
+Output File Time: 0.088726 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.787313 s
+- dna length:  350
+Read Data Time: 0.107304 s
+Erasure Coding Time: 0.246767 s
+DNA Generation Time: 2.215166 s
+# strands:  27782
+27782
+Store DNA Time: 0.150261 s
+Size of file is 2145290 bytes
+init Time: 1.756351 s
+- dna length:  350
+Infomation: 27504 strands
+Number of blocks: 278
+Dna length 350 with primer
+Used Strand: 27504 / 27782
+redundancy: 0.00 %
+ssDNA Physics density: 62.79 EByte / g
+dsDNA Physics density: 31.40 EByte / g
+Read DNA Time: 0.031573 s
+DNA Degeneration Time: 1.735954 s
+Erasure Coding Checks Time: 0.427756 s
+Output File Time: 0.086617 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.730563 s
+- dna length:  401
+Read Data Time: 0.093115 s
+Erasure Coding Time: 0.255056 s
+DNA Generation Time: 2.313419 s
+# strands:  24078
+24078
+Store DNA Time: 0.176899 s
+Size of file is 2145290 bytes
+init Time: 1.660355 s
+- dna length:  401
+Infomation: 23837 strands
+Number of blocks: 241
+Dna length 401 with primer
+Used Strand: 23837 / 24078
+redundancy: 0.00 %
+ssDNA Physics density: 63.24 EByte / g
+dsDNA Physics density: 31.62 EByte / g
+Read DNA Time: 0.034189 s
+DNA Degeneration Time: 1.723304 s
+Erasure Coding Checks Time: 0.430861 s
+Output File Time: 0.092497 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.764717 s
+- dna length:  451
+Read Data Time: 0.094044 s
+Erasure Coding Time: 0.249426 s
+DNA Generation Time: 2.375345 s
+# strands:  21246
+21246
+Store DNA Time: 0.148722 s
+Size of file is 2145290 bytes
+init Time: 1.666945 s
+- dna length:  451
+Infomation: 21033 strands
+Number of blocks: 213
+Dna length 451 with primer
+Used Strand: 21033 / 21246
+redundancy: 0.00 %
+ssDNA Physics density: 63.72 EByte / g
+dsDNA Physics density: 31.86 EByte / g
+Read DNA Time: 0.030552 s
+DNA Degeneration Time: 1.795304 s
+Erasure Coding Checks Time: 0.424738 s
+Output File Time: 0.085720 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.783387 s
+- dna length:  501
+Read Data Time: 0.092895 s
+Erasure Coding Time: 0.243941 s
+DNA Generation Time: 2.484076 s
+# strands:  19010
+19010
+Store DNA Time: 0.158176 s
+Size of file is 2145290 bytes
+init Time: 1.721188 s
+- dna length:  501
+Infomation: 18819 strands
+Number of blocks: 191
+Dna length 501 with primer
+Used Strand: 18819 / 19010
+redundancy: 0.00 %
+ssDNA Physics density: 64.11 EByte / g
+dsDNA Physics density: 32.05 EByte / g
+Read DNA Time: 0.029150 s
+DNA Degeneration Time: 1.760256 s
+Erasure Coding Checks Time: 0.425386 s
+Output File Time: 0.088364 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.677502 s
+- dna length:  551
+Read Data Time: 0.090298 s
+Erasure Coding Time: 0.244015 s
+DNA Generation Time: 2.399008 s
+# strands:  17199
+17199
+Store DNA Time: 0.163259 s
+Size of file is 2145290 bytes
+init Time: 1.774923 s
+- dna length:  551
+Infomation: 17027 strands
+Number of blocks: 172
+Dna length 551 with primer
+Used Strand: 17027 / 17199
+redundancy: 0.00 %
+ssDNA Physics density: 64.43 EByte / g
+dsDNA Physics density: 32.21 EByte / g
+Read DNA Time: 0.027654 s
+DNA Degeneration Time: 1.817019 s
+Erasure Coding Checks Time: 0.411860 s
+Output File Time: 0.083284 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.739568 s
+- dna length:  601
+Read Data Time: 0.090512 s
+Erasure Coding Time: 0.237547 s
+DNA Generation Time: 2.619116 s
+# strands:  15704
+15704
+Store DNA Time: 0.149438 s
+Size of file is 2145290 bytes
+init Time: 1.682902 s
+- dna length:  601
+Infomation: 15546 strands
+Number of blocks: 158
+Dna length 601 with primer
+Used Strand: 15546 / 15704
+redundancy: 0.00 %
+ssDNA Physics density: 64.69 EByte / g
+dsDNA Physics density: 32.35 EByte / g
+Read DNA Time: 0.030827 s
+DNA Degeneration Time: 1.878350 s
+Erasure Coding Checks Time: 0.469736 s
+Output File Time: 0.081475 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.757994 s
+- dna length:  651
+Read Data Time: 0.100553 s
+Erasure Coding Time: 0.253524 s
+DNA Generation Time: 2.493429 s
+# strands:  14447
+14447
+Store DNA Time: 0.155841 s
+Size of file is 2145290 bytes
+init Time: 1.727084 s
+- dna length:  651
+Infomation: 14302 strands
+Number of blocks: 145
+Dna length 651 with primer
+Used Strand: 14302 / 14447
+redundancy: 0.00 %
+ssDNA Physics density: 64.92 EByte / g
+dsDNA Physics density: 32.46 EByte / g
+Read DNA Time: 0.030851 s
+DNA Degeneration Time: 1.916413 s
+Erasure Coding Checks Time: 0.427635 s
+Output File Time: 0.076092 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.750798 s
+- dna length:  701
+Read Data Time: 0.092466 s
+Erasure Coding Time: 0.241468 s
+DNA Generation Time: 2.526041 s
+# strands:  13377
+13377
+Store DNA Time: 0.160631 s
+Size of file is 2145290 bytes
+init Time: 1.727123 s
+- dna length:  701
+Infomation: 13243 strands
+Number of blocks: 134
+Dna length 701 with primer
+Used Strand: 13243 / 13377
+redundancy: 0.00 %
+ssDNA Physics density: 65.11 EByte / g
+dsDNA Physics density: 32.56 EByte / g
+Read DNA Time: 0.034601 s
+DNA Degeneration Time: 2.074962 s
+Erasure Coding Checks Time: 0.432147 s
+Output File Time: 0.089626 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.746072 s
+- dna length:  751
+Read Data Time: 0.089362 s
+Erasure Coding Time: 0.256745 s
+DNA Generation Time: 2.819229 s
+# strands:  12455
+12455
+Store DNA Time: 0.149834 s
+Size of file is 2145290 bytes
+init Time: 1.775236 s
+- dna length:  751
+Infomation: 12330 strands
+Number of blocks: 125
+Dna length 751 with primer
+Used Strand: 12330 / 12455
+redundancy: 0.00 %
+ssDNA Physics density: 65.28 EByte / g
+dsDNA Physics density: 32.64 EByte / g
+Read DNA Time: 0.028868 s
+DNA Degeneration Time: 2.190633 s
+Erasure Coding Checks Time: 0.429656 s
+Output File Time: 0.080262 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.753737 s
+- dna length:  801
+Read Data Time: 0.096767 s
+Erasure Coding Time: 0.252964 s
+DNA Generation Time: 2.796731 s
+# strands:  11651
+11651
+Store DNA Time: 0.176901 s
+Size of file is 2145290 bytes
+init Time: 1.762396 s
+- dna length:  801
+Infomation: 11534 strands
+Number of blocks: 117
+Dna length 801 with primer
+Used Strand: 11534 / 11651
+redundancy: 0.00 %
+ssDNA Physics density: 65.42 EByte / g
+dsDNA Physics density: 32.71 EByte / g
+Read DNA Time: 0.028945 s
+DNA Degeneration Time: 2.083608 s
+Erasure Coding Checks Time: 0.453009 s
+Output File Time: 0.077612 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.760634 s
+- dna length:  851
+Read Data Time: 0.095487 s
+Erasure Coding Time: 0.237250 s
+DNA Generation Time: 2.783275 s
+# strands:  10945
+10945
+Store DNA Time: 0.154534 s
+Size of file is 2145290 bytes
+init Time: 1.703736 s
+- dna length:  851
+Infomation: 10835 strands
+Number of blocks: 110
+Dna length 851 with primer
+Used Strand: 10835 / 10945
+redundancy: 0.00 %
+ssDNA Physics density: 65.55 EByte / g
+dsDNA Physics density: 32.78 EByte / g
+Read DNA Time: 0.029815 s
+DNA Degeneration Time: 2.004776 s
+Erasure Coding Checks Time: 0.420640 s
+Output File Time: 0.082496 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.756570 s
+- dna length:  901
+Read Data Time: 0.089943 s
+Erasure Coding Time: 0.251861 s
+DNA Generation Time: 2.794318 s
+# strands:  10320
+10320
+Store DNA Time: 0.137650 s
+Size of file is 2145290 bytes
+init Time: 1.683638 s
+- dna length:  901
+Infomation: 10216 strands
+Number of blocks: 104
+Dna length 901 with primer
+Used Strand: 10216 / 10320
+redundancy: 0.00 %
+ssDNA Physics density: 65.67 EByte / g
+dsDNA Physics density: 32.83 EByte / g
+Read DNA Time: 0.028661 s
+DNA Degeneration Time: 2.127496 s
+Erasure Coding Checks Time: 0.419052 s
+Output File Time: 0.074504 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.795981 s
+- dna length:  951
+Read Data Time: 0.088822 s
+Erasure Coding Time: 0.250456 s
+DNA Generation Time: 2.834957 s
+# strands:  9762
+9762
+Store DNA Time: 0.171277 s
+Size of file is 2145290 bytes
+init Time: 1.739106 s
+- dna length:  951
+Infomation: 9664 strands
+Number of blocks: 98
+Dna length 951 with primer
+Used Strand: 9664 / 9762
+redundancy: 0.00 %
+ssDNA Physics density: 65.77 EByte / g
+dsDNA Physics density: 32.88 EByte / g
+Read DNA Time: 0.028781 s
+DNA Degeneration Time: 2.108316 s
+Erasure Coding Checks Time: 0.402177 s
+Output File Time: 0.079418 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.726939 s
+- dna length:  1001
+Read Data Time: 0.092609 s
+Erasure Coding Time: 0.250855 s
+DNA Generation Time: 2.860793 s
+# strands:  9261
+9261
+Store DNA Time: 0.144179 s
+Size of file is 2145290 bytes
+init Time: 1.782225 s
+- dna length:  1001
+Infomation: 9168 strands
+Number of blocks: 93
+Dna length 1001 with primer
+Used Strand: 9168 / 9261
+redundancy: 0.00 %
+ssDNA Physics density: 65.86 EByte / g
+dsDNA Physics density: 32.93 EByte / g
+Read DNA Time: 0.029167 s
+DNA Degeneration Time: 2.143947 s
+Erasure Coding Checks Time: 0.428763 s
+Output File Time: 0.078517 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.768555 s
+- dna length:  1051
+Read Data Time: 0.089387 s
+Erasure Coding Time: 0.255611 s
+DNA Generation Time: 2.975442 s
+# strands:  8810
+8810
+Store DNA Time: 0.160419 s
+Size of file is 2145290 bytes
+init Time: 1.684028 s
+- dna length:  1051
+Infomation: 8721 strands
+Number of blocks: 89
+Dna length 1051 with primer
+Used Strand: 8721 / 8810
+redundancy: 0.00 %
+ssDNA Physics density: 65.95 EByte / g
+dsDNA Physics density: 32.97 EByte / g
+Read DNA Time: 0.026713 s
+DNA Degeneration Time: 2.259783 s
+Erasure Coding Checks Time: 0.420282 s
+Output File Time: 0.087130 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.789029 s
+- dna length:  1101
+Read Data Time: 0.084895 s
+Erasure Coding Time: 0.260887 s
+DNA Generation Time: 2.979621 s
+# strands:  8400
+8400
+Store DNA Time: 0.155991 s
+Size of file is 2145290 bytes
+init Time: 1.766283 s
+- dna length:  1101
+Infomation: 8316 strands
+Number of blocks: 84
+Dna length 1101 with primer
+Used Strand: 8316 / 8400
+redundancy: 0.00 %
+ssDNA Physics density: 66.02 EByte / g
+dsDNA Physics density: 33.01 EByte / g
+Read DNA Time: 0.031650 s
+DNA Degeneration Time: 2.169749 s
+Erasure Coding Checks Time: 0.435062 s
+Output File Time: 0.099086 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.732239 s
+- dna length:  1151
+Read Data Time: 0.091169 s
+Erasure Coding Time: 0.254145 s
+DNA Generation Time: 2.947753 s
+# strands:  8027
+8027
+Store DNA Time: 0.147713 s
+Size of file is 2145290 bytes
+init Time: 1.810650 s
+- dna length:  1151
+Infomation: 7946 strands
+Number of blocks: 81
+Dna length 1151 with primer
+Used Strand: 7946 / 8027
+redundancy: 0.00 %
+ssDNA Physics density: 66.09 EByte / g
+dsDNA Physics density: 33.04 EByte / g
+Read DNA Time: 0.029832 s
+DNA Degeneration Time: 2.212939 s
+Erasure Coding Checks Time: 0.421301 s
+Output File Time: 0.083443 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.775527 s
+- dna length:  1201
+Read Data Time: 0.087511 s
+Erasure Coding Time: 0.252851 s
+DNA Generation Time: 2.998886 s
+# strands:  7685
+7685
+Store DNA Time: 0.162198 s
+Size of file is 2145290 bytes
+init Time: 1.725705 s
+- dna length:  1201
+Infomation: 7608 strands
+Number of blocks: 77
+Dna length 1201 with primer
+Used Strand: 7608 / 7685
+redundancy: 0.00 %
+ssDNA Physics density: 66.15 EByte / g
+dsDNA Physics density: 33.08 EByte / g
+Read DNA Time: 0.028381 s
+DNA Degeneration Time: 2.226827 s
+Erasure Coding Checks Time: 0.419615 s
+Output File Time: 0.081706 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.704598 s
+- dna length:  1251
+Read Data Time: 0.083925 s
+Erasure Coding Time: 0.258708 s
+DNA Generation Time: 3.123681 s
+# strands:  7371
+7371
+Store DNA Time: 0.165263 s
+Size of file is 2145290 bytes
+init Time: 1.754161 s
+- dna length:  1251
+Infomation: 7297 strands
+Number of blocks: 74
+Dna length 1251 with primer
+Used Strand: 7297 / 7371
+redundancy: 0.00 %
+ssDNA Physics density: 66.21 EByte / g
+dsDNA Physics density: 33.11 EByte / g
+Read DNA Time: 0.029798 s
+DNA Degeneration Time: 2.281547 s
+Erasure Coding Checks Time: 0.435496 s
+Output File Time: 0.085052 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.631943 s
+- dna length:  1301
+Read Data Time: 0.084490 s
+Erasure Coding Time: 0.251565 s
+DNA Generation Time: 3.162803 s
+# strands:  7082
+7082
+Store DNA Time: 0.149861 s
+Size of file is 2145290 bytes
+init Time: 1.801926 s
+- dna length:  1301
+Infomation: 7011 strands
+Number of blocks: 71
+Dna length 1301 with primer
+Used Strand: 7011 / 7082
+redundancy: 0.00 %
+ssDNA Physics density: 66.27 EByte / g
+dsDNA Physics density: 33.13 EByte / g
+Read DNA Time: 0.027475 s
+DNA Degeneration Time: 2.443743 s
+Erasure Coding Checks Time: 0.410546 s
+Output File Time: 0.079758 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.695293 s
+- dna length:  1351
+Read Data Time: 0.085403 s
+Erasure Coding Time: 0.240618 s
+DNA Generation Time: 3.204860 s
+# strands:  6816
+6816
+Store DNA Time: 0.147433 s
+Size of file is 2145290 bytes
+init Time: 1.805898 s
+- dna length:  1351
+Infomation: 6747 strands
+Number of blocks: 69
+Dna length 1351 with primer
+Used Strand: 6747 / 6816
+redundancy: 0.00 %
+ssDNA Physics density: 66.31 EByte / g
+dsDNA Physics density: 33.16 EByte / g
+Read DNA Time: 0.030184 s
+DNA Degeneration Time: 2.287108 s
+Erasure Coding Checks Time: 0.413031 s
+Output File Time: 0.077340 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.777774 s
+- dna length:  1401
+Read Data Time: 0.085451 s
+Erasure Coding Time: 0.247616 s
+DNA Generation Time: 3.351256 s
+# strands:  6567
+6567
+Store DNA Time: 0.156936 s
+Size of file is 2145290 bytes
+init Time: 1.854563 s
+- dna length:  1401
+Infomation: 6501 strands
+Number of blocks: 66
+Dna length 1401 with primer
+Used Strand: 6501 / 6567
+redundancy: 0.00 %
+ssDNA Physics density: 66.36 EByte / g
+dsDNA Physics density: 33.18 EByte / g
+Read DNA Time: 0.030504 s
+DNA Degeneration Time: 2.387195 s
+Erasure Coding Checks Time: 0.441604 s
+Output File Time: 0.079369 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.719928 s
+- dna length:  1451
+Read Data Time: 0.087643 s
+Erasure Coding Time: 0.272621 s
+DNA Generation Time: 3.371570 s
+# strands:  6337
+6337
+Store DNA Time: 0.152926 s
+Size of file is 2145290 bytes
+init Time: 1.753469 s
+- dna length:  1451
+Infomation: 6273 strands
+Number of blocks: 64
+Dna length 1451 with primer
+Used Strand: 6273 / 6337
+redundancy: 0.00 %
+ssDNA Physics density: 66.41 EByte / g
+dsDNA Physics density: 33.20 EByte / g
+Read DNA Time: 0.031180 s
+DNA Degeneration Time: 2.477281 s
+Erasure Coding Checks Time: 0.413259 s
+Output File Time: 0.077983 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 1.879642 s
+- dna length:  1501
+Read Data Time: 0.082537 s
+Erasure Coding Time: 0.238719 s
+DNA Generation Time: 3.395251 s
+# strands:  6123
+6123
+Store DNA Time: 0.160021 s
+Size of file is 2145290 bytes
+init Time: 1.730099 s
+- dna length:  1501
+Infomation: 6061 strands
+Number of blocks: 62
+Dna length 1501 with primer
+Used Strand: 6061 / 6123
+redundancy: 0.00 %
+ssDNA Physics density: 66.44 EByte / g
+dsDNA Physics density: 33.22 EByte / g
+Read DNA Time: 0.027723 s
+DNA Degeneration Time: 2.524602 s
+Erasure Coding Checks Time: 0.578215 s
+Output File Time: 0.081971 s
+File tests/samples/dna-fountain-input-files.tar.gz tests/scratch/dna-fountain-input-files.tar.gz.decode Check Correct! 
