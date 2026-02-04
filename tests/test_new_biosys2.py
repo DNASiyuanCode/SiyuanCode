@@ -49,6 +49,38 @@ def sub_test_biosys1_encode(
     # with open(filename1, "rb") as f:
     #     f1=f.read()
 
+
+def sub_test_biosys1_init(
+    filename1="tests/samples/dna-fountain-input-files.tar.gz",
+    filename2="tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename="tests/scratch/dna.json",
+    k=100-3,
+    n=100,
+    dna_length_bound=600,
+    block_len=32,
+    hash_length=1,
+    index_length=3,
+    invalid_strand_path="data/invalid.json",
+    primer_l="",
+    primer_r="",
+):
+    stats = os.stat(filename1)
+    print('Size of file is', stats.st_size, 'bytes')
+
+    bs = BioSys2(
+        invalid_strand_path=invalid_strand_path,
+        file_length=stats.st_size,
+        dna_length=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        k=k,
+        index_length=index_length,
+        n=n,
+        primer_l=primer_l,
+        primer_r=primer_r,
+    )
+    bs.shrink_dna_length()
+
 def sub_count_available(
     dna_length_bound=200,
     invalid_strand_path="data/invalid_with_primer.json",
@@ -353,6 +385,66 @@ def test_with_simulator2(
     print("system_error", sys_err)
     print("single_error", np.mean(errors))
 
+
+def test_with_init(
+    filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
+    filename2: str = "tests/scratch/dna-fountain-input-files.tar.gz.decode",
+    dna_filename: str = "tests/scratch/dna_primer.json",
+    k: int = 100-3,
+    n: int = 100,
+    dna_length_bound: int = 600,
+    block_len: int = 32,
+    hash_length: int = 1,
+    index_length: int = 3,
+    invalid_strand_path: str = "data/invalid_with_primer.json",
+    window_size: int = 5,
+    bound_1: float = .2,
+    bound_2: float = 1.,
+    primer_file="data/primer.json",
+    primer_l="",
+    primer_r="",
+    homo_len=3,
+):
+    """_summary_
+
+    Args:
+        filename1 (str, optional): Input file.
+         Defaults to "tests/samples/dna-fountain-input-files.tar.gz".
+        filename2 (str, optional): Decoded file.
+         Defaults to "tests/scratch/dna-fountain-input-files.tar.gz.decode".
+        dna_filename (str, optional): Encoded dna file.
+         Defaults to "tests/scratch/dna.json".
+        k (int, optional): RS code k. Defaults to 100-3.
+        n (int, optional): RS code n. Defaults to 100.
+        dna_length_bound (int, optional): the bound of the possible dna length.
+         Defaults to 600.
+        block_len (int, optional): block length (bytes). Defaults to 32.
+        hash_length (int, optional): _description_. Defaults to 1.
+        index_length (int, optional): _description_. Defaults to 3.
+        invalid_strand_path (str, optional): _description_.
+         Defaults to "data/invalid.json".
+        window_size (int, optional): _description_. Defaults to 5.
+        bound_1 (float, optional): _description_. Defaults to .2.
+        bound_2 (float, optional): _description_. Defaults to 1..
+    """
+    txt2json_with_gc_content_and_aaa_with_primer(
+        window_size=window_size, bound_1=bound_1, bound_2=bound_2,
+        jsonfile=invalid_strand_path, primerfile=primer_file, homo_len=homo_len)
+
+    sub_test_biosys1_init(
+        filename1=filename1,
+        filename2=filename2,
+        dna_filename=dna_filename,
+        k=k,
+        n=n,
+        dna_length_bound=dna_length_bound,
+        block_len=block_len,
+        hash_length=hash_length,
+        index_length=index_length,
+        invalid_strand_path=invalid_strand_path,
+        primer_l=primer_l,
+        primer_r=primer_r,
+    )
 
 def test_rotation_with_simulator2(
     filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",
