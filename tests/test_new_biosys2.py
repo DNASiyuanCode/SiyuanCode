@@ -63,6 +63,7 @@ def sub_test_biosys1_init(
     invalid_strand_path="data/invalid.json",
     primer_l="",
     primer_r="",
+    print_invalid_size=True,
 ):
     stats = os.stat(filename1)
     print('Size of file is', stats.st_size, 'bytes')
@@ -79,7 +80,13 @@ def sub_test_biosys1_init(
         primer_l=primer_l,
         primer_r=primer_r,
     )
-    bs.shrink_dna_length()
+    # bs.shrink_dna_length()
+    if print_invalid_size:
+        pass
+        # print(bs.invalid)
+        print("Total length of constraints:", sum([len(s) for s in bs.invalid]))
+        
+
 
 def sub_count_available(
     dna_length_bound=200,
@@ -445,6 +452,8 @@ def test_with_init(
         primer_l=primer_l,
         primer_r=primer_r,
     )
+    print("- dna length: ", dna_length_bound)
+
 
 def test_rotation_with_simulator2(
     filename1: str = "tests/samples/dna-fountain-input-files.tar.gz",

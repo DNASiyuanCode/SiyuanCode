@@ -14,3 +14,5 @@ tests/samples/SJTU_intro.mp4
 pbsim_res/
 null
 pip.bash
+number of retries*
+result_init_time*
