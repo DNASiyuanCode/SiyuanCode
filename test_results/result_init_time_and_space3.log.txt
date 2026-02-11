@@ -1,0 +1,35 @@
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.125809 s
+Total length of constraints: 1252
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.153176 s
+Total length of constraints: 1412
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.158893 s
+Total length of constraints: 1572
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.233391 s
+Total length of constraints: 2372
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.281904 s
+Total length of constraints: 3172
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.366634 s
+Total length of constraints: 4772
+- dna length:  200
+1 5.0 3
+Size of file is 2145290 bytes
+init Time: 0.211200 s
+Total length of constraints: 2212
+- dna length:  200
