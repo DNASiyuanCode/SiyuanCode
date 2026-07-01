@@ -9,7 +9,7 @@ from teacoder.encodingpack.timer import Timer
 from teacoder.encodingpack import primer_trie as ptrie
 import multiprocessing
 from multiprocessing import Pipe
-
+multiprocessing .set_start_method('fork', force=True)
 #from google_perftools_wrapped import StartProfiler, StopProfiler
 #import c_extension # extension to profile c_extension.so
 
@@ -331,6 +331,7 @@ class BioSys2:
 
     def sub_encode(self, dataEC, return_list, j):
         list_file = []
+        # print("Start sub_encode")
         for i in range(dataEC.shape[0]):
             # Read data
             Data = dataEC[i].tolist()
@@ -356,12 +357,13 @@ class BioSys2:
     def encode(self, binaryData):
         
         #StartProfiler("output.prof")
-
+        # print("Start encode")
         # Erasure code
         with Timer("Erasure Coding"):
             dataEC = self.ec.encode(binaryData)
 
         list_file = []
+        # print("Start DNA Generation")
 
         with Timer("DNA Generation"):
             my_argv = []

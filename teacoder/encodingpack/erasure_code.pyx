@@ -2,7 +2,7 @@ import reedsolo as rss  # type: ignore
 import numpy as np  # type: ignore
 import multiprocessing
 from multiprocessing import Pipe
-
+multiprocessing .set_start_method('fork', force=True)
 num_workers:int = 8
 
 class ECparam:
@@ -21,6 +21,7 @@ class ErasureCode:
             self.coder = rss.RSCodec(self.param.n - self.param.k)
 
     def sub_encode(self, flist, return_list):
+        # print("Start EC sub_encode")
         ans = []
         #print(flist.shape)
 
@@ -43,7 +44,7 @@ class ErasureCode:
         Some of the strands are original data, the others are generated
         for error correction.
         """
-
+        # print("Start EC encode")
         # Duplicate and transpose
         flist = np.array(filelist, dtype=np.uint8).T
         #print(flist.shape)
@@ -58,6 +59,7 @@ class ErasureCode:
             )
             my_process.append(multiprocessing.Process(target=self.sub_encode, args=(my_argv[i][0], my_argv[i][1]) ) )
             my_process[i].start()
+            # print("End EC encode")
         ans = []
         for i in range(num_workers):
             tmp = my_argv[i][1].get()
