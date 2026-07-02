@@ -31,7 +31,7 @@ pos = nx.spring_layout(G, k=0.5, iterations=100, seed=42)
 #     pos = nx.spring_layout(G, k=0.5, iterations=100, seed=42)
 
 print("# ========== 3. 绘图 ==========")
-FIG_WIDTH, FIG_HEIGHT = 12, 12
+FIG_WIDTH, FIG_HEIGHT = 12, 6.75
 fig, ax = plt.subplots(figsize=(FIG_WIDTH, FIG_HEIGHT), facecolor='black')
 ax.set_facecolor('black')
 
@@ -110,5 +110,5 @@ nx.draw_networkx_nodes(
 
 ax.set_axis_off()
 plt.tight_layout(pad=0)
-plt.savefig('trie_automaton_nature.jpg', dpi=2400, bbox_inches='tight', facecolor='black')
+plt.savefig('trie_automaton_nature_view_HD.jpg', dpi=1200, bbox_inches='tight', facecolor='black')
 # plt.show()
