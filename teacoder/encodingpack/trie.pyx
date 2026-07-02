@@ -305,35 +305,35 @@ class Trie:
                     break
         return self.list_to_strand(ans)
 
-    # def get_trie_edge_structure(self) -> list:
-    #     """
-    #     This function is only to work with the visualization
-    #     You can remove it when speed testing
-    #     """
+    def get_trie_edge_structure(self) -> list:
+        """
+        This function is only to work with the visualization
+        You can remove it when speed testing
+        """
 
-    #     trie_edge = []
-    #     press_edge = []
-    #     pass
-    #     cQueue = [self.root]
-    #     infoQueue = [self.root.info]
-    #     i = 0
-    #     self.root.fail = None
-    #     while i < len(cQueue):
-    #         now = cQueue[i]
-    #         for s in range(self.size):
-    #             if now.son[s] is not None:
-    #                 cQueue.append(now.son[s])
-    #                 infoQueue.append(now.son[s].info)
-    #         i += 1
-    #     id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
-    #     for i in range(len(cQueue)):
-    #         now = cQueue[i]
-    #         for s in range(self.size):
-    #             if now.son[s] is not None:
-    #                 trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
-    #             if now.press[s] is not None:
-    #                 press_edge.append([i, id_to_vertice[id(now.press[s])], s])
-    #     print(infoQueue)
-    #     print(trie_edge)
-    #     print(press_edge)
-    #     return []
+        trie_edge = []
+        press_edge = []
+        pass
+        cQueue = [self.root]
+        infoQueue = [self.root.info]
+        i = 0
+        self.root.fail = None
+        while i < len(cQueue):
+            now = cQueue[i]
+            for s in range(self.size):
+                if now.son[s] is not None:
+                    cQueue.append(now.son[s])
+                    infoQueue.append(now.son[s].info)
+            i += 1
+        id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+        for i in range(len(cQueue)):
+            now = cQueue[i]
+            for s in range(self.size):
+                if now.son[s] is not None:
+                    trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+                if now.press[s] is not None:
+                    press_edge.append([i, id_to_vertice[id(now.press[s])], s])
+        print(infoQueue)
+        print(trie_edge)
+        print(press_edge)
+        return []

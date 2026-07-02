@@ -2475,6 +2475,7 @@ int __pyx_module_is_main_teacoder__encodingpack__primer_trie = 0;
 /* #### Code section: global_var ### */
 static PyObject *__pyx_builtin_staticmethod;
 static PyObject *__pyx_builtin_print;
+static PyObject *__pyx_builtin_id;
 /* #### Code section: string_decls ### */
 /* #### Code section: decls ### */
 static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_21InvalidIndexException___init__(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_msg); /* proto */
@@ -2501,6 +2502,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_22calcula
 static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_24calculateDp(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_depth); /* proto */
 static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_26get_index(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_strand); /* proto */
 static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_28get_strand(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_index, PyObject *__pyx_v_strlen); /* proto */
+static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_30get_trie_edge_structure(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_depth); /* proto */
 /* #### Code section: late_includes ### */
 /* #### Code section: module_state ### */
 /* SmallCodeConfig */
@@ -2524,10 +2526,10 @@ typedef struct {
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_items;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_pop;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_values;
-  PyObject *__pyx_tuple[2];
-  PyObject *__pyx_codeobj_tab[24];
-  PyObject *__pyx_string_tab[155];
-  PyObject *__pyx_number_tab[3];
+  PyObject *__pyx_tuple[3];
+  PyObject *__pyx_codeobj_tab[25];
+  PyObject *__pyx_string_tab[165];
+  PyObject *__pyx_number_tab[4];
 /* #### Code section: module_state_contents ### */
 /* CommonTypesMetaclass.module_state_decls */
 PyTypeObject *__pyx_CommonTypesMetaclassType;
@@ -2615,117 +2617,128 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_Trie_calculatePress __pyx_string_tab[44]
 #define __pyx_n_u_Trie_get_index __pyx_string_tab[45]
 #define __pyx_n_u_Trie_get_strand __pyx_string_tab[46]
-#define __pyx_n_u_Trie_list_to_strand __pyx_string_tab[47]
-#define __pyx_n_u_Trie_strand_to_list __pyx_string_tab[48]
-#define __pyx_n_u_Trie_try_add_strand __pyx_string_tab[49]
-#define __pyx_n_u_Trie_try_add_strand_via_list __pyx_string_tab[50]
-#define __pyx_n_u_Trie_walk_print __pyx_string_tab[51]
-#define __pyx_n_u_add_ok __pyx_string_tab[52]
-#define __pyx_n_u_add_strand __pyx_string_tab[53]
-#define __pyx_n_u_all_nodes __pyx_string_tab[54]
-#define __pyx_n_u_all_strands __pyx_string_tab[55]
-#define __pyx_n_u_annotations __pyx_string_tab[56]
-#define __pyx_n_u_ans __pyx_string_tab[57]
-#define __pyx_n_u_append __pyx_string_tab[58]
-#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[59]
-#define __pyx_n_u_bool __pyx_string_tab[60]
-#define __pyx_n_u_cQueue __pyx_string_tab[61]
-#define __pyx_n_u_calculateDp __pyx_string_tab[62]
-#define __pyx_n_u_calculateFail __pyx_string_tab[63]
-#define __pyx_n_u_calculateInvalid __pyx_string_tab[64]
-#define __pyx_n_u_calculatePress __pyx_string_tab[65]
-#define __pyx_n_u_chain __pyx_string_tab[66]
-#define __pyx_n_u_class_getitem __pyx_string_tab[67]
-#define __pyx_n_u_cline_in_traceback __pyx_string_tab[68]
-#define __pyx_n_u_depth __pyx_string_tab[69]
-#define __pyx_n_u_doc __pyx_string_tab[70]
-#define __pyx_n_u_dp __pyx_string_tab[71]
-#define __pyx_n_u_f __pyx_string_tab[72]
-#define __pyx_n_u_fail __pyx_string_tab[73]
-#define __pyx_n_u_func __pyx_string_tab[74]
-#define __pyx_n_u_get_index __pyx_string_tab[75]
-#define __pyx_n_u_get_strand __pyx_string_tab[76]
-#define __pyx_n_u_i __pyx_string_tab[77]
-#define __pyx_n_u_index __pyx_string_tab[78]
-#define __pyx_n_u_info __pyx_string_tab[79]
-#define __pyx_n_u_init __pyx_string_tab[80]
-#define __pyx_n_u_int __pyx_string_tab[81]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[82]
-#define __pyx_n_u_item __pyx_string_tab[83]
-#define __pyx_n_u_items __pyx_string_tab[84]
-#define __pyx_n_u_j __pyx_string_tab[85]
-#define __pyx_n_u_list __pyx_string_tab[86]
-#define __pyx_n_u_list_2 __pyx_string_tab[87]
-#define __pyx_n_u_list_to_strand __pyx_string_tab[88]
-#define __pyx_n_u_main __pyx_string_tab[89]
-#define __pyx_n_u_metaclass __pyx_string_tab[90]
-#define __pyx_n_u_module __pyx_string_tab[91]
-#define __pyx_n_u_mro_entries __pyx_string_tab[92]
-#define __pyx_n_u_msg __pyx_string_tab[93]
-#define __pyx_n_u_name __pyx_string_tab[94]
-#define __pyx_n_u_node __pyx_string_tab[95]
-#define __pyx_n_u_now __pyx_string_tab[96]
-#define __pyx_n_u_p_node __pyx_string_tab[97]
-#define __pyx_n_u_p_ok __pyx_string_tab[98]
-#define __pyx_n_u_pop __pyx_string_tab[99]
-#define __pyx_n_u_prepare __pyx_string_tab[100]
-#define __pyx_n_u_press __pyx_string_tab[101]
-#define __pyx_n_u_primer_l __pyx_string_tab[102]
-#define __pyx_n_u_primer_l_list __pyx_string_tab[103]
-#define __pyx_n_u_primer_r __pyx_string_tab[104]
-#define __pyx_n_u_primer_r_list __pyx_string_tab[105]
-#define __pyx_n_u_print __pyx_string_tab[106]
-#define __pyx_n_u_qualname __pyx_string_tab[107]
-#define __pyx_n_u_rest __pyx_string_tab[108]
-#define __pyx_n_u_return __pyx_string_tab[109]
-#define __pyx_n_u_root __pyx_string_tab[110]
-#define __pyx_n_u_s __pyx_string_tab[111]
-#define __pyx_n_u_self __pyx_string_tab[112]
-#define __pyx_n_u_set_name __pyx_string_tab[113]
-#define __pyx_n_u_setdefault __pyx_string_tab[114]
-#define __pyx_n_u_size __pyx_string_tab[115]
-#define __pyx_n_u_son __pyx_string_tab[116]
-#define __pyx_n_u_staticmethod __pyx_string_tab[117]
-#define __pyx_n_u_str __pyx_string_tab[118]
-#define __pyx_n_u_str_2 __pyx_string_tab[119]
-#define __pyx_n_u_str_3 __pyx_string_tab[120]
-#define __pyx_n_u_str_list __pyx_string_tab[121]
-#define __pyx_n_u_strand __pyx_string_tab[122]
-#define __pyx_n_u_strand_to_list __pyx_string_tab[123]
-#define __pyx_n_u_strlen __pyx_string_tab[124]
-#define __pyx_n_u_tag __pyx_string_tab[125]
-#define __pyx_n_u_teacoder_encodingpack_primer_tri __pyx_string_tab[126]
-#define __pyx_n_u_test __pyx_string_tab[127]
-#define __pyx_n_u_try_add_strand __pyx_string_tab[128]
-#define __pyx_n_u_try_add_strand_via_list __pyx_string_tab[129]
-#define __pyx_n_u_typing __pyx_string_tab[130]
-#define __pyx_n_u_utils __pyx_string_tab[131]
-#define __pyx_n_u_valid __pyx_string_tab[132]
-#define __pyx_n_u_values __pyx_string_tab[133]
-#define __pyx_n_u_walk_print __pyx_string_tab[134]
-#define __pyx_kp_b_iso88591_0_O1D_q __pyx_string_tab[135]
-#define __pyx_kp_b_iso88591_A __pyx_string_tab[136]
-#define __pyx_kp_b_iso88591_A_G1 __pyx_string_tab[137]
-#define __pyx_kp_b_iso88591_A_Q_T_1_t6_q_A_vQa_4vQ_1_1_q_HD __pyx_string_tab[138]
-#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_1_2WE __pyx_string_tab[139]
-#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_1_Q_Q __pyx_string_tab[140]
-#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_vQe3d __pyx_string_tab[141]
-#define __pyx_kp_b_iso88591_A_q __pyx_string_tab[142]
-#define __pyx_kp_b_iso88591_A_q_uO1A __pyx_string_tab[143]
-#define __pyx_kp_b_iso88591_A_t1 __pyx_string_tab[144]
-#define __pyx_kp_b_iso88591_A_uO1A __pyx_string_tab[145]
-#define __pyx_kp_b_iso88591_G1E_HA_IQe1A_IQ_HA_G1 __pyx_string_tab[146]
-#define __pyx_kp_b_iso88591_XQ_L_q __pyx_string_tab[147]
-#define __pyx_kp_b_iso88591_XQ_d_HD_V1A_6_A_q_6_A_1_6_4s_HA __pyx_string_tab[148]
-#define __pyx_kp_b_iso88591_a_Qa_E_at1_s_as_Kq_4q __pyx_string_tab[149]
-#define __pyx_kp_b_iso88591_d_HD_V1A_a_O1A_E_b_t5_A_AQ_E_as __pyx_string_tab[150]
-#define __pyx_kp_b_iso88591_d_q_O1A_HA_q_1A_s_avS_4q_AT_JgQ __pyx_string_tab[151]
-#define __pyx_kp_b_iso88591_gRt6_1_E_Q_r_wb_wb_1_D_gQ_r_U_q __pyx_string_tab[152]
-#define __pyx_kp_b_iso88591_vS_q_2U_1F_3d_q __pyx_string_tab[153]
-#define __pyx_kp_b_iso88591_x_A_HA_HD_M_a_a_L_L_T_Q_T_Q __pyx_string_tab[154]
+#define __pyx_n_u_Trie_get_trie_edge_structure __pyx_string_tab[47]
+#define __pyx_n_u_Trie_list_to_strand __pyx_string_tab[48]
+#define __pyx_n_u_Trie_strand_to_list __pyx_string_tab[49]
+#define __pyx_n_u_Trie_try_add_strand __pyx_string_tab[50]
+#define __pyx_n_u_Trie_try_add_strand_via_list __pyx_string_tab[51]
+#define __pyx_n_u_Trie_walk_print __pyx_string_tab[52]
+#define __pyx_n_u_add_ok __pyx_string_tab[53]
+#define __pyx_n_u_add_strand __pyx_string_tab[54]
+#define __pyx_n_u_all_nodes __pyx_string_tab[55]
+#define __pyx_n_u_all_strands __pyx_string_tab[56]
+#define __pyx_n_u_annotations __pyx_string_tab[57]
+#define __pyx_n_u_ans __pyx_string_tab[58]
+#define __pyx_n_u_append __pyx_string_tab[59]
+#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[60]
+#define __pyx_n_u_bool __pyx_string_tab[61]
+#define __pyx_n_u_cQueue __pyx_string_tab[62]
+#define __pyx_n_u_calculateDp __pyx_string_tab[63]
+#define __pyx_n_u_calculateFail __pyx_string_tab[64]
+#define __pyx_n_u_calculateInvalid __pyx_string_tab[65]
+#define __pyx_n_u_calculatePress __pyx_string_tab[66]
+#define __pyx_n_u_chain __pyx_string_tab[67]
+#define __pyx_n_u_class_getitem __pyx_string_tab[68]
+#define __pyx_n_u_cline_in_traceback __pyx_string_tab[69]
+#define __pyx_n_u_depth __pyx_string_tab[70]
+#define __pyx_n_u_doc __pyx_string_tab[71]
+#define __pyx_n_u_dp __pyx_string_tab[72]
+#define __pyx_n_u_dpQueue __pyx_string_tab[73]
+#define __pyx_n_u_f __pyx_string_tab[74]
+#define __pyx_n_u_fail __pyx_string_tab[75]
+#define __pyx_n_u_func __pyx_string_tab[76]
+#define __pyx_n_u_get_index __pyx_string_tab[77]
+#define __pyx_n_u_get_strand __pyx_string_tab[78]
+#define __pyx_n_u_get_trie_edge_structure __pyx_string_tab[79]
+#define __pyx_n_u_i __pyx_string_tab[80]
+#define __pyx_n_u_id __pyx_string_tab[81]
+#define __pyx_n_u_id_to_vertice __pyx_string_tab[82]
+#define __pyx_n_u_index __pyx_string_tab[83]
+#define __pyx_n_u_info __pyx_string_tab[84]
+#define __pyx_n_u_infoQueue __pyx_string_tab[85]
+#define __pyx_n_u_init __pyx_string_tab[86]
+#define __pyx_n_u_int __pyx_string_tab[87]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[88]
+#define __pyx_n_u_item __pyx_string_tab[89]
+#define __pyx_n_u_items __pyx_string_tab[90]
+#define __pyx_n_u_j __pyx_string_tab[91]
+#define __pyx_n_u_list __pyx_string_tab[92]
+#define __pyx_n_u_list_2 __pyx_string_tab[93]
+#define __pyx_n_u_list_to_strand __pyx_string_tab[94]
+#define __pyx_n_u_main __pyx_string_tab[95]
+#define __pyx_n_u_metaclass __pyx_string_tab[96]
+#define __pyx_n_u_module __pyx_string_tab[97]
+#define __pyx_n_u_mro_entries __pyx_string_tab[98]
+#define __pyx_n_u_msg __pyx_string_tab[99]
+#define __pyx_n_u_n __pyx_string_tab[100]
+#define __pyx_n_u_name __pyx_string_tab[101]
+#define __pyx_n_u_node __pyx_string_tab[102]
+#define __pyx_n_u_now __pyx_string_tab[103]
+#define __pyx_n_u_p_node __pyx_string_tab[104]
+#define __pyx_n_u_p_ok __pyx_string_tab[105]
+#define __pyx_n_u_pop __pyx_string_tab[106]
+#define __pyx_n_u_prepare __pyx_string_tab[107]
+#define __pyx_n_u_press __pyx_string_tab[108]
+#define __pyx_n_u_press_edge __pyx_string_tab[109]
+#define __pyx_n_u_primer_l __pyx_string_tab[110]
+#define __pyx_n_u_primer_l_list __pyx_string_tab[111]
+#define __pyx_n_u_primer_r __pyx_string_tab[112]
+#define __pyx_n_u_primer_r_list __pyx_string_tab[113]
+#define __pyx_n_u_print __pyx_string_tab[114]
+#define __pyx_n_u_qualname __pyx_string_tab[115]
+#define __pyx_n_u_rest __pyx_string_tab[116]
+#define __pyx_n_u_return __pyx_string_tab[117]
+#define __pyx_n_u_root __pyx_string_tab[118]
+#define __pyx_n_u_s __pyx_string_tab[119]
+#define __pyx_n_u_self __pyx_string_tab[120]
+#define __pyx_n_u_set_name __pyx_string_tab[121]
+#define __pyx_n_u_setdefault __pyx_string_tab[122]
+#define __pyx_n_u_size __pyx_string_tab[123]
+#define __pyx_n_u_son __pyx_string_tab[124]
+#define __pyx_n_u_staticmethod __pyx_string_tab[125]
+#define __pyx_n_u_str __pyx_string_tab[126]
+#define __pyx_n_u_str_2 __pyx_string_tab[127]
+#define __pyx_n_u_str_3 __pyx_string_tab[128]
+#define __pyx_n_u_str_list __pyx_string_tab[129]
+#define __pyx_n_u_strand __pyx_string_tab[130]
+#define __pyx_n_u_strand_to_list __pyx_string_tab[131]
+#define __pyx_n_u_strlen __pyx_string_tab[132]
+#define __pyx_n_u_tag __pyx_string_tab[133]
+#define __pyx_n_u_teacoder_encodingpack_primer_tri __pyx_string_tab[134]
+#define __pyx_n_u_test __pyx_string_tab[135]
+#define __pyx_n_u_trie_edge __pyx_string_tab[136]
+#define __pyx_n_u_try_add_strand __pyx_string_tab[137]
+#define __pyx_n_u_try_add_strand_via_list __pyx_string_tab[138]
+#define __pyx_n_u_typing __pyx_string_tab[139]
+#define __pyx_n_u_utils __pyx_string_tab[140]
+#define __pyx_n_u_valid __pyx_string_tab[141]
+#define __pyx_n_u_values __pyx_string_tab[142]
+#define __pyx_n_u_walk_print __pyx_string_tab[143]
+#define __pyx_kp_b_iso88591_0_O1D_q __pyx_string_tab[144]
+#define __pyx_kp_b_iso88591_6a_A_Q_a_AT_a_A_E_b_Qa_U_4q_3d __pyx_string_tab[145]
+#define __pyx_kp_b_iso88591_A __pyx_string_tab[146]
+#define __pyx_kp_b_iso88591_A_G1 __pyx_string_tab[147]
+#define __pyx_kp_b_iso88591_A_Q_T_1_t6_q_A_vQa_4vQ_1_1_q_HD __pyx_string_tab[148]
+#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_1_2WE __pyx_string_tab[149]
+#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_1_Q_Q __pyx_string_tab[150]
+#define __pyx_kp_b_iso88591_A_a_A_E_b_Qa_U_4q_3d_3gQ_T_vQe3d __pyx_string_tab[151]
+#define __pyx_kp_b_iso88591_A_q __pyx_string_tab[152]
+#define __pyx_kp_b_iso88591_A_q_uO1A __pyx_string_tab[153]
+#define __pyx_kp_b_iso88591_A_t1 __pyx_string_tab[154]
+#define __pyx_kp_b_iso88591_A_uO1A __pyx_string_tab[155]
+#define __pyx_kp_b_iso88591_G1E_HA_IQe1A_IQ_HA_G1 __pyx_string_tab[156]
+#define __pyx_kp_b_iso88591_XQ_L_q __pyx_string_tab[157]
+#define __pyx_kp_b_iso88591_XQ_d_HD_V1A_6_A_q_6_A_1_6_4s_HA __pyx_string_tab[158]
+#define __pyx_kp_b_iso88591_a_Qa_E_at1_s_as_Kq_4q __pyx_string_tab[159]
+#define __pyx_kp_b_iso88591_d_HD_V1A_a_O1A_E_b_t5_A_AQ_E_as __pyx_string_tab[160]
+#define __pyx_kp_b_iso88591_d_q_O1A_HA_q_1A_s_avS_4q_AT_JgQ __pyx_string_tab[161]
+#define __pyx_kp_b_iso88591_gRt6_1_E_Q_r_wb_wb_1_D_gQ_r_U_q __pyx_string_tab[162]
+#define __pyx_kp_b_iso88591_vS_q_2U_1F_3d_q __pyx_string_tab[163]
+#define __pyx_kp_b_iso88591_x_A_HA_HD_M_a_a_L_L_T_Q_T_Q __pyx_string_tab[164]
 #define __pyx_int_0 __pyx_number_tab[0]
 #define __pyx_int_1 __pyx_number_tab[1]
 #define __pyx_int_2 __pyx_number_tab[2]
+#define __pyx_int_100 __pyx_number_tab[3]
 /* #### Code section: module_state_clear ### */
 #if CYTHON_USE_MODULE_STATE
 static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
@@ -2740,10 +2753,10 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   #if CYTHON_PEP489_MULTI_PHASE_INIT
   __Pyx_State_RemoveModule(NULL);
   #endif
-  for (int i=0; i<2; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
-  for (int i=0; i<24; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<155; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
-  for (int i=0; i<3; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
+  for (int i=0; i<3; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<25; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
+  for (int i=0; i<165; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<4; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
 Py_CLEAR(clear_module_state->__pyx_CommonTypesMetaclassType);
@@ -2766,10 +2779,10 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_tuple);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_bytes);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_unicode);
-  for (int i=0; i<2; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
-  for (int i=0; i<24; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<155; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
-  for (int i=0; i<3; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
+  for (int i=0; i<3; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
+  for (int i=0; i<25; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
+  for (int i=0; i<165; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<4; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
 Py_VISIT(traverse_module_state->__pyx_CommonTypesMetaclassType);
@@ -9954,6 +9967,7 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_28get_str
  *                     now = now.press[j]
  *                     break             # <<<<<<<<<<<<<<
  *         return self.list_to_strand(ans)
+ * 
 */
         goto __pyx_L12_break;
       }
@@ -9988,6 +10002,8 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_28get_str
  *                     now = now.press[j]
  *                     break
  *         return self.list_to_strand(ans)             # <<<<<<<<<<<<<<
+ * 
+ *     def get_trie_edge_structure(self, depth = 100) -> list:
 */
   __Pyx_XDECREF(__pyx_r);
   __pyx_t_8 = __pyx_v_self;
@@ -10031,6 +10047,812 @@ static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_28get_str
   __Pyx_XDECREF(__pyx_v_depth);
   __Pyx_XDECREF(__pyx_v_j);
   __Pyx_XDECREF(__pyx_v_index);
+  __Pyx_XGIVEREF(__pyx_r);
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
+/* "teacoder/encodingpack/primer_trie.pyx":371
+ *         return self.list_to_strand(ans)
+ * 
+ *     def get_trie_edge_structure(self, depth = 100) -> list:             # <<<<<<<<<<<<<<
+ *         """
+ *         This function is only to work with the visualization
+*/
+
+/* Python wrapper */
+static PyObject *__pyx_pw_8teacoder_12encodingpack_11primer_trie_4Trie_31get_trie_edge_structure(PyObject *__pyx_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+); /*proto*/
+PyDoc_STRVAR(__pyx_doc_8teacoder_12encodingpack_11primer_trie_4Trie_30get_trie_edge_structure, "\n        This function is only to work with the visualization\n        You can remove it when speed testing\n        ");
+static PyMethodDef __pyx_mdef_8teacoder_12encodingpack_11primer_trie_4Trie_31get_trie_edge_structure = {"get_trie_edge_structure", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_8teacoder_12encodingpack_11primer_trie_4Trie_31get_trie_edge_structure, __Pyx_METH_FASTCALL|METH_KEYWORDS, __pyx_doc_8teacoder_12encodingpack_11primer_trie_4Trie_30get_trie_edge_structure};
+static PyObject *__pyx_pw_8teacoder_12encodingpack_11primer_trie_4Trie_31get_trie_edge_structure(PyObject *__pyx_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+) {
+  PyObject *__pyx_v_self = 0;
+  PyObject *__pyx_v_depth = 0;
+  #if !CYTHON_METH_FASTCALL
+  CYTHON_UNUSED Py_ssize_t __pyx_nargs;
+  #endif
+  CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
+  PyObject* values[2] = {0,0};
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  PyObject *__pyx_r = 0;
+  __Pyx_RefNannyDeclarations
+  __Pyx_RefNannySetupContext("get_trie_edge_structure (wrapper)", 0);
+  #if !CYTHON_METH_FASTCALL
+  #if CYTHON_ASSUME_SAFE_SIZE
+  __pyx_nargs = PyTuple_GET_SIZE(__pyx_args);
+  #else
+  __pyx_nargs = PyTuple_Size(__pyx_args); if (unlikely(__pyx_nargs < 0)) return NULL;
+  #endif
+  #endif
+  __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
+  {
+    PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_self,&__pyx_mstate_global->__pyx_n_u_depth,0};
+    const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 371, __pyx_L3_error)
+    if (__pyx_kwds_len > 0) {
+      switch (__pyx_nargs) {
+        case  2:
+        values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 371, __pyx_L3_error)
+        CYTHON_FALLTHROUGH;
+        case  1:
+        values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 371, __pyx_L3_error)
+        CYTHON_FALLTHROUGH;
+        case  0: break;
+        default: goto __pyx_L5_argtuple_error;
+      }
+      const Py_ssize_t kwd_pos_args = __pyx_nargs;
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "get_trie_edge_structure", 0) < (0)) __PYX_ERR(0, 371, __pyx_L3_error)
+      if (!values[1]) values[1] = __Pyx_NewRef(((PyObject *)((PyObject*)__pyx_mstate_global->__pyx_int_100)));
+      for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("get_trie_edge_structure", 0, 1, 2, i); __PYX_ERR(0, 371, __pyx_L3_error) }
+      }
+    } else {
+      switch (__pyx_nargs) {
+        case  2:
+        values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 371, __pyx_L3_error)
+        CYTHON_FALLTHROUGH;
+        case  1:
+        values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 371, __pyx_L3_error)
+        break;
+        default: goto __pyx_L5_argtuple_error;
+      }
+      if (!values[1]) values[1] = __Pyx_NewRef(((PyObject *)((PyObject*)__pyx_mstate_global->__pyx_int_100)));
+    }
+    __pyx_v_self = values[0];
+    __pyx_v_depth = values[1];
+  }
+  goto __pyx_L6_skip;
+  __pyx_L5_argtuple_error:;
+  __Pyx_RaiseArgtupleInvalid("get_trie_edge_structure", 0, 1, 2, __pyx_nargs); __PYX_ERR(0, 371, __pyx_L3_error)
+  __pyx_L6_skip:;
+  goto __pyx_L4_argument_unpacking_done;
+  __pyx_L3_error:;
+  for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+    Py_XDECREF(values[__pyx_temp]);
+  }
+  __Pyx_AddTraceback("teacoder.encodingpack.primer_trie.Trie.get_trie_edge_structure", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_RefNannyFinishContext();
+  return NULL;
+  __pyx_L4_argument_unpacking_done:;
+  __pyx_r = __pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_30get_trie_edge_structure(__pyx_self, __pyx_v_self, __pyx_v_depth);
+
+  /* function exit code */
+  for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+    Py_XDECREF(values[__pyx_temp]);
+  }
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
+static PyObject *__pyx_pf_8teacoder_12encodingpack_11primer_trie_4Trie_30get_trie_edge_structure(CYTHON_UNUSED PyObject *__pyx_self, PyObject *__pyx_v_self, PyObject *__pyx_v_depth) {
+  PyObject *__pyx_v_trie_edge = NULL;
+  PyObject *__pyx_v_press_edge = NULL;
+  PyObject *__pyx_v_cQueue = NULL;
+  PyObject *__pyx_v_infoQueue = NULL;
+  PyObject *__pyx_v_i = NULL;
+  PyObject *__pyx_v_now = NULL;
+  PyObject *__pyx_v_s = NULL;
+  PyObject *__pyx_v_id_to_vertice = NULL;
+  PyObject *__pyx_v_dpQueue = NULL;
+  Py_ssize_t __pyx_8genexpr1__pyx_v_i;
+  PyObject *__pyx_8genexpr2__pyx_v_n = NULL;
+  PyObject *__pyx_8genexpr3__pyx_v_i = NULL;
+  PyObject *__pyx_r = NULL;
+  __Pyx_RefNannyDeclarations
+  PyObject *__pyx_t_1 = NULL;
+  PyObject *__pyx_t_2 = NULL;
+  Py_ssize_t __pyx_t_3;
+  int __pyx_t_4;
+  PyObject *__pyx_t_5 = NULL;
+  size_t __pyx_t_6;
+  PyObject *(*__pyx_t_7)(PyObject *);
+  int __pyx_t_8;
+  Py_ssize_t __pyx_t_9;
+  Py_ssize_t __pyx_t_10;
+  PyObject *__pyx_t_11 = NULL;
+  PyObject *(*__pyx_t_12)(PyObject *);
+  PyObject *__pyx_t_13 = NULL;
+  PyObject *__pyx_t_14 = NULL;
+  PyObject *__pyx_t_15 = NULL;
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  __Pyx_RefNannySetupContext("get_trie_edge_structure", 0);
+
+  /* "teacoder/encodingpack/primer_trie.pyx":377
+ *         """
+ * 
+ *         trie_edge = []             # <<<<<<<<<<<<<<
+ *         press_edge = []
+ *         pass
+*/
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 377, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_v_trie_edge = ((PyObject*)__pyx_t_1);
+  __pyx_t_1 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":378
+ * 
+ *         trie_edge = []
+ *         press_edge = []             # <<<<<<<<<<<<<<
+ *         pass
+ *         cQueue = [self.root]
+*/
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 378, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_v_press_edge = ((PyObject*)__pyx_t_1);
+  __pyx_t_1 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":380
+ *         press_edge = []
+ *         pass
+ *         cQueue = [self.root]             # <<<<<<<<<<<<<<
+ *         infoQueue = [self.root.info]
+ *         i = 0
+*/
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_root); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 380, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 380, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_GIVEREF(__pyx_t_1);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 380, __pyx_L1_error);
+  __pyx_t_1 = 0;
+  __pyx_v_cQueue = ((PyObject*)__pyx_t_2);
+  __pyx_t_2 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":381
+ *         pass
+ *         cQueue = [self.root]
+ *         infoQueue = [self.root.info]             # <<<<<<<<<<<<<<
+ *         i = 0
+ *         self.root.fail = None
+*/
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_root); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 381, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_info); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 381, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __pyx_t_2 = PyList_New(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 381, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_GIVEREF(__pyx_t_1);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_2, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 381, __pyx_L1_error);
+  __pyx_t_1 = 0;
+  __pyx_v_infoQueue = ((PyObject*)__pyx_t_2);
+  __pyx_t_2 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":382
+ *         cQueue = [self.root]
+ *         infoQueue = [self.root.info]
+ *         i = 0             # <<<<<<<<<<<<<<
+ *         self.root.fail = None
+ *         while i < len(cQueue):
+*/
+  __Pyx_INCREF(__pyx_mstate_global->__pyx_int_0);
+  __pyx_v_i = __pyx_mstate_global->__pyx_int_0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":383
+ *         infoQueue = [self.root.info]
+ *         i = 0
+ *         self.root.fail = None             # <<<<<<<<<<<<<<
+ *         while i < len(cQueue):
+ *             now = cQueue[i]
+*/
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_root); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 383, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  if (__Pyx_PyObject_SetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_fail, Py_None) < (0)) __PYX_ERR(0, 383, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":384
+ *         i = 0
+ *         self.root.fail = None
+ *         while i < len(cQueue):             # <<<<<<<<<<<<<<
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+*/
+  while (1) {
+    __pyx_t_3 = __Pyx_PyList_GET_SIZE(__pyx_v_cQueue); if (unlikely(__pyx_t_3 == ((Py_ssize_t)-1))) __PYX_ERR(0, 384, __pyx_L1_error)
+    __pyx_t_2 = PyLong_FromSsize_t(__pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 384, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_1 = PyObject_RichCompare(__pyx_v_i, __pyx_t_2, Py_LT); __Pyx_XGOTREF(__pyx_t_1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 384, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_t_1); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(0, 384, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+    if (!__pyx_t_4) break;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":385
+ *         self.root.fail = None
+ *         while i < len(cQueue):
+ *             now = cQueue[i]             # <<<<<<<<<<<<<<
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:
+*/
+    __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_v_cQueue, __pyx_v_i); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 385, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __Pyx_XDECREF_SET(__pyx_v_now, __pyx_t_1);
+    __pyx_t_1 = 0;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":386
+ *         while i < len(cQueue):
+ *             now = cQueue[i]
+ *             for s in range(self.size):             # <<<<<<<<<<<<<<
+ *                 if now.son[s] is not None:
+ *                     cQueue.append(now.son[s])
+*/
+    __pyx_t_2 = NULL;
+    __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_size); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 386, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+    __pyx_t_6 = 1;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_t_5};
+      __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)(&PyRange_Type), __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 386, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+    }
+    __pyx_t_5 = PyObject_GetIter(__pyx_t_1); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 386, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+    __pyx_t_7 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_5); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 386, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+    for (;;) {
+      {
+        __pyx_t_1 = __pyx_t_7(__pyx_t_5);
+        if (unlikely(!__pyx_t_1)) {
+          PyObject* exc_type = PyErr_Occurred();
+          if (exc_type) {
+            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 386, __pyx_L1_error)
+            PyErr_Clear();
+          }
+          break;
+        }
+      }
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_XDECREF_SET(__pyx_v_s, __pyx_t_1);
+      __pyx_t_1 = 0;
+
+      /* "teacoder/encodingpack/primer_trie.pyx":387
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:             # <<<<<<<<<<<<<<
+ *                     cQueue.append(now.son[s])
+ *                     infoQueue.append(now.son[s].info)
+*/
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_son); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 387, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_s); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 387, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_2);
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      __pyx_t_4 = (__pyx_t_2 != Py_None);
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      if (__pyx_t_4) {
+
+        /* "teacoder/encodingpack/primer_trie.pyx":388
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:
+ *                     cQueue.append(now.son[s])             # <<<<<<<<<<<<<<
+ *                     infoQueue.append(now.son[s].info)
+ *             i += 1
+*/
+        __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_son); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 388, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_2);
+        __pyx_t_1 = __Pyx_PyObject_GetItem(__pyx_t_2, __pyx_v_s); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 388, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_8 = __Pyx_PyList_Append(__pyx_v_cQueue, __pyx_t_1); if (unlikely(__pyx_t_8 == ((int)-1))) __PYX_ERR(0, 388, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+        /* "teacoder/encodingpack/primer_trie.pyx":389
+ *                 if now.son[s] is not None:
+ *                     cQueue.append(now.son[s])
+ *                     infoQueue.append(now.son[s].info)             # <<<<<<<<<<<<<<
+ *             i += 1
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+*/
+        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_son); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 389, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __pyx_t_2 = __Pyx_PyObject_GetItem(__pyx_t_1, __pyx_v_s); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 389, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_2);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_mstate_global->__pyx_n_u_info); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 389, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_8 = __Pyx_PyList_Append(__pyx_v_infoQueue, __pyx_t_1); if (unlikely(__pyx_t_8 == ((int)-1))) __PYX_ERR(0, 389, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+        /* "teacoder/encodingpack/primer_trie.pyx":387
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:             # <<<<<<<<<<<<<<
+ *                     cQueue.append(now.son[s])
+ *                     infoQueue.append(now.son[s].info)
+*/
+      }
+
+      /* "teacoder/encodingpack/primer_trie.pyx":386
+ *         while i < len(cQueue):
+ *             now = cQueue[i]
+ *             for s in range(self.size):             # <<<<<<<<<<<<<<
+ *                 if now.son[s] is not None:
+ *                     cQueue.append(now.son[s])
+*/
+    }
+    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":390
+ *                     cQueue.append(now.son[s])
+ *                     infoQueue.append(now.son[s].info)
+ *             i += 1             # <<<<<<<<<<<<<<
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+ *         for i in range(len(cQueue)):
+*/
+    __pyx_t_5 = __Pyx_PyLong_AddObjC(__pyx_v_i, __pyx_mstate_global->__pyx_int_1, 1, 1, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 390, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+    __Pyx_DECREF_SET(__pyx_v_i, __pyx_t_5);
+    __pyx_t_5 = 0;
+  }
+
+  /* "teacoder/encodingpack/primer_trie.pyx":391
+ *                     infoQueue.append(now.son[s].info)
+ *             i += 1
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}             # <<<<<<<<<<<<<<
+ *         for i in range(len(cQueue)):
+ *             now = cQueue[i]
+*/
+  { /* enter inner scope */
+    __pyx_t_5 = PyDict_New(); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 391, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+    __pyx_t_3 = __Pyx_PyList_GET_SIZE(__pyx_v_cQueue); if (unlikely(__pyx_t_3 == ((Py_ssize_t)-1))) __PYX_ERR(0, 391, __pyx_L1_error)
+    __pyx_t_9 = __pyx_t_3;
+    for (__pyx_t_10 = 0; __pyx_t_10 < __pyx_t_9; __pyx_t_10+=1) {
+      __pyx_8genexpr1__pyx_v_i = __pyx_t_10;
+      __pyx_t_2 = NULL;
+      __pyx_t_11 = __Pyx_GetItemInt_List(__pyx_v_cQueue, __pyx_8genexpr1__pyx_v_i, Py_ssize_t, 1, PyLong_FromSsize_t, 1, 1, 1, 1, __Pyx_ReferenceSharing_OwnStrongReference); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 391, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_11);
+      __pyx_t_6 = 1;
+      {
+        PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_t_11};
+        __pyx_t_1 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_id, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+        __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+        if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 391, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+      }
+      __pyx_t_11 = PyLong_FromSsize_t(__pyx_8genexpr1__pyx_v_i); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 391, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_11);
+      if (unlikely(PyDict_SetItem(__pyx_t_5, (PyObject*)__pyx_t_1, (PyObject*)__pyx_t_11))) __PYX_ERR(0, 391, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+    }
+  } /* exit inner scope */
+  __pyx_v_id_to_vertice = ((PyObject*)__pyx_t_5);
+  __pyx_t_5 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":392
+ *             i += 1
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+ *         for i in range(len(cQueue)):             # <<<<<<<<<<<<<<
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+*/
+  __pyx_t_11 = NULL;
+  __pyx_t_3 = __Pyx_PyList_GET_SIZE(__pyx_v_cQueue); if (unlikely(__pyx_t_3 == ((Py_ssize_t)-1))) __PYX_ERR(0, 392, __pyx_L1_error)
+  __pyx_t_1 = PyLong_FromSsize_t(__pyx_t_3); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 392, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_6 = 1;
+  {
+    PyObject *__pyx_callargs[2] = {__pyx_t_11, __pyx_t_1};
+    __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)(&PyRange_Type), __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+    __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
+    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+    if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 392, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+  }
+  __pyx_t_1 = PyObject_GetIter(__pyx_t_5); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 392, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_7 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 392, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+  for (;;) {
+    {
+      __pyx_t_5 = __pyx_t_7(__pyx_t_1);
+      if (unlikely(!__pyx_t_5)) {
+        PyObject* exc_type = PyErr_Occurred();
+        if (exc_type) {
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 392, __pyx_L1_error)
+          PyErr_Clear();
+        }
+        break;
+      }
+    }
+    __Pyx_GOTREF(__pyx_t_5);
+    __Pyx_DECREF_SET(__pyx_v_i, __pyx_t_5);
+    __pyx_t_5 = 0;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":393
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+ *         for i in range(len(cQueue)):
+ *             now = cQueue[i]             # <<<<<<<<<<<<<<
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:
+*/
+    __pyx_t_5 = __Pyx_PyObject_GetItem(__pyx_v_cQueue, __pyx_v_i); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 393, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_5);
+    __Pyx_XDECREF_SET(__pyx_v_now, __pyx_t_5);
+    __pyx_t_5 = 0;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":394
+ *         for i in range(len(cQueue)):
+ *             now = cQueue[i]
+ *             for s in range(self.size):             # <<<<<<<<<<<<<<
+ *                 if now.son[s] is not None:
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+*/
+    __pyx_t_11 = NULL;
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_size); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 394, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_6 = 1;
+    {
+      PyObject *__pyx_callargs[2] = {__pyx_t_11, __pyx_t_2};
+      __pyx_t_5 = __Pyx_PyObject_FastCall((PyObject*)(&PyRange_Type), __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+      __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 394, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_5);
+    }
+    __pyx_t_2 = PyObject_GetIter(__pyx_t_5); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 394, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_2);
+    __pyx_t_12 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_2); if (unlikely(!__pyx_t_12)) __PYX_ERR(0, 394, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+    for (;;) {
+      {
+        __pyx_t_5 = __pyx_t_12(__pyx_t_2);
+        if (unlikely(!__pyx_t_5)) {
+          PyObject* exc_type = PyErr_Occurred();
+          if (exc_type) {
+            if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 394, __pyx_L1_error)
+            PyErr_Clear();
+          }
+          break;
+        }
+      }
+      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_XDECREF_SET(__pyx_v_s, __pyx_t_5);
+      __pyx_t_5 = 0;
+
+      /* "teacoder/encodingpack/primer_trie.pyx":395
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:             # <<<<<<<<<<<<<<
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+ *                 if now.press[s] is not None:
+*/
+      __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_son); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 395, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_5);
+      __pyx_t_11 = __Pyx_PyObject_GetItem(__pyx_t_5, __pyx_v_s); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 395, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_11);
+      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+      __pyx_t_4 = (__pyx_t_11 != Py_None);
+      __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+      if (__pyx_t_4) {
+
+        /* "teacoder/encodingpack/primer_trie.pyx":396
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])             # <<<<<<<<<<<<<<
+ *                 if now.press[s] is not None:
+ *                     press_edge.append([i, id_to_vertice[id(now.press[s])], s])
+*/
+        __pyx_t_5 = NULL;
+        __pyx_t_13 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_son); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 396, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_13);
+        __pyx_t_14 = __Pyx_PyObject_GetItem(__pyx_t_13, __pyx_v_s); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 396, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_14);
+        __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
+        __pyx_t_6 = 1;
+        {
+          PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_t_14};
+          __pyx_t_11 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_id, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
+          __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
+          if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 396, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_11);
+        }
+        __pyx_t_14 = __Pyx_PyDict_GetItem(__pyx_v_id_to_vertice, __pyx_t_11); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 396, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_14);
+        __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+        __pyx_t_11 = PyList_New(3); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 396, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_11);
+        __Pyx_INCREF(__pyx_v_i);
+        __Pyx_GIVEREF(__pyx_v_i);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_11, 0, __pyx_v_i) != (0)) __PYX_ERR(0, 396, __pyx_L1_error);
+        __Pyx_GIVEREF(__pyx_t_14);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_11, 1, __pyx_t_14) != (0)) __PYX_ERR(0, 396, __pyx_L1_error);
+        __Pyx_INCREF(__pyx_v_s);
+        __Pyx_GIVEREF(__pyx_v_s);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_11, 2, __pyx_v_s) != (0)) __PYX_ERR(0, 396, __pyx_L1_error);
+        __pyx_t_14 = 0;
+        __pyx_t_8 = __Pyx_PyList_Append(__pyx_v_trie_edge, __pyx_t_11); if (unlikely(__pyx_t_8 == ((int)-1))) __PYX_ERR(0, 396, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+
+        /* "teacoder/encodingpack/primer_trie.pyx":395
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+ *                 if now.son[s] is not None:             # <<<<<<<<<<<<<<
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+ *                 if now.press[s] is not None:
+*/
+      }
+
+      /* "teacoder/encodingpack/primer_trie.pyx":397
+ *                 if now.son[s] is not None:
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+ *                 if now.press[s] is not None:             # <<<<<<<<<<<<<<
+ *                     press_edge.append([i, id_to_vertice[id(now.press[s])], s])
+ *         # print(infoQueue)
+*/
+      __pyx_t_11 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_press); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 397, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_11);
+      __pyx_t_14 = __Pyx_PyObject_GetItem(__pyx_t_11, __pyx_v_s); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 397, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_14);
+      __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+      __pyx_t_4 = (__pyx_t_14 != Py_None);
+      __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
+      if (__pyx_t_4) {
+
+        /* "teacoder/encodingpack/primer_trie.pyx":398
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+ *                 if now.press[s] is not None:
+ *                     press_edge.append([i, id_to_vertice[id(now.press[s])], s])             # <<<<<<<<<<<<<<
+ *         # print(infoQueue)
+ *         # print(trie_edge)
+*/
+        __pyx_t_11 = NULL;
+        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_v_now, __pyx_mstate_global->__pyx_n_u_press); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 398, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_5);
+        __pyx_t_13 = __Pyx_PyObject_GetItem(__pyx_t_5, __pyx_v_s); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 398, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_13);
+        __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+        __pyx_t_6 = 1;
+        {
+          PyObject *__pyx_callargs[2] = {__pyx_t_11, __pyx_t_13};
+          __pyx_t_14 = __Pyx_PyObject_FastCall((PyObject*)__pyx_builtin_id, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
+          __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
+          if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 398, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_14);
+        }
+        __pyx_t_13 = __Pyx_PyDict_GetItem(__pyx_v_id_to_vertice, __pyx_t_14); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 398, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_13);
+        __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
+        __pyx_t_14 = PyList_New(3); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 398, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_14);
+        __Pyx_INCREF(__pyx_v_i);
+        __Pyx_GIVEREF(__pyx_v_i);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_14, 0, __pyx_v_i) != (0)) __PYX_ERR(0, 398, __pyx_L1_error);
+        __Pyx_GIVEREF(__pyx_t_13);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_14, 1, __pyx_t_13) != (0)) __PYX_ERR(0, 398, __pyx_L1_error);
+        __Pyx_INCREF(__pyx_v_s);
+        __Pyx_GIVEREF(__pyx_v_s);
+        if (__Pyx_PyList_SET_ITEM(__pyx_t_14, 2, __pyx_v_s) != (0)) __PYX_ERR(0, 398, __pyx_L1_error);
+        __pyx_t_13 = 0;
+        __pyx_t_8 = __Pyx_PyList_Append(__pyx_v_press_edge, __pyx_t_14); if (unlikely(__pyx_t_8 == ((int)-1))) __PYX_ERR(0, 398, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
+
+        /* "teacoder/encodingpack/primer_trie.pyx":397
+ *                 if now.son[s] is not None:
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+ *                 if now.press[s] is not None:             # <<<<<<<<<<<<<<
+ *                     press_edge.append([i, id_to_vertice[id(now.press[s])], s])
+ *         # print(infoQueue)
+*/
+      }
+
+      /* "teacoder/encodingpack/primer_trie.pyx":394
+ *         for i in range(len(cQueue)):
+ *             now = cQueue[i]
+ *             for s in range(self.size):             # <<<<<<<<<<<<<<
+ *                 if now.son[s] is not None:
+ *                     trie_edge.append([i, id_to_vertice[id(now.son[s])], s])
+*/
+    }
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
+    /* "teacoder/encodingpack/primer_trie.pyx":392
+ *             i += 1
+ *         id_to_vertice = {id(cQueue[i]):i for i in range(len(cQueue))}
+ *         for i in range(len(cQueue)):             # <<<<<<<<<<<<<<
+ *             now = cQueue[i]
+ *             for s in range(self.size):
+*/
+  }
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":402
+ *         # print(trie_edge)
+ *         # print(press_edge)
+ *         dpQueue = [[self.dp[(i,n)] for i in range(depth)] for n in cQueue]             # <<<<<<<<<<<<<<
+ *         return [infoQueue, trie_edge, press_edge, dpQueue]
+*/
+  { /* enter inner scope */
+    __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 402, __pyx_L21_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_t_2 = __pyx_v_cQueue; __Pyx_INCREF(__pyx_t_2);
+    __pyx_t_3 = 0;
+    for (;;) {
+      {
+        Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_2);
+        #if !CYTHON_ASSUME_SAFE_SIZE
+        if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 402, __pyx_L21_error)
+        #endif
+        if (__pyx_t_3 >= __pyx_temp) break;
+      }
+      __pyx_t_14 = __Pyx_PyList_GetItemRefFast(__pyx_t_2, __pyx_t_3, __Pyx_ReferenceSharing_OwnStrongReference);
+      ++__pyx_t_3;
+      if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 402, __pyx_L21_error)
+      __Pyx_GOTREF(__pyx_t_14);
+      __Pyx_XDECREF_SET(__pyx_8genexpr2__pyx_v_n, __pyx_t_14);
+      __pyx_t_14 = 0;
+      { /* enter inner scope */
+        __pyx_t_14 = PyList_New(0); if (unlikely(!__pyx_t_14)) __PYX_ERR(0, 402, __pyx_L26_error)
+        __Pyx_GOTREF(__pyx_t_14);
+        __pyx_t_11 = NULL;
+        __pyx_t_6 = 1;
+        {
+          PyObject *__pyx_callargs[2] = {__pyx_t_11, __pyx_v_depth};
+          __pyx_t_13 = __Pyx_PyObject_FastCall((PyObject*)(&PyRange_Type), __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __Pyx_XDECREF(__pyx_t_11); __pyx_t_11 = 0;
+          if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 402, __pyx_L26_error)
+          __Pyx_GOTREF(__pyx_t_13);
+        }
+        __pyx_t_11 = PyObject_GetIter(__pyx_t_13); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 402, __pyx_L26_error)
+        __Pyx_GOTREF(__pyx_t_11);
+        __pyx_t_7 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_11); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 402, __pyx_L26_error)
+        __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
+        for (;;) {
+          {
+            __pyx_t_13 = __pyx_t_7(__pyx_t_11);
+            if (unlikely(!__pyx_t_13)) {
+              PyObject* exc_type = PyErr_Occurred();
+              if (exc_type) {
+                if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 402, __pyx_L26_error)
+                PyErr_Clear();
+              }
+              break;
+            }
+          }
+          __Pyx_GOTREF(__pyx_t_13);
+          __Pyx_XDECREF_SET(__pyx_8genexpr3__pyx_v_i, __pyx_t_13);
+          __pyx_t_13 = 0;
+          __pyx_t_13 = __Pyx_PyObject_GetAttrStr(__pyx_v_self, __pyx_mstate_global->__pyx_n_u_dp); if (unlikely(!__pyx_t_13)) __PYX_ERR(0, 402, __pyx_L26_error)
+          __Pyx_GOTREF(__pyx_t_13);
+          __pyx_t_5 = PyTuple_New(2); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 402, __pyx_L26_error)
+          __Pyx_GOTREF(__pyx_t_5);
+          __Pyx_INCREF(__pyx_8genexpr3__pyx_v_i);
+          __Pyx_GIVEREF(__pyx_8genexpr3__pyx_v_i);
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 0, __pyx_8genexpr3__pyx_v_i) != (0)) __PYX_ERR(0, 402, __pyx_L26_error);
+          __Pyx_INCREF(__pyx_8genexpr2__pyx_v_n);
+          __Pyx_GIVEREF(__pyx_8genexpr2__pyx_v_n);
+          if (__Pyx_PyTuple_SET_ITEM(__pyx_t_5, 1, __pyx_8genexpr2__pyx_v_n) != (0)) __PYX_ERR(0, 402, __pyx_L26_error);
+          __pyx_t_15 = __Pyx_PyObject_GetItem(__pyx_t_13, __pyx_t_5); if (unlikely(!__pyx_t_15)) __PYX_ERR(0, 402, __pyx_L26_error)
+          __Pyx_GOTREF(__pyx_t_15);
+          __Pyx_DECREF(__pyx_t_13); __pyx_t_13 = 0;
+          __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+          if (unlikely(__Pyx_ListComp_Append(__pyx_t_14, (PyObject*)__pyx_t_15))) __PYX_ERR(0, 402, __pyx_L26_error)
+          __Pyx_DECREF(__pyx_t_15); __pyx_t_15 = 0;
+        }
+        __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
+        __Pyx_XDECREF(__pyx_8genexpr3__pyx_v_i); __pyx_8genexpr3__pyx_v_i = 0;
+        goto __pyx_L30_exit_scope;
+        __pyx_L26_error:;
+        __Pyx_XDECREF(__pyx_8genexpr3__pyx_v_i); __pyx_8genexpr3__pyx_v_i = 0;
+        goto __pyx_L21_error;
+        __pyx_L30_exit_scope:;
+      } /* exit inner scope */
+      if (unlikely(__Pyx_ListComp_Append(__pyx_t_1, (PyObject*)__pyx_t_14))) __PYX_ERR(0, 402, __pyx_L21_error)
+      __Pyx_DECREF(__pyx_t_14); __pyx_t_14 = 0;
+    }
+    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_n); __pyx_8genexpr2__pyx_v_n = 0;
+    goto __pyx_L32_exit_scope;
+    __pyx_L21_error:;
+    __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_n); __pyx_8genexpr2__pyx_v_n = 0;
+    goto __pyx_L1_error;
+    __pyx_L32_exit_scope:;
+  } /* exit inner scope */
+  __pyx_v_dpQueue = ((PyObject*)__pyx_t_1);
+  __pyx_t_1 = 0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":403
+ *         # print(press_edge)
+ *         dpQueue = [[self.dp[(i,n)] for i in range(depth)] for n in cQueue]
+ *         return [infoQueue, trie_edge, press_edge, dpQueue]             # <<<<<<<<<<<<<<
+*/
+  __Pyx_XDECREF(__pyx_r);
+  __pyx_t_1 = PyList_New(4); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 403, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __Pyx_INCREF(__pyx_v_infoQueue);
+  __Pyx_GIVEREF(__pyx_v_infoQueue);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 0, __pyx_v_infoQueue) != (0)) __PYX_ERR(0, 403, __pyx_L1_error);
+  __Pyx_INCREF(__pyx_v_trie_edge);
+  __Pyx_GIVEREF(__pyx_v_trie_edge);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 1, __pyx_v_trie_edge) != (0)) __PYX_ERR(0, 403, __pyx_L1_error);
+  __Pyx_INCREF(__pyx_v_press_edge);
+  __Pyx_GIVEREF(__pyx_v_press_edge);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 2, __pyx_v_press_edge) != (0)) __PYX_ERR(0, 403, __pyx_L1_error);
+  __Pyx_INCREF(__pyx_v_dpQueue);
+  __Pyx_GIVEREF(__pyx_v_dpQueue);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 3, __pyx_v_dpQueue) != (0)) __PYX_ERR(0, 403, __pyx_L1_error);
+  __pyx_r = ((PyObject*)__pyx_t_1);
+  __pyx_t_1 = 0;
+  goto __pyx_L0;
+
+  /* "teacoder/encodingpack/primer_trie.pyx":371
+ *         return self.list_to_strand(ans)
+ * 
+ *     def get_trie_edge_structure(self, depth = 100) -> list:             # <<<<<<<<<<<<<<
+ *         """
+ *         This function is only to work with the visualization
+*/
+
+  /* function exit code */
+  __pyx_L1_error:;
+  __Pyx_XDECREF(__pyx_t_1);
+  __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_5);
+  __Pyx_XDECREF(__pyx_t_11);
+  __Pyx_XDECREF(__pyx_t_13);
+  __Pyx_XDECREF(__pyx_t_14);
+  __Pyx_XDECREF(__pyx_t_15);
+  __Pyx_AddTraceback("teacoder.encodingpack.primer_trie.Trie.get_trie_edge_structure", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __pyx_r = NULL;
+  __pyx_L0:;
+  __Pyx_XDECREF(__pyx_v_trie_edge);
+  __Pyx_XDECREF(__pyx_v_press_edge);
+  __Pyx_XDECREF(__pyx_v_cQueue);
+  __Pyx_XDECREF(__pyx_v_infoQueue);
+  __Pyx_XDECREF(__pyx_v_i);
+  __Pyx_XDECREF(__pyx_v_now);
+  __Pyx_XDECREF(__pyx_v_s);
+  __Pyx_XDECREF(__pyx_v_id_to_vertice);
+  __Pyx_XDECREF(__pyx_v_dpQueue);
+  __Pyx_XDECREF(__pyx_8genexpr2__pyx_v_n);
+  __Pyx_XDECREF(__pyx_8genexpr3__pyx_v_i);
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
@@ -11039,6 +11861,27 @@ __Pyx_RefNannySetupContext("PyInit_primer_trie", 0);
   if (__Pyx_SetNameInClass(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_get_strand, __pyx_t_4) < (0)) __PYX_ERR(0, 339, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
+  /* "teacoder/encodingpack/primer_trie.pyx":371
+ *         return self.list_to_strand(ans)
+ * 
+ *     def get_trie_edge_structure(self, depth = 100) -> list:             # <<<<<<<<<<<<<<
+ *         """
+ *         This function is only to work with the visualization
+*/
+  __pyx_t_4 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_4);
+  if (PyDict_SetItem(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_return, __pyx_mstate_global->__pyx_n_u_list_2) < (0)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_CyFunction_New(&__pyx_mdef_8teacoder_12encodingpack_11primer_trie_4Trie_31get_trie_edge_structure, 0, __pyx_mstate_global->__pyx_n_u_Trie_get_trie_edge_structure, NULL, __pyx_mstate_global->__pyx_n_u_teacoder_encodingpack_primer_tri, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_5);
+  #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
+  PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
+  #endif
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_5, __pyx_mstate_global->__pyx_tuple[2]);
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_5, __pyx_t_4);
+  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+  if (__Pyx_SetNameInClass(__pyx_t_6, __pyx_mstate_global->__pyx_n_u_get_trie_edge_structure, __pyx_t_5) < (0)) __PYX_ERR(0, 371, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+
   /* "teacoder/encodingpack/primer_trie.pyx":92
  * 
  * 
@@ -11046,13 +11889,13 @@ __Pyx_RefNannySetupContext("PyInit_primer_trie", 0);
  *     """A trie that stores the patterns of all invalid strands."""
  * 
 */
-  __pyx_t_4 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Trie, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_6, NULL, 0, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 92, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_4);
+  __pyx_t_5 = __Pyx_Py3ClassCreate(((PyObject*)&PyType_Type), __pyx_mstate_global->__pyx_n_u_Trie, __pyx_mstate_global->__pyx_empty_tuple, __pyx_t_6, NULL, 0, 0); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 92, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_5);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
-  PyUnstable_Object_EnableDeferredRefcount(__pyx_t_4);
+  PyUnstable_Object_EnableDeferredRefcount(__pyx_t_5);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_Trie, __pyx_t_4) < (0)) __PYX_ERR(0, 92, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_Trie, __pyx_t_5) < (0)) __PYX_ERR(0, 92, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
   __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
   /* "teacoder/encodingpack/primer_trie.pyx":1
@@ -11107,6 +11950,7 @@ static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __pyx_builtin_staticmethod = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_staticmethod); if (!__pyx_builtin_staticmethod) __PYX_ERR(0, 113, __pyx_L1_error)
   __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_print); if (!__pyx_builtin_print) __PYX_ERR(0, 180, __pyx_L1_error)
+  __pyx_builtin_id = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_id); if (!__pyx_builtin_id) __PYX_ERR(0, 396, __pyx_L1_error)
 
   /* Cached unbound methods */
   __pyx_mstate->__pyx_umethod_PyDict_Type_items.type = (PyObject*)&PyDict_Type;
@@ -11147,10 +11991,21 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __pyx_mstate_global->__pyx_tuple[1] = PyTuple_Pack(3, ((PyObject*)__pyx_mstate_global->__pyx_int_2), ((PyObject*)__pyx_mstate_global->__pyx_kp_u_), ((PyObject*)__pyx_mstate_global->__pyx_kp_u_)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[1])) __PYX_ERR(0, 95, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
+
+  /* "teacoder/encodingpack/primer_trie.pyx":371
+ *         return self.list_to_strand(ans)
+ * 
+ *     def get_trie_edge_structure(self, depth = 100) -> list:             # <<<<<<<<<<<<<<
+ *         """
+ *         This function is only to work with the visualization
+*/
+  __pyx_mstate_global->__pyx_tuple[2] = PyTuple_Pack(1, ((PyObject*)__pyx_mstate_global->__pyx_int_100)); if (unlikely(!__pyx_mstate_global->__pyx_tuple[2])) __PYX_ERR(0, 371, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[2]);
+  __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[2]);
   #if CYTHON_IMMORTAL_CONSTANTS
   {
     PyObject **table = __pyx_mstate->__pyx_tuple;
-    for (Py_ssize_t i=0; i<2; ++i) {
+    for (Py_ssize_t i=0; i<3; ++i) {
       #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
       #if PY_VERSION_HEX < 0x030E0000
       if (_Py_IsOwnedByCurrentThread(table[i]) && Py_REFCNT(table[i]) == 1)
@@ -11177,39 +12032,39 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
 static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 9; } index[] = {{0},{4},{55},{19},{9},{179},{23},{26},{28},{2},{1},{1},{1},{8},{9},{17},{22},{37},{0},{4},{24},{33},{32},{21},{30},{29},{22},{31},{30},{4},{9},{4},{13},{12},{4},{20},{4},{13},{9},{11},{15},{16},{18},{21},{19},{14},{15},{19},{19},{19},{28},{15},{6},{10},{9},{11},{15},{3},{6},{18},{4},{6},{11},{13},{16},{14},{5},{17},{18},{5},{7},{2},{1},{4},{8},{9},{10},{1},{5},{4},{8},{3},{13},{4},{5},{1},{5},{4},{14},{8},{13},{10},{15},{3},{8},{4},{3},{6},{4},{3},{11},{5},{8},{13},{8},{13},{5},{12},{4},{6},{4},{1},{4},{12},{10},{4},{3},{12},{7},{3},{4},{8},{6},{14},{6},{3},{33},{8},{14},{23},{6},{5},{5},{6},{10},{22},{12},{9},{256},{177},{127},{190},{7},{20},{9},{20},{63},{20},{231},{57},{182},{147},{146},{39},{97}};
-    #if (CYTHON_COMPRESS_STRINGS) == 3 && __PYX_LIMITED_VERSION_HEX >= 0x030e0000 /* compression: zstd (1747 bytes) */
-const char* const cstring = "(\265/\375`\275\014M6\000\212I\210\017:\020\227\033\000\000\nE\r\010\200\000\204\242\246H\210\204H\210\244P\303$[\231\021\333\227\021\001\261\\)i\024p6X\001\020\233\263\027lZ\007\305\001\207\030\201\324.\304T\210\243\235\342\000\340\000\353\0009\350\356\271w\227gy/,\315\243\022-\337N\314c\323\331\253\016\215\014\214\217LI\227\356+\"\002;\032qzf\230\232It\304y\033\200\344\200.f\211m\371\222$~\201\201\030\200 \351[Y\003Qt+e2\237\350\271{v\276\301|`Y\2338&\347J\265$\301\216\333Y\336\023-7\336\350y\342\216\2355xjt\203d\316'\270\242:\320F\003\302tNu\033<\313m\226k-k\215\315\261\266jP\3571\033e\025\004MTLBvh;\3409\226:3o\254\346Zif\022\324%x\242E[\007\263\321\034\242}\226C[\2277\031T3R\251\246 \213\212\252*\r\246\311\023\253di\342\334Y\202\246\211A\033\n\352S\315{\343\024\314:\253\350\326\340\306E\033\314\245\272A\231\036\211m\004\017-\024\276w\013\2546\306\031X\355\327}\270C\002\300*J\334)\030\000(\304\270L+s\372|\250\300[0\0008\210\2229\245X\334_\360\263\036\353:;\326\252\367=\031\260#*\236\316\2536u\336\367\336\260I\242E\243\316K\245\336\346\212m\231\334Y\337k3\263\326\033E\325S]wV\267\211W\334UM\255\263\212\323|S4M\323$\364\274\031\t\237\367\336\264>\363E\325l\256$\212wF\272\327H_\215\332\316\262<W\333\275\266tD\311{\213\310Z\036/R\336\345\275\367,q\321\230\327\274\212\243\211\2425\235\317r\257\250\212\2160\264\034O\235\316i\212\365\275\372\274\373\274G&N\302e\356^\235\272\321}\315\253wb\322Y\336\330\\G\023\217G\250-\363l\245\234sgJ\272\235{\003\341\377\010[\231\217y\035\276\356Z8\337q\201\333-\254z\342\227}\325\307m\277\201\322\213\221\276\304\347\376 \363+\270\213\275\"\242\367\361\317\344\207=\3745\276\207\017\360\023\020\031=@\354\262N\001\321~O#[\302\206,\371\305\377\3724\0374!\320!^m\370\277\357\3433\374\347;\272\204\277\365\022\222\227\340\272I\017\373\017\037Hu\016\356b\211<\203\007\254 0\327\340\037w\205<\006\307\266\374\355\013\274\216\303p\014\356j\265\270\217?\301\237y\006\237\362\270\316\323I:EC\314\357\216{C\247\361\027w\010\273\346\2307p\032IT\354KxZ_""\341\002\274\266S`\211\274\201\325\246\372\214\317\354\022\014\000\010\242p\254\003\033\223\340}=\342\325\306\372\304\253\025{\216\233p\206V\213\275\350s\335\241G\264ZYW\365\025o\261Z\034\017\"\373bS\354\205\367\351\025)\317\301\342}\035\247\313\236Z@xM]\211\214\t\371\317\216d\207\240J\361\236]\316\251@\325\246.X\275\220\r`9\376\217\177\265\210\375\306\t\370\254WSE\376\212\241\360\360\233B\024_\361\351\311\332\201\337\343\205\372@\017\217\276F\346U~\225\362=='\320q\274\340\363\241\212'r\222\030T\010\025\363\204\361\364=\321X\006V\375<\237\344\313\010\224<\244\374IL\2038\3600~\352s\324z\303\303\247J\361V\352\257Lp\335Fs\3357\356\026>\364/\r@\270\244\036fE6\367a~\220'\361\002~\326)^\255\214\215\261@?\343\247x\227\037\273\306\211We\370\253\305~\246ct\355\372hW\275\324w\361d\234\201\243\354\020\200\\\234\334-\260B?\301\203*^A\277\021\277\220\337P\3612\r\237\371XQ\241g\342\017*^\201d\250A1c\210dDD\244 I\222\326!\010B\221\030\264^\017\242\022#C\014\221\210MPP\224\224\324\217Bs3\311\311S\216\305\335\306-\017\252\216%\256\010\005w\020y\365\325\361\032\355>\376\003\365q\275\354'\214\004\213\372\323\261\3623\020\232.\316\334\267r\263U\357\236\021\377\275\002\274\020\302\336\302\016nZ*5zV\371\353\241\360 Jq\010aR\"\000n\033\241\000\002\010vy\301p\302X\374\243\035d\312\201\260\"\020j.\320\253\211\351\264\332\261r\262{\372:$Ml\231?\2471\020Q\301$4\303\017\\\372A\370\322\034;\363\230t1\344\251w,\305!\366>Q\214\007\361\300\341%\304\327n\033\301\250\321IArB\202[%\207l\201\004\001s\260b\206\236\031\302\357iSW\005^\242\341\334\214\333;\361jSW\346\223\272\032K\355\2601\351\355\024\327\237\316wa\267:\272e\000\030\377W\036\323\346V\353,2\306\316HZs~'\311N\232\3654\023\272X\036\262U\037\r\253[\344\2352\301\326_\302A\316\312i\333D7\r0\316L\241\265\342\032\211\306\003\236\221\340\346\200\355!E\247 \021\332\370\326\000\036\033\010\020\353\214\260T\222@;\243\256\304\235\212\302\315\302\307|\203\220\311\322>\376\364\016B\014o\252O\215L\332c\203\250U\301\016\016n\027\224\354< bA\200z\206\334""\375\004\007l\272\270D\205Q\266:\022af\nz\364S\n\013\017~\204.\245X\201\216\276\003\350\256\264\360]R\257\332J\021\234;\036f2\316\031\223Y\202\356\301:\216\217#\233\2141a\367\r\306@*\010Xq\353\321D\327|Yh\0358v\345\\Gk\337\373\251\2719\220a|z\372@\315\003Ri8\030\005\356n\247\341\236\230\244O\236oYK O\241\210\340\360|\307LZ\232\007\312\233\320\253\2466\246\004\277\025\036$\0133?DBc\200\210\270-$\344\274X\314\201\244u\210\247\027\007&\372s\317y\007\004\353,\277.`I8&\352\204\014\221\205W\004\214\222M\013z8}' [\2053\240J\375\t\243 \227\262?A\275\216\002+<\016\234\036\034\t<_\270\331\n~\306\370\002\200\213cc\216\035\226\3419\3575\267R\233\t\033\371\360\2732\252\223-+n\376X\267\024\260\243\2728\227P\204=8z\272o\301\276u\001\227\000`\253\317\335fxN\260\n\244aw\ru\352]i\363\005k\020\025\250\230\273\023\003\373\222\235\206\035:\301\366zO\373m\025;kk\227f\323}\304\026}\320+\340\006\265\273`\235\245/,\204./\227\370\021\252i{!\020\361\325\020\264)E\316\221\374LEy0H\003";
-    PyObject *data = __Pyx_DecompressString(cstring, 1747, 3);
+    const struct { const unsigned int length: 9; } index[] = {{0},{4},{55},{19},{9},{179},{23},{26},{28},{2},{1},{1},{1},{8},{9},{17},{22},{37},{0},{4},{24},{33},{32},{21},{30},{29},{22},{31},{30},{4},{9},{4},{13},{12},{4},{20},{4},{13},{9},{11},{15},{16},{18},{21},{19},{14},{15},{28},{19},{19},{19},{28},{15},{6},{10},{9},{11},{15},{3},{6},{18},{4},{6},{11},{13},{16},{14},{5},{17},{18},{5},{7},{2},{7},{1},{4},{8},{9},{10},{23},{1},{2},{13},{5},{4},{9},{8},{3},{13},{4},{5},{1},{5},{4},{14},{8},{13},{10},{15},{3},{1},{8},{4},{3},{6},{4},{3},{11},{5},{10},{8},{13},{8},{13},{5},{12},{4},{6},{4},{1},{4},{12},{10},{4},{3},{12},{7},{3},{4},{8},{6},{14},{6},{3},{33},{8},{9},{14},{23},{6},{5},{5},{6},{10},{22},{345},{12},{9},{256},{177},{127},{190},{7},{20},{9},{20},{63},{20},{231},{57},{182},{147},{146},{39},{97}};
+    #if (CYTHON_COMPRESS_STRINGS) == 3 && __PYX_LIMITED_VERSION_HEX >= 0x030e0000 /* compression: zstd (1941 bytes) */
+const char* const cstring = "(\265/\375`|\016]<\000\252O\334\020:\000\231\033\374?\367\257c\377\351\357\365\253\216\357\353\276\356\353\276J\037\227\017\221\0311Zx\220\221N\221\322\355\305L\024V1\r\013\205\247,\211V\231\305TI\350T\225\224X\215\005\365\000\362\000\010\001y\343s%OL&\245\266\354\263\231\362\316\225a\332\365\334\273\223\356\237{\267\211\232\367\312p\231d\232\345\033\212}l<{\345\261\241\211\001\032\231v\270}EDdI$\306\241Y\246\3462%q\336-\220\235\360\3454\261-\337\262\30402\220\026\210\222\276\231\2650M7S.3\232\242\373g\347\233\014H\226\365\211g\262\316T\3152\354\270\241\346ESs\343\235\242(\356\330Y\207\250NwX\346\214\206k\272\013m6\241Lg\334n\207\250\271Os\255e\255\361I\326V\035\352Mf\244\254\206\241\211\212IH\317\254'DIsw\346\215\325\\3\317\\\206\332\014\321\364h\357bv\272c\264Q\263hk3'\207jV2U\\\310\242\246\252:\223\351\022\305ji\236X\207\232\341y\342\320\226\206\032U\363\336\030\027f\235\325t\353p\343\243\035fS\335\341\250G\304\215\014\013m\256\233\364X\017\342\003|\301\245\352\034\374\345\242\361\014\036\300k\274\004V\013v\010>\033[\334\033:\020\0379\214\325b\256\301A\016\262~4\336\300jG\336\320\002pMa\026\205\303\307\261\362\251\330\334W\3602]\354<<\027\353\007\366Z\354\310\312\247\363\252\317\273o\370,\323#R\243\251\316M\246\336\347\212m\271\334Y\337k;\263\326;MU4\253\373\304k\356\252\247\326Y\305\270|q)\016\207[J\321\233\2250z\323\032\3157U\363\271\226)\336Y\351^$}ujC\315L\232[\315:\2634Mt\265\335k\303\22582-\357=*k\231\274Jy\233\367^\324\304Gd^\363J#\3174\255\351\214\232{M\325\224\224\245&\211\356t\306\341\260\276Wk\364n\364&\235x\t\233\272{w\352N\265y\252\353&\327|+\363\275\272g\006'\023\023\020\031=\200F\001\321\202=\222-acl\371i3\022\021\342\305gr\254\313\337\276\300\357x\014\307\340\257\217?\301\227\361\014^\345s\024\r\342\214\303\270\003\311\224\370%\374\254\257p\001\227\253U\325\360\020Z\000\004S9\326\201\025%|`\217\200Mt\0357\321u\207\036\261\320\216}\325Y9\376\260\200\3027O\2013\000q\007\004\032/\241\005\220 r\032(\320\307\022|\n-\000\203\251\021*\306\236\276\245""\037\360\034O\201\325\212Q\271\247\321\363`Av\366\327\335}:I\027\3502\\\3441\316\320\002`M\211RBQc\224\255W\322\213\365\002B\276\366\330[\300\332\234/\360?}\3546\225\024G\024\030\005\324\313\350\201=\225\305l\305'=M\324\034\363\206\236\330\023\350\345\330\r6\350\303\276\352M|\314\317\274 8\350js\337\347\217\177\365\177\374\350\207z\005\254\215}\360\003\371\014\017\372\216.\001ki\376\326KJ^\302\0034\026\306\252\330\013\017\324+T\236\303\345\003\273N\037{. \276\247\316T\316\004\361Hx\007+\025\377\341\351\240\nV\255\352\302\365\213\261\001,\307\017\3620\027Z\277q\002.\363\253\2514\016\023Q|\370\215\257\000\375\332\001\242>\360\303\344\315\350W\236\245\322\t\364\034/\000}l\345\243q\0221*\0265\323\303\230\261\014\254J\362i\004J\372>\001q\360a|\325\347\250\365\206\007p\245\342\013\252\3172\311u\034\315u\337\270[\3004\010\345\226~\230\245\261\272\037\363\207<\211\027\240\200\265#+\262B?\343\247\370\227'\273\306\211Wi8\014\373\232\216\321\365\353\243U\375\227o\344\014\034\205w \364\342%O\201%\372\010>,\3509\264O\3447V\276l\023\353 B\314;\361\207\225/\366?b\355\350E\317\303W\336B\316w\\\374h\271\3557P~b\351K|\356\017\243_\301\235\326+\"~&?\366\303_\343{\370\000\037\201\224\250\0219\305\014\315\210\210\210H\222$\351!\014\002\201\030\264\332z\202\362\2523\210!\221\232`\202\242\244\244\274R\3100\0063L\202\364\032\013\262Q\267LT\005\371\035\324P\000\017\272E_\027^\251\335`>\240\034gY\362\004t\301\017\370\221[\261\031\300\317cg\366\315{\254\325\003\317\344\037ZQ[@o\177\260\2714\237\022\tz\231\236\305\372\265\245\200\025E\n\271h\251\346\021\214\334UW\254\250\005\030\334@\032\003\033\306\307\273>(\261\276\314\017\322\212\026\302\365\302\342\032,\035\265f\0139\247\320M\315\233v\210\371\341\370\344[\213_#\304\204h\226r\007\037\356\376!\374\265q40l\322|Cx\375\271\323\303\33017\304y!\020\270\346\016\001\3305G\250j\313\344\231|t\202\023%\322X\300\237\240\035\212\233!j\266\373\2255]j:(\360\2131\254l&\367\326\255\366O\247]\\=\230\365\305\022|\030\\\264P{\200\355Df\360q\024\301\256\302""\364\271\250}\210\376\226\377\301e\352=$H\344<W\022\267\\\324\361\251\375\026\270\260\202\245\346^\014\374\244\020\272k\010tu\257\375W\016k\316\313X\222\366\201\301\210)\224uA\211\253\200\350\212\340\n&\250\263\022\226\375 \212\264%\222\2177\014p\211\200\340B\247@\3133\002\232\275\022\321\216\367,\342\300\232<\345h9\365\370\307\243=<\265s\352\353\255T\014s\225M`P%\217J\210'\"\344\263\221@\331B\307]\030\207D\335,p\221\323jc\324\033x12\217~\231\351[\313\206J\215\322\217\3064\003\370m\021\361\304&\274\317~\224\364\307\331\334\326E\337b6N\330o5V\234\240\036\372.\221\034\355\324@P\322\\\332\267\201\274NU\272\315\020\311\202\305,\023\276\007\300\366\ne\016Xo\225\217\035tz\024W\nE\327\236\353\373\324`\376\224\311\243\205\006\300\220wZ\232\207\002.+\211E\310\002\373\340\0236G~\002\033\360f\340B\342\312\306\2404\244A\235\000\226\036\243\266--M\032a(\3703\3553&\301}\204pY\345\236\236\246\210%?\203.\021OCy \037/\226a\222c\207\353\002\347\226\307\203\312\260\264\353n\305\314\021$4\3364v\037\300Sb`\022-\te\344\027\006Y\031z\007\257\262\313\355gL\340\364\n\334\303\322\203\204\323m\305j\357\322\314J\334&\274\253\205?W5f\2064p\341\370\027e\316\300\202\364\370\250\310\nX\2766\345\314\307g\310l\252\220\236P\035\344\247\254\2201vG\351\0242\236L2\263\302(\337\016\263\035,6ew\013\272\202\2150`\030\206\347D\257\272I\272Y\200\234\277\203 \203\222hx\323\r\300\2324B\025Upr\n\n\320\203WMG\332\365X\221\300]\300\206\352\270\317\014\203s`\000\361\216\005\204\232\224\334_9\301\032I\035\310%\336\241bS\222\210!\006\347\262\241d\177x\"\225\251U\273^\357\245\233\300J>\240\032\210!\372J\001c\331\021\3765\r#\027I!\034\272\305#\355b\014Bn\372\024\024\r4e\312\324\213\227\037";
+    PyObject *data = __Pyx_DecompressString(cstring, 1941, 3);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (1821 bytes) */
-const char* const cstring = "BZh91AY&SY\365\203\200\275\000\001I\377\377\377\377\377\377\377\327\377\366\257\377\377\312\277\377\377\372@@@@@@@@@\000@@@\000@\000`\006\377\001\326\216*\252\212IJ<\327\001\334\r\010J\214\232h\000\310\332\217\n~\212zi7\265M\351\251\224\215\251\264i\033P\031\r\003\020\003\001\017F\220\332\236P%\010\t\2414\311\224\323L\206\202\203\324\000\000h\032\000\000\000\006\200\000h4z\214\201T\236M2h\000L&&\002`&\002dd\321\211\211\201\030\000M\030\230\001\251\232\206\0001EOQ\220\036\240\0002\000\032\000\003A\220d\000\0004\320h4\000\000\000\203\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000\000$B\"\023L\246&\020\322z\236D\3104\3202\000\006\200\003F\200\000\000\000`\206\232w\231\314u\r\023\020\324\255H\367\027_\251\325GX:\3648\353QkACl\261\313\262\224R\264\310J\354\035\204\024R\254%\022Gd&8qV\267d\305\264&\3011\246\301\246\201\331Z\332\340\034\3636)d\322\020\262\241\031ZKP\207I%\217\021\031p-%\221\260\3414@1\247i\305\030\261&2\nVAl\352\024\270Y\325#U\177\323CR\325LL\300\350\207\n2\254Wi\210\261\271\tJ\007$\350\314j46\"\367e\313\346X\032\267\260f85;L\264c\001a\207\010\301g\316\330XR\246*\306I\014\3549H\344\2629f\3001\200\205\007IH\377d\221\010\214q\212\204O\211?\203\347\010\277\354\361\2008\241\350,T\330{E\001\201\200 `\010LN\226M]\223g\216o\010\346V\337 7\316\315\360N\223\250\265Q\312\201@J\251D\204\372up (\nbA\2133\000\ts\240\0103\356\364\352R\257\365\306i\301\324#\006F\000\2354 .\243\033Q\035\023k\3246\303a\032\342\350n\305\017\217bF\216!\014\247\316\354\325\202\326\225(\234\017{\243aXV\274\223\202\202\025wuU\244\"\374>a\315\255\2566l\203\304vyW\2072\313K\"X\340\036\212%\313\016\331\376<\030d\346\361L\324\031L\274{\243\233\266fff\230\204\311\314\272E\221\215\337\023\221\322`'\032\223oC\244\314*\225\222*\035\247\272x:\n\376\213t\342\227\244\246\035+hL\303\367\224\2039zi\010\275\225\224ez=\025\010>\035\342[(\220rv8\244\341W{m\2729\247\317\265\265\344mW\027*\341\201\240\320\032e\020\311\326j[\213\232\0206dh\203CczbV\346zcs\377:p\\\020\334\246\212\273\272\362X.K0\225""\316\207\020g\n)Z\215\010\016DX\303\251\327\321ET]]\347\276e\022n\016\355\263;\025\260\311\r\250\306/h(\327\241\354\363\234}\023\236Y\223\354\261\313D\265]\201\367*\351\323\244\017\360C\252?\217\r\336\215R\311)-\201\007Mt4\231vM\260\317\220\2001\326V\326\337\026\371\332\302\340\340\250%U\021S\311V\331\270pcz\320\"%\334;\233\364\\\353\005\307o*\005\223r\032x\205\271\310\364t\336Ve\003>\306\271\215\357\n\004\333\r\032\250 S\231\005-\235h7\230]\t\243\263\016\007KBn&l\333\206\251\255\223\330\374\263\275T@\201\312\212\016Q\320\307\207b\217|\023\213dy7c\266U\2726\271\341v\263\351\341\206}MR\334\201}\034\214'\003\265\333%\246\211\335\326\212Mq\236H*\2262\263\3370O\343^\275\363\247\324M\355\313[\225ta\247\026\212\246\240\247\310\211\\\017\177N\220\332\342\2607\2151\373\355\310\206\2227v\365\021}\313%\022j\356\2454U\002\374h\213\021:\264e*\272h\204\235\016\245\005P\025q\022:x\033tu\023d\205ec8Q\207\206\000B\030\000\353\2468B35V0\217DU\231\214`ViVK\245\222\360^-\232/\010\032u\250\362s.\260\022xq\304\321(\305F\263\tLC1S\302#\r&\027x\005\014\304\r\024\334\306\356\020\030\362mK\014\021U2\270\271,\225\202\022\230\330\326o[\251GZL\232\323DGk\177i\217\032-\344,\253B\234\332q%\253E\330u\333\032Fa\0077!\310\034\210s'0\257r\217U(\356\013b\214\233Lm(\311\020\233\032@\364\361\270\\<9\304c\212\347\2116\202\216\020^Jqo\344P\253\271\214\320\304\300\321\236\221\216\226M\177\213\206\203\342\366r\266\362\2466\223\317E|\243\223(\260a\250\n\245\024\212\225\tz\211\252\326\010-K7L\340\022g\266]&\340A9\366\027o*V\215\374\302\211\242\032\201\301\033$\274@\333\345\340\367\315*\276\375X\t^\331\347\320\244P\034B\253\211\224\2400\344\376\201@s# \016q{\213\214\237;s\304\261K)+2\023$\336\340.\257\255Y]\276\237a\234\013\357\346\317\333\246\273L\013\2203U\275\211\320\31028\267g\\\020\313b\240/\032\003#\264\362\325\200\362\242\204\301}*\362y;S#\t\221Zs\243\267\213\214\215B\004d\nA\"\022\001!\256 \360\331\264\031\001 \000\3376\320\000a8\010\007N\301N\277\361(\026\276\0149\1776\207\037I5\300b\241o\372g\025""\375\201,T\310l\372\342:}P\223\364\200\336\372\033^)\274;\216k\364\340\345\303r?I\014\022\207\275 +\313\236e\235p#\036\301\224X\2036\223CX\nC\266T\323P! \271\270F\364-\342A\001\343\351\361oq\211\244\266\204\\\010\202\244Y%\021\014\225\234He\260\244BU\233\261\037\222\336TlQ\215\367\2501\200 2\006\020\326\032QU0\2128\327\301]\271\301\003J0\214\n\252\260z\316vU\305\200\2670\331\304\205U\316\027m\240\017e\324\224kG\236\034\014Y4\007*I\247\244\027\016\311V\035\344\254\263\013\325FK\2266\257\310\006Y\312Q\200\367\341\332z\24459\346Q\350\245\357\001\204\214V\002\373\312KR\\\321\214\234\332\014\006n\202\230\246u;4\n\211\322\242/\010oQ%_V\204%\016\205\225+\202\031\366&\027XM\353\315\324\362\317\031\246<\364;\225\364\247f\203\354l\313@v\247\n\317\306\013n#O\023\237\020\261b\2368\330\250\313^>WJx\346t\006\032R\365\026\337\t/\315\377U[\270\222\226+\313\036\364\032\326\024Q\322z\264\201\232\020\227\236\317\233\346-c\003\007\030X\264\343v`\245ETE\241\205\241\220\350\260\325\020\257s\010\036\022\210*\0140$\247{\321M\326\016\327\260\354\336\030]AN&\366s\203\302\277\361w$S\205\t\017X8\013\320";
-    PyObject *data = __Pyx_DecompressString(cstring, 1821, 2);
+    #elif (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (2036 bytes) */
+const char* const cstring = "BZh91AY&SY\233\376O\341\000\001y\177\377\377\377\377\377\377\327\377\376\257\377\377\312\277\377\377\372@@@@@@@@@@@@@\000@\000`\007\275\367-=su\316\352\265@\272\316\251\246\327\252\201\355\004\251\221%\r\006\200\332M\031\014\323\323T\364\233Sz\230\311\246\212\003\312<\204i\246\200=F\200\036\240\r\036\240=O(\022H\2322M\032bd)\3414h\246\2324\0004\032\003@\000\000\000\000\000\320z\2151\001\240\tM\023D\006\200\000442a2\032\000\000b2h\320\323M\000\323#L'\250\000\022\231!M\023*~\224\375\024yO)\350\236\247\250\r= \314\243\321\251\211\352\003 3P\36512\003\324\001\265\r6\243\365M\014\020`\000\000\000\000\000\000\000\0010\000\000\000\021\200\000\230\000\022D\322dI\352\237\245O\365\024\364i4i\372H\300\020\302i\220\300\214\214\004\300\023 \365\001\200M\r\030\215=OG\021v\023\034\266\242c\r\024\357G\017\364\007\366\031\177\3017\226\205e\224\027\374\331cm`I\020\254\364\304\"\024\275G\250D\311\251\324\222R\037T$\372\327\211\2235H\263\0003\002a\2232\0310\206\031AB\027\210:\005QJV\204^\022\001R\310\n\2074\004\004\265\243\025\004\036@Y\231\311\204\340a\223NU\002\254$\303\016B\232D\355N\2440\341z\201k\002\374\rZ\330@\252\340\264\271\226*\2158xc\004j\340\002\352\330\230\252\n\204)\221vq{!\230J\372Q\212\024\316\n\230]J\321\031\027\273~l\350.p\230\301\211E\206\014\301u\202\200\207\235\205\322F\014\033dm\030}\276\003\230\332\367\305E\311v\275\366\265:\032\232\035vK]\033Z\265i%o\266=\005R\277Hk+\372\221^\201\324#\320eV\263rh\354s1\246\222\367\247\244l\002\303i\265\245SL\032odAc\244\341 \210\201L=\377V\271P\243\276H\340\232X\250\325\301\215\036\007\221\022\247\235.\256\236~_\023\353\313\263\270j5&\0310\034\\#\222\345a\2319\336\261\207\240s\021\200\257\027\223\206\327\300mD\343\306\025\203\214`\272`\377\236\010;\250%\"Z\302\267\217\301\000\240\001\005*\026\204\201\013\031\357\035\3378\023\275\243\350\036\2254\270\271\223t8\2723\235\026n\020\333\245\021zSJP\230,\224\nj`A\350pf\253\335\310\256\304*\025o.\"\336\361\021\021\022\200\025\005(*\267\240\2613L>\310Qk\201;.Z|=Gq\230\310P\264\226\273}""\001)\264|\317\345\261b\251P\324\276\342\246;_\347\321m\250\304\317F\210V\035\235\207hP\0143\016\323\211\360\026\023\316\240=Sz\214\t\035\014\2313s\343_\013\265^p\263\344\325\263[j\254\255\032\354\231'\334\312\275W\005\022\233\214\220\t\030T\014\310\220\226'1\247\216\210}\274\276&z\317\202\211f\224\246\275\240\327\265\001F7\303\2042\005,L9\264\274{\340=&\236\034\275J\346)Gh\262\305l\310ri\n\311#\022\"\267\257\264\241\334\355\230ZJ\213\035I&}\020:\204\370\227R2_mOlK\033>\323\357f\303\014\000\352\210\353\023o\267GJT`\256\246\200\203\314\2719K\264M \276\321\300\256*x\351\245\230\315\233g\n=\311\273\222D\346\0353\340\316v\274\r\271\254jQ@\253\340\303e-\225\240\331\267U\275\0069L\214\374#N\365\nU\203!\224\310\006\263@\304\266\224t\342f`\313\202\007$\300\331\310!as\215\314\023\202\212f\241\352\025\334\323\204\320\314\260Eu\340i\213d\216\271\263\33332A\003\305L\017a\372\247\303?\004\314@!\022\205\303E\033\363\336\021\335\034q\214\247vHN\031u\237N\230[\215\322\312\352\220[\211\351\302\332\375W\327&\252\371Y\327\234$\327G\"\031\203\033\231\304\323(\202\376uj\347m:|\253^\214\216\344b\323N*sL\031\026\240\235\271\031\357j`\270\333}6%\237c\001\250\261\307OC\300\251\262\263\322\026\333\262\":`\223\236Y\2651<`i\277n4\324\013\255\211\314Sd\222(|9q\014\3003`)\361\360;A+\226\024\031\331\314\360\271\310\014@\234\361\002XT\220\213*id\034P\210\316\202\211<#{\014PE\225T \204{\t\010@\030\336\232=\223\257\310\222\240\"9\314&D\221T\372\014\211&\020\305T\263\307\246%,j\004\014T\017Z\031\237\271\36420\344\336\252.L\313=d\253UF\241\021\220\353\3525\344\324\303\362\021\"\324\3358\374\273!\332f\320\232\342\023\343\245vY\363Z\321\323Mv\363v:\202\002\036\3565\306\034h\335\034c\316\035h\212\225Jb)Q]\005\375\004%\020\357\267\t\n \026\257\203\250\353/\217z\346iIw\311&d2\036!\250\247\213e\345$\273\251\342\314,\305\245\227]\223\r\327h\270\323\354H\353KPr\236\222\217\017\031vL\n\227\255\240\322J\254x\001\"\226'bB\271\205\247\033\202\r&\213\336\365@<\307\nm4\242\327\223d\301s\236\236\262\361T'>a\314\2342""p\355\003\332 n\362\356\232h\251[n\253\205\213v\022\262\366(\202E\227e-2dC\222^p`$\351\320\022\2221\220e5\266\333}\223\22511\ni\2538\263\255f\202\272\272\365\031\212\225~\232\346\345\002\333y\326.\335k\310\\Yb\014\264\352\275tp\014\016-1\252\010\303c m\350\034\237\243\223\230\021\327\202\350\360O\034\2137\211\277\266\372\023\036\370\376\317\266\016\224A\327Q\t\t@\220$|\207/\352\363f#|L\200\356-\316\345\016\203\341`\313\225uS\032\215\355\371S$\373\021\303\223\371\372w\n\336h4y\005\360pk|\032\211+\341*\002\210i\037{\177O\016X\337U?f\032\305\222es\304|\303S5\0361\211^\332\241\356c\032<\037DF\023\302g\331\202\247\302\215\326|K@\320\376e$\2626\227\321\006\277\351;\304\3038i\013\317qN\010\222\313_w\375\340\2709\020;LW$\307+M\022\035&\020\261\232NHU\031\354j\2506\316\010S^\226\3358\211\215C\353\033\222\265!\212!\rnX\335\331\215\217Q\016\213\224\251\332\334\331\331\031\261\033P\346\245\021\023\302]\214\216+\356\007F\362<\367\361\254\"\2163\006\332\214\221\354\n\265\313\262Z#\020\352\"\211*\312\356\316\300\364\027\202R\332\326r\016\272\257X\260{lb\256\303\234\226\031 V\253\217ZF\312\216k\251\341*\253#\325Wk \265j\211U\030&)\001ud\277\026\242\005LT\237\230D\255\244\3477sD\242\224Nd\360\240\232\024\r\005\302r\360\320\006\342m\313p2\013\227\032\333\364\t\3736\263\2318}3\332\377{f\002\322\035\311\335\030\023\265d|\202\364\351\317\220\355>K\235>\266i\270\251\225Q35\270\275\010\217\275Kv\362\362\214\234\2352\364\334\202\036|\331\273\335x\037\341Egw\322\306\330\242\377+!\246>y\226\253N\3534l\2633\037y\376\245\206\335\201^\330\330[+\030$\270@`\302\313\032I\tU\210ltj\032K\320\034\313\021\t\336\261Y\272l\313\301z\2616\253vh\205d\206\250TQA\n`J\003\225\004\201\221\231\004\310q\007\020\301\214\332%\"`\034\031\304\301*\2065hsY\204\227\377\213\271\"\234(HM\377'\360\200";
+    PyObject *data = __Pyx_DecompressString(cstring, 2036, 2);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1741 bytes) */
-const char* const cstring = "x\332\275UKo\033G\0226m\332\2466\264$J\224,?\022\017-?\026\201\226\te\305\273\016\034\004\204E\331\336\365\332\246$?\200\305\242\321\234iR\023\217f\310\231\246,&\010\340\343\034\373\330\307>\316q\216:\346'\3608G\376\004\375\204T\365\220\024)\333\013d\017\0210\234\256\352\236\352\252\257\276\257t\273\362mP5\270o3\203\357Qn\004\334\363Y\000kf\264)\347\314w\003\303k\032\324q\014\333=\240\216m\301\021\237\272VP\256\371\276\347\177o\264}{\237\371\006C\353\231\035\360\377\330.\377\357s\217\017\003>\352\361=\3175\354\300\260\230c7\230O9sz\030\3046!<\036r\215\227\265\227\177\333\370\307\206\001q\r\237\375\304L\036\030A\267a:4\010\230N\240\321\265\035n\273\006\357\265YP6\2366\215\236\3275\\\306,\203{\220j0\365\001\244\357\032\001\343\272\216\273\324u=N\271\355\271\004>\267\335\326]\303\262}\270\304>`\370\365\026u\002V\336\005\014\312-\306w8\024\345z.\203\202-v8\345\346\236g4\354\326gv\202\375\024&\330[\233Y+\377H-\213\300\315\254Im\347\207\333\000\264^\030\372\3579\\\2606\303\0315=\213\371e\346\302\0332kS\363]y\344\375f\322\373M\2123\301V\225\333\275\303\352\356\243\307O\361\252\027]\376\242\271M\335\026\253\035\232\254\215e~\316_&\304vmN\310\3778\000\215\301}\335j}l\"\352'\234\023!?\275;\031oG3\347t\300S\336\323\021?\336\326!\221j\370p\017\016<\007\270\360\031\177;4\364I\204\232\220\227\275Cx6\201t\3449;\344\333\254\211\375\323=\034}\224\032\360\215^`\367\274w\343e\312zm\232\3241\273\016\360x\263=moA\177\247=\303\032\246\235/Aa\301\210=d\212K\223\3278P\035\341\336\244+]\242\0237\265\213\373=r*\277i\0279\260\351\311\361\367\324yG\200J.O\353;9\007\334\005\266Z,\300\305P\343\204\234hG\033\001m\267\031\234\rz\256i{e\323\363\275.\310\222\005\r\317s\314z\227u\331\004:S\300\234\306d\032\016s\217\332.!Z\300\004\200\2609\333G\023b\003B\300zj\262\006\310\300\002\026\354\021by&\374\264\233\250(B\232]\027\3141\230'8\332\332\266\335\2467\3521\024N\354\200\214\023\307{\360\t~\322\030\215\236\023\334\t\331\327\231\301\233q\232\346\207\206gu\035\246W\276G\230\213\262\204\215\375\240E\210K""\367a\007\261t\275\367m\275h\003\324m\257M\000z\326\246>\323\213 \030j\332\031\275u\016C\303\037\275GN\310\234t\272\324I\303\303\347\334g\274\353\273\276\347q\230zN\023\370\016\225\247\333\260\262`\360t\035\036\330?\263\000\332\207]4\241\206=\317\032\n\003\177\340\301\027^1\354\371\024\305\300r\2408\332\372\364\244\232\230I\204p\310\010~\247\310\367\031*\246c\030\032\340\004\232\013\360\323e\301\t7\373\331o\343\231\243\302 \227\017_\310\212\334TsQ'\316|\250\036\377\345\314\314\\\177\266\244\n\037\252\tl>\026\025p\316\236\231\231\r\353\307\2713\227\226\305\256,$\371EQI\362s!\027\367\301\232\277,:I~^\344dVV\223\371+rY\036\250\272\242\311\374\242\330\020\007\262\236\024\257\311JR\274\"\013\375\253\225x9\356\034_83s)|\"6e&\311/\211\372\377\0270?\0336\3049\361@\326\324\325\250r\274\2161kbIP\021\310\322\304\367\313\002\276,\212\232\\\222TrU\201\032\227\256\313u\271-;*\243\026\325ft!\242Q'\231_\0207\305#\321S\027\025\217\036\306\035\004gK\224\240~HwA\024\304-\010\004>\rLM\254@\2469L\341\254X\025u\330\312/\210;2\203\360\314\213\363\342\225,\311\r\331\301\234\357\t\013\214{\262\245 \363\253\362\256*\250U\265\033\025\242RR\\\221\347\020\233k\220\317\033U\213\212Q=\262\342R|/6\217\n\311\312uY\305jW\344Y\271\n\213\225k\030R\235U\177\215nEt0a\226\242\rl`\222/\210\302\237\222\3600\245\301\225/e]R\314\354\201\252\376\t\327_\306\376K\246\356)\013\212\256\014\3760\200\367!\332mhpe06:Q6\252F\365a\366\203\334\\\330\001\366\337\270\253:(\207\371\260+^\250\212\252\242\"\220\242\240\210\244\364uT\232\332\354g/\213_T\3518\217,\004\325\000\335\n\300B\250\374\211\320\000<\205\232\031HmdLl\301\361~\366\266z\033\3251\344\245\360\231\274\210\324\354g\ru)z\033k\357\\h\211a8\255\232\005\000\3615\206\033\344\276\010\357\213E\210\224_\350/@\316Qf\220\203B\222)\377\327\032,\355Z\000\r\005\362\246|\242\246\266fC\212\345u\322f\241\212@\203E\361X\013\305W\037w\351;\300\364\2264\325\202\372{\264\032\275\216+q5)^\207QrN\255\2537\321\243\350 \256\307t\000\035{\017\272\353`'W\345k\304*).\245H\376\250J""\nJ\377JR,\021FLHO\256\347R\217\204\000i\004\t\003\013P\305\377\002d\316\251\r,\023\361\311E\031\204\374\263\350$\271y\221\021\232x\024\327\331\264[\351-\005\354\370e\240\340\222l\200\212\356D\231\250\220N!\254\355\246\236\035\375\3455\315\215qZ0[0\261\021\030\337\301\010\321\023\213\003a\033\220ZE=\216\326\243\355\310\217\027\343\332Q\341\350\346\321\326o\245\337*i\301\353\242\336\317\302pE\270u\306\032\360\251\264\220\023\020\375\242\350 \261!\2071\006\007rGe\322\031\330\2219\225UU\024\005\202\362O\224\21225\371\351`x\342\274|\253v\242\363\350J\306\2567\252:\320\350\354\"=\221\020\017\004p\027F3\016\371\271\260%\266\241\222\373\320\324JZr\021\247\363\\\350#NX\346{(\022*\036\214\226\351\350\206\243\233\342\202hI=\312\037\002_\212\352Ut'>\033\227\006\371\033\262\363\007b\245\362\313$\331\213\037\016\302\035\221I1\312~\021\256\207\257D\t\204\265\245g\203\205\272E\321\035\312_\373k\017\217\252\251\362\206\212\3224\220\372\337\333\277\241\320[\022y\325\317\337Q\232_\317\340\372\361\253\237\377R\356\252\033q&.\306\365\323\366\357\027uI\027";
-    PyObject *data = __Pyx_DecompressString(cstring, 1741, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) != 0 /* compression: zlib (1932 bytes) */
+const char* const cstring = "x\332\275V\315o\333F\026\267l%\2217\362\207l\331q\322\244\241\342\217\024\205\253V\266\353\335\354fQ\010\261\234d7M\"\333I\003,\026\304\230\034\311lhR\"G\216\275\213\005r\324q\216s\234#\217<\352\350c\217:\362\250?\301\177B\337\033\352\323\215\027\333bQ\003\024g\336\274y\037\277\367{\217^-|\343\0275\346YTcG\204i>s=\352\303\232j5\302\030\365\034_s+\032\261m\315rN\210m\231\240\342\021\307\364\363%\317s\275?k5\317:\246\236Fq\367\302\362\331?,\207\375\363\245\313\272\006\237\234\261#\327\321,_3\251m\035R\2170j\237\241\021\313\000\363\250\344h\257K\257\277\332\372\323\226\006v5\217\376H\r\346k~\343\320\260\211\357S\025\300a\303\262\231\345h\354\254F\375\274\366\274\242\235\271\r\315\241\324\324\230\013\241\372#\027 |G\363)Sy<$\216\3432\302,\327\321\341\272\345T\037j\246\345\201\023\353\204\342\355]b\3734\177\000\030\344\253\224\3553H\312q\035\n\t\233\364tD\314\\W;\264\252W\234\370\3071Lp\266>\271\236\377\216\230\246\016\236i\205X\366_W\001h\265\320\324\337Kp\260>\311(1\\\223zy\352\300\033\"\253\021\343}\276'\375zX\372u\214\263\216\245\312\327\316N\213\007O\236>GW\257\032\354Ue\2178UZ:5h\r\323\274J\236\327u\313\261\230\256\377\027\005(\014\236\253R+\265!\253\237\020\016\231\374\364\351\260\275}\305\234\313\006/I/[\374\345\2612\211T\303\207\271\240\360\022\340\302\247\177\267\273Q\232\010\265\256\277>;\205g\007H\247\277\244\247l\217V\260~\252\206\275K\361\006\356\250\005V\317}\337_\306\254W[\203\330F\303\006\036\357\324F\367\273P\337QI7\207Q\341k\3500\277\307\036}\204K\303np\213\325\326\251Y\245x\3200X\303\213C\266!s\235\271\303\352\361\022\205x\250D\314;\323/\305>*\322O,2P\377@\354\367:\320\314aq\356\003=\34050\331\244>.\272\375\257\353\203\276R\033\237\324j\024t\3753\307\260\334\274\341zn\003Z\226\372\207\256k\033\345\006m\320!\344F@\273\214\327(T\306\021\261\034]W\315\255\003*\026\243\307\270\005\333\200\036`D\014z\010-b\002C\216t\335t\r\370\251\2315\345\262\202M\247\353\225\206\003\322>\336\003\250\257@\331\262LK\201yB=f\031T\335\262\234\212\213\2172\334c\r\300\245[""\276\336O\027\243\303\307\377Q!\333{\006\325\322\365c\225\017\274)#qV\270q\315\206M\325\312su\352`Ppp\354WA\327!\307p\204%p\334\0175\265\250A\205jnM\207\212\321\032\361\250Z\370\276\372Q\311t\007\206\335{\253p\272\033\257\367\356\t!\t\275\336 v\354\010l0\217\002\016\216\347\272\014F\252]\201f\002\244\342cX\2310\325\0326\363\255\177Q\037\352\21740 \235#\327\354v\035\376\300\203/t\321%\315\010GagC\236\244\372\351184\360t\235AD\372\240P\2434\276\202\324\361\260\207\242\330\276b\025\3744\250?`y;\371M8\331\312tR\351\346+Q\020;r&\250\207\211vr\255\275\266\035\222\213\364\330\344\002/F\251\005^\356\2442<\303W8\211RY^\344\007bA\3002\335,\342O\211/\211L\224\232n\036\362q\276\314\313\240\225\236\343k\"\001\322\364,\277\306\337\210\234\330\022\365hv\236or\0236\233\242*\313Q\366\216x(3rY\036\004\231 \027e\357\211\037dQ\356\007\311\240\030\354\005\365(\r>\243\324\022\330\231\203\350veNnI/\310\006o\302\325\260\336\232h\025Z]\367\013\234p\037\314\026\376G\277\261\243\2624\202{!\t\275V\246\265\334:8\317\234\257\375\224\210u+\242(\366\345\rY\217\262\237\343\025I\244\037|\005N\307[\271\326f\253r^<\177\373S\341\"569\317s\274\300w\304\204\330\020{\202A\204\215\240\024f\302/Z+-z^\210R3\315:\277)\376\"\3550\367\261x\361\207\261\311\231\366tNf>\252\320\237\362\002\010\247\307&\247\233e\2606\265\010\310B\354\363\0342\231i2\276\r\273\331[\274\216\351\244DR\024\243\331\333bQ\234`D\030\351\026?\021\220\317g\220y\366\266\310\264\357\024\302\305\260~q}lr\252\371\014\242JDi(\336o3\230\306zN\360G\242$\357\004\205\213\r\264\331\207z\350\376\"\224{6\313KH\t\000\240\0009.\334Uh\324eB\316\313\235\340z@\240\232\263s\374\001\177\302\317\000V\026<\016\353\310\272]\216\240@\270s=v\375\237)\265\004\205)`>\033P\362\022p\247\034\230a.\334\014\215V&Z\272\013e.\243\322\270X\206\305\322ghR\216\313/\202\225\200t\206\266\271`\013;C1\362w\t\270\033R\347\366=Q\206N\203P\036\311\342\357\340\376\026\326_P\271)MH\272\320\371\325\000n\203\265U(p\241\323\337\324UC\227\273\321w\260#\200\375\367\037\312:\266\303l\263""\301_\311\202,bG E\241#\242\334\227An\344\260\235\274\305\377-s8\222\246\260k\200n\031`!d\376\214+\000\236C\316\024\246Do3t\004\352\355\344\252|\027\224\321\344T\363\205\270\201\324l'59\025\274\013\225t\246i\362\2569\3255s\000\342[4\327I\335ln\363y\260\224\236k\317A\314AB\315\302hD\376\245\002K\211\346\240\207|\361@<\223#G\323M\242f\301``A\017f\371S\325(\236\374e\225\276\005LW\204!\347\344\037\203\345\340mX\010\213Q\366.\314\350\t\271!\177\010\236\004'a9$\035\250\330\007\350\273:VrY\274E\254\242\354B\214\344w01!\365\317\005\301\024a\3044\311\300=\023j$\370H#\010\030X\200]\374w@f\002\206\030\244\211\370\244\202\004B~%:Qj\226'\270\"\036\301u2\256V\354%\203\025\277\005\024\\\020\207\320EkA\"\310\304S\010s{\240fG{q]q\343\362\030\357\201\361-\214\0205\261\030\020\366\020B+\310\247\301\006|\035\274p>,\301\340~\320\332=\317\305s\226\361\r^n'a\270\"\334*b\005\370HX\310\t\260~\203\327\221\330\020C\037\203\023\230\370\211x\006\326EJ&\341\013\001M\201\240\374M}\002\014E~\322\351j\\\023\357\340Su\rEQ_\004\237\225\216B\347\000\351\211\204x\304\201\2730\232q\310\3174\253|\0172\331\206\242\026\342\224\2638\235g\232\036\342\204i~\200$!\343No\031\217nP\335\341\327yU\250Q\376\030\370\222\225o\202\265p<\314u\322\367E\375W\330\212\333/\021%o|<i\356\363D\214Q\362fs\243\371F}\312v\325l0\261o\261\351N\305\177\332\353\217[\305\270\363\272\035\245h \324\377\r\337C\242+\352\177\201vzM*~\275\000\367\375W;}O\034\310\373a\"\314\206\345\313\373\237\001\207\240\374\301";
+    PyObject *data = __Pyx_DecompressString(cstring, 1932, 1);
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (3517 bytes) */
-const char* const bytes = "%10sA trie that stores the patterns of all invalid strands.Error: primer errorList[int]Note that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then set the 'annotation_typing' directive to False.Trie.getStr: none indexTrie.getStr: too big indexTrie.getStr: too small index,\t,.?add_notefail=%10sfail=      None,\tteacoder.encodingpack.teacoder/encodingpack/primer_trie.pyxATCGIndexOutOfRangeExceptionIndexOutOfRangeException.__init__IndexOutOfRangeException.__str__InvalidIndexExceptionInvalidIndexException.__init__InvalidIndexException.__str__InvalidStrandExceptionInvalidStrandException.__init__InvalidStrandException.__str__ListListtoStrNodeNode.__init__Node.__str__None__Pyx_PyDict_NextRefTrieTrie.__init__Trie._strTrie.add_okTrie.add_strandTrie.calculateDpTrie.calculateFailTrie.calculateInvalidTrie.calculatePressTrie.get_indexTrie.get_strandTrie.list_to_strandTrie.strand_to_listTrie.try_add_strandTrie.try_add_strand_via_listTrie.walk_printadd_okadd_strandall_nodesall_strands__annotations__ansappendasyncio.coroutinesboolcQueuecalculateDpcalculateFailcalculateInvalidcalculatePresschain__class_getitem__cline_in_tracebackdepth__doc__dpffail__func__get_indexget_strandiindexinfo__init__int_is_coroutineitemitemsj_listlistlist_to_strand__main____metaclass____module____mro_entries__msg__name__nodenowp_nodep_okpop__prepare__pressprimer_lprimer_l_listprimer_rprimer_r_listprint__qualname__restreturnrootsself__set_name__setdefaultsizesonstaticmethod__str__str_strstr_liststrandstrand_to_liststrlentagteacoder.encodingpack.primer_trie__test__try_add_strandtry_add_strand_via_listtypingutilsvalidvalueswalk_print\320\0040\260\t\270\021\340\010\014\210O\2301\230D\240\017\250q\260\001\200A\360\n\000\t\017\320\016!\240\021\200A\330\010\014\210G\2201\200A\360\016\000\t\016\210Q\360\010\000\r\026\220T\230\021\330\014\023\2201\330\014\017\210t\2206\230\021\330\020\027\220q\330\014\020\220\010\230\004\230A\330\020\031\230""\026\230v\240Q\240a\330\020\023\2204\220v\230Q\330\024\033\2301\330\024\031\230\021\320\0321\260\026\260q\360\006\000\t\r\210H\220D\230\001\330\014\025\220Q\330\014\023\2201\330\014\017\210t\2206\230\021\330\020\027\220q\330\014\020\220\010\230\004\230A\330\020\031\230\026\230v\240Q\240a\330\020\023\2204\220v\230Q\330\024\033\2301\330\014\016\210b\220\003\2209\230E\240\032\2501\3602\000\t\r\210E\220\025\220a\220s\230!\330\014\020\220\010\230\004\230A\330\020\026\220a\330\020\024\220E\230\025\230a\230t\2401\360\n\000\025\034\2302\230R\230q\240\001\240\023\240D\250\006\250a\250q\330\020\022\220\"\220C\220y\240\007\240t\250<\260q\340\010\014\210F\220!\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\030\230\003\2301\330\024\033\2302\230W\240E\250\024\250Q\250d\260!\2603\260c\270\021\330\030\034\230A\230Q\330\024\030\230\002\230#\230Q\330\030\033\2304\230q\240\002\240(\250$\250a\340\030\033\2304\230q\240\002\240(\250!\2504\250q\260\001\330\014\021\220\021\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\030\230\003\2301\330\024\030\230\002\230#\230Q\340\031\035\230Q\230a\330\030\033\2309\240A\330\014\021\220\021\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\027\220v\230Q\230e\2403\240d\250!\2501\340\024\030\230\003\2301""\330\024\033\2302\230W\240E\250\024\250Q\250d\260!\2603\260c\270\021\330\030\034\230A\230Q\330\024\030\230\002\230#\230Q\330\030\033\2306\240\021\240%\240t\2501\340\030\033\2306\240\021\240%\240q\250\004\250A\250Q\330\014\021\220\021\200A\340\010\017\210q\200A\330\037'\240q\360\n\000\t\020\210u\220O\2401\240A\200A\330\010\017\210t\2201\200A\330!*\250!\360\n\000\t\020\210u\220O\2401\240A\320\004\027\220{\240!\360\014\000\t\r\210G\2201\220E\230\021\230!\330\010\014\210H\220A\330\010\014\210I\220Q\220e\2301\230A\330\010\014\210I\220Q\330\010\014\210H\220A\330\010\014\210G\2201\320\004%\240X\250Q\360\n\000\t\r\210L\230\007\230q\240\001\320\004 \240\r\250X\260Q\360\n\000\t\017\210d\220!\330\010\014\210H\220D\230\001\330\014\022\220#\220V\2301\230A\340\010\013\2106\220\023\220A\330\014\022\320\022'\240q\250\001\340\010\021\220\021\330\010\013\2106\220\023\220A\330\014\022\320\022*\250!\2501\340\010\013\2106\220\022\2204\220s\230\"\230H\240A\330\014\022\320\022*\250!\2501\340\010\016\210a\330\010\017\210q\330\010\014\210E\220\025\220a\220q\330\014\024\220G\2302\230R\230r\240\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2205\230\002\230$\230c\240\022\2407\250#\250V\2601\260A\330\024\034\230D\240\003\2402\240W\250C\250v\260Q\260a\340\024\027\220w\230a\230q\330\024\032\230#\230V\2401\240A\330\024\025\330\010\017\210t\220?\240!\2401\320\004\036\230a\360\n\000\t\016\210Q\210a\330\010\014\210E\220\025\220a\220t\2301\330\014\017\210s\220$\220a\220s\230'\240\021\330\020\024\220K\230q\240\003\2404\240q\250\001\320\004 \240\010\250\001\360\014\000\t\017\210d\220!\330\010\014\210H\220D\230\001\330\014\022\220#\220V\2301\230A\330\010\020\220\001\220\021\330\010\016\210a\330\010\020\220\004\220O\2401\240A\330\010\014\210E\220\021\330\014\021\220\027\230\001\230\025\230b\240\002\240&\250\001\250\021\330\014\017\210t\2205\230\002\230\"\230A\330\020\026\320\026,\250A\250Q\330\010\014\210E\220\025\220a\220s\230!\2301\330\014\020\220\005\220U\230!\2305\240\001\240\021\330\020""\027\220t\2303\230b\240\003\2401\240G\2502\250R\250r\260\023\260E\270\021\270\"\270F\300!\3001\330\010\017\210t\2202\220Q\320\004!\240\021\340\010\016\210d\220!\330\010\017\210q\330\010\020\220\004\220O\2401\240A\330\010\014\210H\220A\330\014\020\220\007\220q\230\003\2301\230A\330\014\017\210s\220$\220a\220v\230S\240\001\330\020\023\2204\220q\230\010\240\004\240A\240T\250\021\330\020\024\220J\230g\240Q\240c\250\024\250Q\250a\340\020\023\2204\220q\230\005\230X\240S\250\005\250Q\250a\330\020\023\2204\220q\230\005\230W\240A\340\014\022\220#\220T\230\021\230!\340\010\013\2109\220A\320\004\031\230\021\360\016\000\t\017\210g\220R\220t\2306\240\022\2401\330\010\014\210E\220\024\220Q\330\014\017\210r\220\027\230\001\330\020\027\220w\230b\240\001\240\021\340\020\027\220w\230b\240\001\330\014\023\2201\330\010\014\210D\220\006\220g\230Q\330\014\023\220<\230r\240\024\240U\250&\260\002\260!\340\014\037\230q\330\010\014\210E\220\024\220Q\330\014\017\210r\220\027\230\001\330\020\027\220w\230b\240\001\240\021\340\020\027\220w\230b\240\001\330\014\023\2201\340\010\017\210q\200\001\330\004\007\200v\210S\220\001\330\010\017\210q\330\004\013\2102\210U\220!\2201\220F\230!\2303\230d\240%\240q\320\004\027\220x\230}\320,<\270A\360\014\000\t\r\210H\220A\330\010\014\210H\220D\230\001\230\021\340\010\014\210M\230\021\230$\230a\330\010\014\320\014&\240a\330\010\014\210L\230\001\330\010\014\210L\230\001\330\010\014\320\014\035\230T\240\037\260\001\260\024\260Q\330\010\014\320\014\035\230T\240\037\260\001\260\024\260Q";
+    #else /* compression: none (3964 bytes) */
+const char* const bytes = "%10sA trie that stores the patterns of all invalid strands.Error: primer errorList[int]Note that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then set the 'annotation_typing' directive to False.Trie.getStr: none indexTrie.getStr: too big indexTrie.getStr: too small index,\t,.?add_notefail=%10sfail=      None,\tteacoder.encodingpack.teacoder/encodingpack/primer_trie.pyxATCGIndexOutOfRangeExceptionIndexOutOfRangeException.__init__IndexOutOfRangeException.__str__InvalidIndexExceptionInvalidIndexException.__init__InvalidIndexException.__str__InvalidStrandExceptionInvalidStrandException.__init__InvalidStrandException.__str__ListListtoStrNodeNode.__init__Node.__str__None__Pyx_PyDict_NextRefTrieTrie.__init__Trie._strTrie.add_okTrie.add_strandTrie.calculateDpTrie.calculateFailTrie.calculateInvalidTrie.calculatePressTrie.get_indexTrie.get_strandTrie.get_trie_edge_structureTrie.list_to_strandTrie.strand_to_listTrie.try_add_strandTrie.try_add_strand_via_listTrie.walk_printadd_okadd_strandall_nodesall_strands__annotations__ansappendasyncio.coroutinesboolcQueuecalculateDpcalculateFailcalculateInvalidcalculatePresschain__class_getitem__cline_in_tracebackdepth__doc__dpdpQueueffail__func__get_indexget_strandget_trie_edge_structureiidid_to_verticeindexinfoinfoQueue__init__int_is_coroutineitemitemsj_listlistlist_to_strand__main____metaclass____module____mro_entries__msgn__name__nodenowp_nodep_okpop__prepare__presspress_edgeprimer_lprimer_l_listprimer_rprimer_r_listprint__qualname__restreturnrootsself__set_name__setdefaultsizesonstaticmethod__str__str_strstr_liststrandstrand_to_liststrlentagteacoder.encodingpack.primer_trie__test__trie_edgetry_add_strandtry_add_strand_via_listtypingutilsvalidvalueswalk_print\320\0040\260\t\270\021\340\010\014\210O\2301\230D\240\017\250q\260\001\320\004&\320&6\260a\360\014\000\t\025\220A\330\010\025\220Q\340\010\021\220\021\220$\220a\330\010\024\220A\220T\230\025\230a\330\010\014""\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\035\230W\240A\240S\250\004\250A\250R\250q\330\014\021\220\021\330\010\030\230\001\230\022\2301\230F\240!\2404\240r\250\024\250U\260%\260q\270\003\2701\270A\330\010\014\210E\220\025\220a\220s\230!\2301\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\035\230W\240A\240Q\240c\250\035\260a\260r\270\021\270#\270T\300\021\300&\310\001\330\020\023\2203\220f\230A\230S\240\007\240q\330\024\036\230g\240Q\240a\240s\250-\260q\270\002\270!\2703\270f\300A\300V\3101\360\010\000\t\023\220!\2201\220D\230\003\2302\230R\230t\2404\240u\250E\260\021\260(\270$\270e\3001\330\010\017\210q\220\013\230;\240l\260!\200A\360\n\000\t\017\320\016!\240\021\200A\330\010\014\210G\2201\200A\360\016\000\t\016\210Q\360\010\000\r\026\220T\230\021\330\014\023\2201\330\014\017\210t\2206\230\021\330\020\027\220q\330\014\020\220\010\230\004\230A\330\020\031\230\026\230v\240Q\240a\330\020\023\2204\220v\230Q\330\024\033\2301\330\024\031\230\021\320\0321\260\026\260q\360\006\000\t\r\210H\220D\230\001\330\014\025\220Q\330\014\023\2201\330\014\017\210t\2206\230\021\330\020\027\220q\330\014\020\220\010\230\004\230A\330\020\031\230\026\230v\240Q\240a\330\020\023\2204\220v\230Q\330\024\033\2301\330\014\016\210b\220\003\2209\230E\240\032\2501\3602\000\t\r\210E\220\025\220a\220s\230!\330\014\020\220\010\230\004\230A\330\020\026\220a\330\020\024\220E\230\025\230a\230t\2401\360\n\000\025\034\2302\230R\230q\240\001\240\023\240D\250\006\250a\250q\330\020\022\220\"\220C\220y\240\007\240t\250<\260q\340\010\014\210F\220!\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U""\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\030\230\003\2301\330\024\033\2302\230W\240E\250\024\250Q\250d\260!\2603\260c\270\021\330\030\034\230A\230Q\330\024\030\230\002\230#\230Q\330\030\033\2304\230q\240\002\240(\250$\250a\340\030\033\2304\230q\240\002\240(\250!\2504\250q\260\001\330\014\021\220\021\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\030\230\003\2301\330\024\030\230\002\230#\230Q\340\031\035\230Q\230a\330\030\033\2309\240A\330\014\021\220\021\200A\360\006\000\t\022\220\021\220$\220a\330\010\014\210A\330\010\014\210E\220\030\230\021\330\010\016\210b\220\002\220#\220Q\220a\330\014\022\220&\230\001\230\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2203\220d\230!\2303\230g\240Q\330\024\032\230'\240\021\240#\240T\250\021\250!\330\024\027\220v\230Q\230e\2403\240d\250!\2501\340\024\030\230\003\2301\330\024\033\2302\230W\240E\250\024\250Q\250d\260!\2603\260c\270\021\330\030\034\230A\230Q\330\024\030\230\002\230#\230Q\330\030\033\2306\240\021\240%\240t\2501\340\030\033\2306\240\021\240%\240q\250\004\250A\250Q\330\014\021\220\021\200A\340\010\017\210q\200A\330\037'\240q\360\n\000\t\020\210u\220O\2401\240A\200A\330\010\017\210t\2201\200A\330!*\250!\360\n\000\t\020\210u\220O\2401\240A\320\004\027\220{\240!\360\014\000\t\r\210G\2201\220E\230\021\230!\330\010\014\210H\220A\330\010\014\210I\220Q\220e\2301\230A\330\010\014\210I\220Q\330\010\014\210H\220A\330\010\014\210G\2201\320\004%\240X\250Q\360\n\000\t\r\210L\230\007\230q\240\001\320\004 \240\r\250X\260Q\360\n\000\t\017\210d\220!\330\010\014\210H\220D\230\001\330\014\022\220#\220V\2301\230A\340\010\013\2106\220\023\220A\330\014\022\320\022'\240q\250\001\340\010\021\220\021\330\010""\013\2106\220\023\220A\330\014\022\320\022*\250!\2501\340\010\013\2106\220\022\2204\220s\230\"\230H\240A\330\014\022\320\022*\250!\2501\340\010\016\210a\330\010\017\210q\330\010\014\210E\220\025\220a\220q\330\014\024\220G\2302\230R\230r\240\021\330\014\020\220\005\220U\230!\2304\230q\330\020\023\2205\230\002\230$\230c\240\022\2407\250#\250V\2601\260A\330\024\034\230D\240\003\2402\240W\250C\250v\260Q\260a\340\024\027\220w\230a\230q\330\024\032\230#\230V\2401\240A\330\024\025\330\010\017\210t\220?\240!\2401\320\004\036\230a\360\n\000\t\016\210Q\210a\330\010\014\210E\220\025\220a\220t\2301\330\014\017\210s\220$\220a\220s\230'\240\021\330\020\024\220K\230q\240\003\2404\240q\250\001\320\004 \240\010\250\001\360\014\000\t\017\210d\220!\330\010\014\210H\220D\230\001\330\014\022\220#\220V\2301\230A\330\010\020\220\001\220\021\330\010\016\210a\330\010\020\220\004\220O\2401\240A\330\010\014\210E\220\021\330\014\021\220\027\230\001\230\025\230b\240\002\240&\250\001\250\021\330\014\017\210t\2205\230\002\230\"\230A\330\020\026\320\026,\250A\250Q\330\010\014\210E\220\025\220a\220s\230!\2301\330\014\020\220\005\220U\230!\2305\240\001\240\021\330\020\027\220t\2303\230b\240\003\2401\240G\2502\250R\250r\260\023\260E\270\021\270\"\270F\300!\3001\330\010\017\210t\2202\220Q\320\004!\240\021\340\010\016\210d\220!\330\010\017\210q\330\010\020\220\004\220O\2401\240A\330\010\014\210H\220A\330\014\020\220\007\220q\230\003\2301\230A\330\014\017\210s\220$\220a\220v\230S\240\001\330\020\023\2204\220q\230\010\240\004\240A\240T\250\021\330\020\024\220J\230g\240Q\240c\250\024\250Q\250a\340\020\023\2204\220q\230\005\230X\240S\250\005\250Q\250a\330\020\023\2204\220q\230\005\230W\240A\340\014\022\220#\220T\230\021\230!\340\010\013\2109\220A\320\004\031\230\021\360\016\000\t\017\210g\220R\220t\2306\240\022\2401\330\010\014\210E\220\024\220Q\330\014\017\210r\220\027\230\001\330\020\027\220w\230b\240\001\240\021\340\020\027\220w\230b\240\001\330\014\023\2201\330\010\014\210D\220\006\220g\230Q\330\014""\023\220<\230r\240\024\240U\250&\260\002\260!\340\014\037\230q\330\010\014\210E\220\024\220Q\330\014\017\210r\220\027\230\001\330\020\027\220w\230b\240\001\240\021\340\020\027\220w\230b\240\001\330\014\023\2201\340\010\017\210q\200\001\330\004\007\200v\210S\220\001\330\010\017\210q\330\004\013\2102\210U\220!\2201\220F\230!\2303\230d\240%\240q\320\004\027\220x\230}\320,<\270A\360\014\000\t\r\210H\220A\330\010\014\210H\220D\230\001\230\021\340\010\014\210M\230\021\230$\230a\330\010\014\320\014&\240a\330\010\014\210L\230\001\330\010\014\210L\230\001\330\010\014\320\014\035\230T\240\037\260\001\260\024\260Q\330\010\014\320\014\035\230T\240\037\260\001\260\024\260Q";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 135; i++) {
+    for (int i = 0; i < 144; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
       if (likely(string) && i >= 18) PyUnicode_InternInPlace(&string);
@@ -11220,7 +12075,7 @@ const char* const bytes = "%10sA trie that stores the patterns of all invalid st
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 135; i < 155; i++) {
+    for (int i = 144; i < 165; i++) {
       Py_ssize_t bytes_length = index[i].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
@@ -11231,15 +12086,15 @@ const char* const bytes = "%10sA trie that stores the patterns of all invalid st
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 155; i++) {
+    for (Py_ssize_t i = 0; i < 165; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 135;
-      for (Py_ssize_t i=0; i<20; ++i) {
+      PyObject **table = stringtab + 144;
+      for (Py_ssize_t i=0; i<21; ++i) {
         #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
         #if PY_VERSION_HEX < 0x030E0000
         if (_Py_IsOwnedByCurrentThread(table[i]) && Py_REFCNT(table[i]) == 1)
@@ -11258,8 +12113,8 @@ const char* const bytes = "%10sA trie that stores the patterns of all invalid st
   }
   {
     PyObject **numbertab = __pyx_mstate->__pyx_number_tab + 0;
-    int8_t const cint_constants_1[] = {0,1,2};
-    for (int i = 0; i < 3; i++) {
+    int8_t const cint_constants_1[] = {0,1,2,100};
+    for (int i = 0; i < 4; i++) {
       numbertab[i] = PyLong_FromLong(cint_constants_1[i - 0]);
       if (unlikely(!numbertab[i])) __PYX_ERR(0, 1, __pyx_L1_error)
     }
@@ -11267,7 +12122,7 @@ const char* const bytes = "%10sA trie that stores the patterns of all invalid st
   #if CYTHON_IMMORTAL_CONSTANTS
   {
     PyObject **table = __pyx_mstate->__pyx_number_tab;
-    for (Py_ssize_t i=0; i<3; ++i) {
+    for (Py_ssize_t i=0; i<4; ++i) {
       #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
       #if PY_VERSION_HEX < 0x030E0000
       if (_Py_IsOwnedByCurrentThread(table[i]) && Py_REFCNT(table[i]) == 1)
@@ -11429,6 +12284,11 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 10, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 339};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_index, __pyx_mstate->__pyx_n_u_strlen, __pyx_mstate->__pyx_n_u_now, __pyx_mstate->__pyx_n_u_item, __pyx_mstate->__pyx_n_u_ans, __pyx_mstate->__pyx_n_u_rest, __pyx_mstate->__pyx_n_u_i, __pyx_mstate->__pyx_n_u_depth, __pyx_mstate->__pyx_n_u_j};
     __pyx_mstate_global->__pyx_codeobj_tab[23] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_teacoder_encodingpack_primer_tri_2, __pyx_mstate->__pyx_n_u_get_strand, __pyx_mstate->__pyx_kp_b_iso88591_XQ_d_HD_V1A_6_A_q_6_A_1_6_4s_HA, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[23])) goto bad;
+  }
+  {
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 14, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 371};
+    PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_depth, __pyx_mstate->__pyx_n_u_trie_edge, __pyx_mstate->__pyx_n_u_press_edge, __pyx_mstate->__pyx_n_u_cQueue, __pyx_mstate->__pyx_n_u_infoQueue, __pyx_mstate->__pyx_n_u_i, __pyx_mstate->__pyx_n_u_now, __pyx_mstate->__pyx_n_u_s, __pyx_mstate->__pyx_n_u_id_to_vertice, __pyx_mstate->__pyx_n_u_dpQueue, __pyx_mstate->__pyx_n_u_i, __pyx_mstate->__pyx_n_u_n, __pyx_mstate->__pyx_n_u_i};
+    __pyx_mstate_global->__pyx_codeobj_tab[24] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_teacoder_encodingpack_primer_tri_2, __pyx_mstate->__pyx_n_u_get_trie_edge_structure, __pyx_mstate->__pyx_kp_b_iso88591_6a_A_Q_a_AT_a_A_E_b_Qa_U_4q_3d, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[24])) goto bad;
   }
   Py_DECREF(tuple_dedup_map);
   return 0;
