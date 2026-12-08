@@ -88,7 +88,7 @@ pytest # run test
 
 ## Contribution Authors
 
-- [Jiasen Li](https://topcs.sjtu-edu.top/JiasenLi/) <lijiasen0921@sjtu.edu.cn> · [个人主页](https://topcs.sjtu-edu.top/JiasenLi/)
+- [Jiasen Li](https://topcs.sjtu-edu.top/JiasenLi/) <lijiasen0921@sjtu.edu.cn> · [Homepage](https://topcs.sjtu-edu.top/JiasenLi/)
 - Mingkai Dong <mk@dong.mk>
 - Zhengwei Qi <qizhwei@sjtu.edu.cn>
 
