@@ -2,6 +2,10 @@
 
 Siyuan Code is an efficient and flexible encoder that transforms binary data to DNA sequences so that the data can be stored in form of DNA.
 
+## Citation
+
+Li, J., Dong, M., Qi, Z. & Guan, H. Towards density-optimal DNA storage with practical bijective coding. *Nature Communications* **17**, 10261 (2026). https://doi.org/10.1038/s41467-026-77024-y
+
 Advantage:
 
 - High speed ( ~ 1MB/s on personal computer)
@@ -11,6 +15,23 @@ Advantage:
 - Theoretical optimal information density (No waste in suitable codewords)
 - Working with strict constraints
 - Stable and robust (No randomness)
+- 192× denser & 63× faster than Fountain code
+- 18× denser & 435× faster than Yin-yang code
+- Embarrassingly parallel across strands (see the PPoPP 2027 tutorial for the parallelization angle)
+
+## Links
+
+- Paper (Nature Communications): https://www.nature.com/articles/s41467-026-77024-y
+- DOI: https://doi.org/10.1038/s41467-026-77024-y
+- Project homepage: https://topcs.sjtu-edu.top/SiyuanCode/
+- PPoPP 2027 Tutorial: https://topcs.sjtu-edu.top/SiyuanCode/ppopp27/
+- Author (Jiasen Li): https://topcs.sjtu-edu.top/JiasenLi/
+- Code (GitHub): https://github.com/DNASiyuanCode/SiyuanCode
+- Code (Gitea): https://gitea.sjtu-edu.top/SiyuanCode/SiyuanCode
+- Sequencing data (GitHub): https://github.com/DNASiyuanCode/SiyuanCodeSequencing
+- Sequencing data (Gitea): https://gitea.sjtu-edu.top/SiyuanCode/SiyuanCodeSequencing
+- Code Ocean capsule: https://codeocean.com/capsule/4952245/tree/v1
+- Zenodo: https://doi.org/10.5281/zenodo.21357059
 
 ## Preparation and Requirements
 
