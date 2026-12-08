@@ -25,7 +25,6 @@ Advantage:
 - DOI: https://doi.org/10.1038/s41467-026-77024-y
 - Project homepage: https://topcs.sjtu-edu.top/SiyuanCode/
 - PPoPP 2027 Tutorial: https://topcs.sjtu-edu.top/SiyuanCode/ppopp27/
-- Author (Jiasen Li): https://topcs.sjtu-edu.top/JiasenLi/
 - Code (GitHub): https://github.com/DNASiyuanCode/SiyuanCode
 - Code (Gitea): https://gitea.sjtu-edu.top/SiyuanCode/SiyuanCode
 - Sequencing data (GitHub): https://github.com/DNASiyuanCode/SiyuanCodeSequencing
@@ -89,7 +88,7 @@ pytest # run test
 
 ## Contribution Authors
 
-- Jiasen Li <lijiasen0921@sjtu.edu.cn>
+- [Jiasen Li](https://topcs.sjtu-edu.top/JiasenLi/) <lijiasen0921@sjtu.edu.cn> · [个人主页](https://topcs.sjtu-edu.top/JiasenLi/)
 - Mingkai Dong <mk@dong.mk>
 - Zhengwei Qi <qizhwei@sjtu.edu.cn>
 
